@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-16 actus sur ce thème · [tous les thèmes](../tags.md)
+18 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales](../2026/11/2026-11-29.md#taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales) <span class="carte-meta">29 nov.</span>
+- [Malouines : le Tribunal du droit de la mer rejette la demande argentine contre le projet pétrolier Sea Lion](../2026/11/2026-11-29.md#malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion) <span class="carte-meta">29 nov.</span>
 - [Taïwan : élections locales sous le regard de Pékin](../2026/11/2026-11-28.md#taiwan-elections-locales-sous-le-regard-de-pekin) <span class="carte-meta">28 nov.</span>
 - [Nouveaux droits de douane américains : levée de boucliers](../2026/11/2026-11-27.md#nouveaux-droits-de-douane-americains-levee-de-boucliers) <span class="carte-meta">27 nov.</span>
 - [Marine nationale : patrouille conjointe avec les Philippines en mer de Sulu](../2026/11/2026-11-27.md#marine-nationale-patrouille-conjointe-avec-les-philippines-en-mer-de-sulu) <span class="carte-meta">27 nov.</span>

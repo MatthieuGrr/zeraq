@@ -8,12 +8,15 @@ search:
 
 # défense
 
-66 actus sur ce thème · [tous les thèmes](../tags.md)
+69 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Italie : catapultes et propulsion nucléaire envisagées pour le successeur du Cavour](../2026/11/2026-11-29.md#italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour) <span class="carte-meta">29 nov.</span>
+- [Allemagne : un budget de défense record que la Bundeswehr peine à dépenser](../2026/11/2026-11-29.md#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser) <span class="carte-meta">29 nov.</span>
+- [Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger](../2026/11/2026-11-29.md#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger) <span class="carte-meta">29 nov.</span>
 - [UE : pas d'accord sur le budget 2028-2034](../2026/11/2026-11-28.md#ue-pas-daccord-sur-le-budget-2028-2034) <span class="carte-meta">28 nov.</span>
 - [RDC : l'Ouganda annonce un retrait de Lubero](../2026/11/2026-11-28.md#rdc-louganda-annonce-un-retrait-de-lubero) <span class="carte-meta">28 nov.</span>
 - [Pays-Bas : deux NH90 NFH de plus pour la marine](../2026/11/2026-11-28.md#pays-bas-deux-nh90-nfh-de-plus-pour-la-marine) <span class="carte-meta">28 nov.</span>

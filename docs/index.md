@@ -15,122 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/11/2026-11-28.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/11/2026-11-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 28 novembre 2026](2026/11/2026-11-28.md) { .jour }
+## [Dimanche 29 novembre 2026](2026/11/2026-11-29.md) { .jour }
 
-**10 actus** · 3 min de lecture
+**10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### L'Ukraine étend sa guerre navale loin de la mer Noire { #lukraine-etend-sa-guerre-navale-loin-de-la-mer-noire data-fav="2026/11/2026-11-28/#lukraine-etend-sa-guerre-navale-loin-de-la-mer-noire" }
+### Espagne : législatives anticipées ce dimanche, la droite en position de force { #espagne-legislatives-anticipees-ce-dimanche-la-droite-en-position-de-force data-fav="2026/11/2026-11-29/#espagne-legislatives-anticipees-ce-dimanche-la-droite-en-position-de-force" }
 
-En deux jours, des drones navals ont frappé le cargo Sparta II dans le golfe de Finlande (21 novembre), puis une corvette russe dans le port libyen de Benghazi et un autre cargo au large de la Libye (22 novembre). Kiev assume désormais cette extension du conflit sur de nouveaux fronts, en partie pour maintenir la mobilisation de ses soutiens occidentaux. Les Européens, eux, oscillent entre soutien et inquiétude face au risque d'escalade dans leur voisinage maritime immédiat.
+Les Espagnols votent ce 29 novembre lors d'élections anticipées convoquées par Pedro Sánchez, dont le gouvernement n'a pas réussi à faire adopter de budget depuis trois ans faute de majorité stable. Les sondages donnent environ 15 points d'avance au bloc de droite (PP et Vox) sur la gauche, alors que le PP et le PSOE sont au coude à coude. L'enjeu principal est une éventuelle entrée de Vox au gouvernement. Le logement, l'inflation et des affaires de corruption touchant l'entourage de Sánchez ont dominé la campagne.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-kiev-assume-l-extension-du-conflit-sur-de-nouveaux-fronts_6816064_3210.html){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261127-baltique-m%C3%A9diterran%C3%A9e-l-ukraine-va-t-elle-trop-loin-dans-sa-guerre-maritime-contre-la-russie){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/analyse-legislatives-en-espagne-et-si-pedro-sanchez-concretisait-sa-prophetie-de-la-remontada_289941){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### UE : pas d'accord sur le budget 2028-2034 { #ue-pas-daccord-sur-le-budget-2028-2034 data-fav="2026/11/2026-11-28/#ue-pas-daccord-sur-le-budget-2028-2034" }
+### Israël : Nétanyahou cède la première place à Eisenkot pour sauver une union nationale { #israel-netanyahou-cede-la-premiere-place-a-eisenkot-pour-sauver-une-union-nationale data-fav="2026/11/2026-11-29/#israel-netanyahou-cede-la-premiere-place-a-eisenkot-pour-sauver-une-union-nationale" }
 
-Réunis en sommet extraordinaire à Bruxelles le 26 novembre, les Vingt-Sept n'ont pas réussi à s'entendre sur le cadre financier pluriannuel, qui fixe pour sept ans les moyens consacrés à l'agriculture, à la défense, à la compétitivité ou au soutien à l'Ukraine. Les pays « frugaux », rebaptisés « sept raisonnables », ont durci leur position. La discussion est reportée au sommet du 17 décembre, sur fond de présidentielle française de 2027.
+Le Likoud a perdu sa majorité aux législatives d'octobre, et Gadi Eisenkot, chargé de former le gouvernement, a conclu cette semaine des accords avec Les Démocrates et Israël Beytenou. Samedi, Benyamin Nétanyahou lui a proposé d'occuper en premier le poste de Premier ministre dans un gouvernement à direction tournante, lui-même devenant Premier ministre suppléant. Les deux hommes devaient se rencontrer ce dimanche matin pour des négociations décisives.
 
-[RFI](https://www.rfi.fr/fr/europe/20261127-ue-faute-d-accord-la-question-du-budget-pour-2028-2034-report%C3%A9e-au-mois-de-d%C3%A9cembre){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [défense](themes/defense.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/israel-apres-une-concession-surprise-de-netanyahou-eisenkot-accepte-une-rencontre-pour-d-ultimes-negociations_291162){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Semaine record d'actions hostiles contre l'Europe { #semaine-record-dactions-hostiles-contre-leurope data-fav="2026/11/2026-11-28/#semaine-record-dactions-hostiles-contre-leurope" }
+### Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales { #taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales data-fav="2026/11/2026-11-29/#taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales" }
 
-Du 21 au 27 novembre, Le Grand Continent a recensé 32 actions hostiles visant l'Europe (espionnage, incidents aériens, sabotages, désinformation, brouillage GPS, un drone marin chargé d'explosifs), dont 18 attribuées ou attribuables à la Russie. C'est trois fois la moyenne d'octobre. Le flanc est concentre 23 cas, avec la Pologne (6) et la Roumanie (5) en tête.
+Aux élections locales de samedi, le Kuomintang, plus conciliant envers Pékin, a conservé Taipei, New Taipei et Keelung. Le Parti démocrate progressiste remporte toutefois 10 des 22 villes et comtés, contre 5 en 2022. Ce scrutin servait de test avant la présidentielle de 2028, où la relation avec la Chine sera centrale.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/11/27/leurope-fait-face-a-une-vague-daffaires-despionnage-russe/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-seisme-a-los-angeles-elections-a-taiwan-frappes-en-birmanie-et-revers-argentin-aux-iles-malouines-les-informations-de-la-nuit_291164){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Taïwan : élections locales sous le regard de Pékin { #taiwan-elections-locales-sous-le-regard-de-pekin data-fav="2026/11/2026-11-28/#taiwan-elections-locales-sous-le-regard-de-pekin" }
+### Malouines : le Tribunal du droit de la mer rejette la demande argentine contre le projet pétrolier Sea Lion { #malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion data-fav="2026/11/2026-11-29/#malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion" }
 
-Environ 20 millions d'électeurs taïwanais élisent ce samedi 28 novembre quelque 11 000 élus locaux. Le Kuomintang, qui s'est rapproché de Pékin ces derniers mois, devrait garder la majorité des exécutifs locaux mais se trouve en difficulté à Taipei et New Taipei.
+Le Tribunal international du droit de la mer a rejeté samedi, par 18 voix contre 3, les mesures conservatoires que demandait Buenos Aires pour suspendre le projet pétrolier britannique Sea Lion au large des Malouines. Selon le tribunal, statuer impliquait de trancher d'abord la question de la souveraineté sur l'archipel, ce qui dépasse sa compétence. Javier Milei assure que ce ne sera « pas le dernier mot » de l'Argentine, 44 ans après la guerre de 1982.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/11/28/conquerir-par-le-bas-a-taiwan-la-chine-plane-sur-les-elections-locales/){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-seisme-a-los-angeles-elections-a-taiwan-frappes-en-birmanie-et-revers-argentin-aux-iles-malouines-les-informations-de-la-nuit_291164){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RDC : l'Ouganda annonce un retrait de Lubero { #rdc-louganda-annonce-un-retrait-de-lubero data-fav="2026/11/2026-11-28/#rdc-louganda-annonce-un-retrait-de-lubero" }
+### Guinée-Bissau : la Cédéao s'inquiète du report des élections à 2028 { #guinee-bissau-la-cedeao-sinquiete-du-report-des-elections-a-2028 data-fav="2026/11/2026-11-29/#guinee-bissau-la-cedeao-sinquiete-du-report-des-elections-a-2028" }
 
-L'armée ougandaise annonce le désengagement de ses troupes de Lubero, dans l'est de la RDC, d'ici deux semaines, et accuse des milices alliées à Kinshasa de massacrer des civils. L'annonce suit les propos controversés de son chef d'état-major, Muhoozi Kainerugaba. Les deux ministres des Affaires étrangères se sont entretenus le 27 novembre pour tenter d'apaiser la crise, alors que les rebelles ADF restent actifs dans la zone.
+La junte au pouvoir depuis un an a repoussé de deux ans les élections présidentielle et législatives prévues en décembre, prolongeant la transition jusqu'au 26 novembre 2028. Elle invoque un manque de moyens et la préparation des premières municipales du pays. La Cédéao exprime sa « profonde préoccupation », demande de raccourcir ce calendrier et appelle à reprendre le dialogue avec le Sénégal, médiateur. Un sommet de l'organisation se tient à Abuja dans deux semaines.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261128-rdc-l-arm%C3%A9e-ougandaise-annonce-son-retrait-dans-l-est-kinshasa-et-kampala-tentent-d-apaiser-les-tensions){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261129-guin%C3%A9e-bissau-la-c%C3%A9d%C3%A9ao-exprime-sa-profonde-pr%C3%A9occupation-apr%C3%A8s-le-report-des-%C3%A9lections-de-deux-ans){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le futur porte-avions France Libre vu par l'US Navy { #le-futur-porte-avions-france-libre-vu-par-lus-navy data-fav="2026/11/2026-11-28/#le-futur-porte-avions-france-libre-vu-par-lus-navy" }
+### Après Benghazi, la Russie traque le « navire-mère » ukrainien { #apres-benghazi-la-russie-traque-le-navire-mere-ukrainien data-fav="2026/11/2026-11-29/#apres-benghazi-la-russie-traque-le-navire-mere-ukrainien" }
 
-USNI News consacre une longue enquête au porte-avions de nouvelle génération (PANG), baptisé France Libre. Avec environ 80 000 tonnes, ce sera le plus gros navire de guerre de l'histoire de France, à propulsion nucléaire, et sa livraison à la Marine nationale est prévue en 2038, date du retrait du Charles de Gaulle (42 500 t). Le programme est la pièce centrale d'un effort de défense tourné vers le naval (budget proposé de 64,3 milliards d'euros), qui doit garantir une capacité autonome de projection de puissance et la composante aéronavale de la dissuasion.
+Une semaine après le naufrage de la corvette Merkury (projet 20380), touchée par des drones de surface à Benghazi, Moscou renforce la protection de ses positions en Libye. D'après Intelligence Online, la Russie veut y déployer un avion de patrouille maritime Il-38 pour retrouver le navire-mère qui aurait lancé ces drones, et livrer des radars de surveillance côtière Monolit-B aux forces de Haftar. Un convoi russe en route vers la Libye aurait fait demi-tour. Benghazi se trouve à environ 2 100 km des côtes contrôlées par l'Ukraine, ce qui rend peu probable un lancement depuis l'Ukraine. Depuis la chute d'Assad, la Libye est devenue la principale base logistique russe vers l'Afrique.
 
-[USNI News](https://news.usni.org/2026/11/27/80000-tons-of-liberte){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Italie : un troisième navire logistique LSS commandé { #italie-un-troisieme-navire-logistique-lss-commande data-fav="2026/11/2026-11-28/#italie-un-troisieme-navire-logistique-lss-commande" }
+### Italie : catapultes et propulsion nucléaire envisagées pour le successeur du Cavour { #italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour data-fav="2026/11/2026-11-29/#italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour" }
 
-Fincantieri et Leonardo ont signé avec l'OCCAR un avenant d'environ 500 millions d'euros pour construire un troisième Logistic Support Ship pour la marine italienne. Le navire rejoindra le Vulcano et l'Atlante, déjà livrés, et sera construit à Castellammare di Stabia pour une livraison d'ici 2030. Les ravitailleurs restent un maillon clé de l'endurance des flottes en haute mer.
+La nouvelle programmation de défense italienne (DPP 2026-2028) maintient des crédits d'études pour un futur porte-avions destiné à remplacer le Cavour (28 100 t, en service depuis 2009) dans les années 2040. La Marina militare étudie des catapultes électromagnétiques et des brins d'arrêt, ce qui marquerait la fin du modèle à avions à décollage court (Harrier puis F-35B). Elle envisage aussi la propulsion nucléaire, mais l'Italie devrait alors créer toute une filière nucléaire militaire, contrairement à la France qui en dispose depuis des décennies.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
+[Mer et Marine](https://www.meretmarine.com/fr/defense/catapultes-propulsion-nucleaire-l-italie-etudie-un-changement-de-dimension-pour-son-futur-porte){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pays-Bas : deux NH90 NFH de plus pour la marine { #pays-bas-deux-nh90-nfh-de-plus-pour-la-marine data-fav="2026/11/2026-11-28/#pays-bas-deux-nh90-nfh-de-plus-pour-la-marine" }
+### Allemagne : un budget de défense record que la Bundeswehr peine à dépenser { #allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser data-fav="2026/11/2026-11-29/#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser" }
 
-La Défense néerlandaise veut lever avant la fin de l'année une option sur deux hélicoptères NH90 NFH (NATO Frigate Helicopter) supplémentaires, après en avoir commandé trois il y a un an via la NAHEMA. La marine royale, qui en a reçu vingt depuis 2010, s'en dit désormais satisfaite, malgré des débuts marqués par la corrosion et de nombreux défauts. Ce choix contraste avec l'Australie et la Norvège, qui ont abandonné l'appareil.
+Le Bundestag a adopté pour 2027 un budget de défense de 139,4 milliards d'euros, fonds spécial compris, soit plus du double des 63,4 milliards prévus pour les armées françaises. 60 milliards iront aux acquisitions. Mais selon Der Spiegel, environ 14 milliards du budget 2026 (13 %) ne seront pas consommés d'ici la fin de l'année. En cause notamment, des contrats non finalisés comme Arminius, qui prévoit plus de 1 800 blindés Boxer pour environ 25 milliards d'euros.
 
-[Zone Militaire](https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/11/28/le-ministere-allemand-de-la-defense-peine-a-depenser-lintegralite-de-son-budget/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Thales rachète Lumibird { #thales-rachete-lumibird data-fav="2026/11/2026-11-28/#thales-rachete-lumibird" }
+### Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger { #drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger data-fav="2026/11/2026-11-29/#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger" }
 
-Quatre mois après avoir acquis Exail, le fabricant de drones navals, Thales va racheter le spécialiste français des lasers Lumibird. Le groupe réinvestit ainsi ses bénéfices pour rester dans la course aux technologies militaires, et confirme sa position dominante dans l'industrie de défense française.
+Le général Jérôme Bellanger, chef d'état-major de l'armée de l'Air et de l'Espace, estime qu'un achat de drones « ailiers » (CCA) sur étagère est probable faute d'offre française, les solutions actuelles étant américaines. La DGA a lancé une demande d'information internationale. Le projet HypAIRion, mené avec deux Mirage 2000D, doit tester des algorithmes d'IA en vol, en vue d'une expérimentation chasseur + CCA en 2028. Le Rafale F5 ne sera donc plus associé à un drone unique dérivé du nEUROn, mais à plusieurs types de drones.
 
-[Le Monde](https://www.lemonde.fr/economie/article/2026/11/27/thales-confirme-son-statut-de-nouvel-ogre-de-l-industrie-francaise-de-defense-en-rachetant-lumibird_6815892_3234.html){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Lutte antidrone : la DGA élargit son pacte industriel { #lutte-antidrone-la-dga-elargit-son-pacte-industriel data-fav="2026/11/2026-11-28/#lutte-antidrone-la-dga-elargit-son-pacte-industriel" }
+### Baltique : Stark présente un drone de surface armé de 24 m { #baltique-stark-presente-un-drone-de-surface-arme-de-24-m data-fav="2026/11/2026-11-29/#baltique-stark-presente-un-drone-de-surface-arme-de-24-m" }
 
-Le ministère des Armées ajoute un volet « lutte antidrone » au pacte « drones aériens de défense » lancé par la DGA en 2024. Le but est de structurer une filière qui va de la start-up au grand groupe et de donner aux industriels de la visibilité sur les besoins des trois armées, au lendemain de la livraison des premiers drones intercepteurs GOBI Zephyr. En Ukraine, un laser de conception nationale aurait abattu pour la première fois un drone russe Geran.
+L'industriel européen Stark a dévoilé le Vanta 24, un drone de surface conçu pour la sécurité de la Baltique. Ses missions : escorter des navires, protéger les câbles et pipelines sous-marins et surveiller la « flotte fantôme » russe. Il pourra emporter 50 tonnes de charge utile, dont un radar longue portée, des missiles antinavires et un canon de 30 mm, filer à plus de 35 nœuds et rester en mer plusieurs semaines. Il est produit en Allemagne et au Royaume-Uni et succède aux Vanta 6 et 12.
 
-[Zone Militaire](https://www.opex360.com/2026/11/27/le-ministere-des-armees-integre-un-volet-lutte-antidrone-au-pacte-drones-aeriens-de-defense-de-la-dga/){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/europe/20261127-en-ukraine-un-syst%C3%A8me-laser-abat-un-drone-russe-en-plein-vol-une-premi%C3%A8re-mondiale){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +138,13 @@ Le ministère des Armées ajoute un volet « lutte antidrone » au pacte « dron
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">10 actus · 3 min</span>
+
+    - L'Ukraine étend sa guerre navale loin de la mer Noire
+    - UE : pas d'accord sur le budget 2028-2034
+    - Semaine record d'actions hostiles contre l'Europe
+    - *et 7 autres…*
 
 - [**Vendredi 27 novembre 2026**](2026/11/2026-11-27.md) <span class="carte-meta">8 actus · 4 min</span>
 
@@ -174,16 +181,9 @@ Le ministère des Armées ajoute un volet « lutte antidrone » au pacte « dron
     - Climat : la COP31 d'Antalya s'achève sans accord
     - *et 5 autres…*
 
-- [**Dimanche 22 novembre 2026**](2026/11/2026-11-22.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Golfe : Bahreïn accuse l'Iran d'avoir frappé un site industriel
-    - Israël : Gadi Eisenkot invite le Likoud à négocier une coalition
-    - Espagne : le PP et Vox pourraient obtenir la majorité absolue le 29 novembre
-    - *et 7 autres…*
-
 </div>
 
-[Les 17 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 18 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

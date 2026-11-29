@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-19 actus sur ce thème · [tous les thèmes](../tags.md)
+21 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Allemagne : un budget de défense record que la Bundeswehr peine à dépenser](../2026/11/2026-11-29.md#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser) <span class="carte-meta">29 nov.</span>
+- [Baltique : Stark présente un drone de surface armé de 24 m](../2026/11/2026-11-29.md#baltique-stark-presente-un-drone-de-surface-arme-de-24-m) <span class="carte-meta">29 nov.</span>
 - [UE : pas d'accord sur le budget 2028-2034](../2026/11/2026-11-28.md#ue-pas-daccord-sur-le-budget-2028-2034) <span class="carte-meta">28 nov.</span>
 - [Semaine record d'actions hostiles contre l'Europe](../2026/11/2026-11-28.md#semaine-record-dactions-hostiles-contre-leurope) <span class="carte-meta">28 nov.</span>
 - [Négociations Russie-Ukraine : Kaja Kallas mise sur la touche](../2026/11/2026-11-26.md#negociations-russie-ukraine-kaja-kallas-mise-sur-la-touche) <span class="carte-meta">26 nov.</span>

@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-17 veilles et 156 actus, de la plus récente à la plus ancienne.
+18 veilles et 166 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Novembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">10 actus</span>  
+Espagne : législatives anticipées ce dimanche, la droite en position… · Israël : Nétanyahou cède la première place à Eisenkot pour sauver… · Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales · Malouines : le Tribunal du droit de la mer rejette la demande… · Guinée-Bissau : la Cédéao s'inquiète du report des élections à 2028 · Après Benghazi, la Russie traque le « navire-mère » ukrainien · Italie : catapultes et propulsion nucléaire envisagées pour le… · Allemagne : un budget de défense record que la Bundeswehr peine à… · Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un… · Baltique : Stark présente un drone de surface armé de 24 m
 
 [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">10 actus</span>  
 L'Ukraine étend sa guerre navale loin de la mer Noire · UE : pas d'accord sur le budget 2028-2034 · Semaine record d'actions hostiles contre l'Europe · Taïwan : élections locales sous le regard de Pékin · RDC : l'Ouganda annonce un retrait de Lubero · Le futur porte-avions France Libre vu par l'US Navy · Italie : un troisième navire logistique LSS commandé · Pays-Bas : deux NH90 NFH de plus pour la marine · Thales rachète Lumibird · Lutte antidrone : la DGA élargit son pacte industriel
