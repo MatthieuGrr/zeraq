@@ -8,12 +8,17 @@ search:
 
 # marine
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+67 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge](../2026/11/2026-11-30.md#yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge) <span class="carte-meta">30 nov.</span>
+- [Méditerranée : un second convoi russe fait demi-tour après Benghazi](../2026/11/2026-11-30.md#mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi) <span class="carte-meta">30 nov.</span>
+- [Russie : mise en service du sous-marin nucléaire Perm, premier Yasen-M armé de Tsirkon](../2026/11/2026-11-30.md#russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon) <span class="carte-meta">30 nov.</span>
+- [Golfe d'Aden : retour des pirates, un porte-conteneurs abordé](../2026/11/2026-11-30.md#golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde) <span class="carte-meta">30 nov.</span>
+- [Naval Group dévoile le SCX-26, concept de croiseur porte-drones](../2026/11/2026-11-30.md#naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones) <span class="carte-meta">30 nov.</span>
 - [Après Benghazi, la Russie traque le « navire-mère » ukrainien](../2026/11/2026-11-29.md#apres-benghazi-la-russie-traque-le-navire-mere-ukrainien) <span class="carte-meta">29 nov.</span>
 - [Italie : catapultes et propulsion nucléaire envisagées pour le successeur du Cavour](../2026/11/2026-11-29.md#italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour) <span class="carte-meta">29 nov.</span>
 - [Baltique : Stark présente un drone de surface armé de 24 m](../2026/11/2026-11-29.md#baltique-stark-presente-un-drone-de-surface-arme-de-24-m) <span class="carte-meta">29 nov.</span>

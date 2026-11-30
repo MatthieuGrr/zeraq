@@ -8,12 +8,15 @@ search:
 
 # Russie-Ukraine
 
-40 actus sur ce thème · [tous les thèmes](../tags.md)
+43 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Ukraine : frappes record en Russie, Zelensky propose de geler le front](../2026/11/2026-11-30.md#ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front) <span class="carte-meta">30 nov.</span>
+- [Méditerranée : un second convoi russe fait demi-tour après Benghazi](../2026/11/2026-11-30.md#mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi) <span class="carte-meta">30 nov.</span>
+- [Russie : mise en service du sous-marin nucléaire Perm, premier Yasen-M armé de Tsirkon](../2026/11/2026-11-30.md#russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon) <span class="carte-meta">30 nov.</span>
 - [Après Benghazi, la Russie traque le « navire-mère » ukrainien](../2026/11/2026-11-29.md#apres-benghazi-la-russie-traque-le-navire-mere-ukrainien) <span class="carte-meta">29 nov.</span>
 - [L'Ukraine étend sa guerre navale loin de la mer Noire](../2026/11/2026-11-28.md#lukraine-etend-sa-guerre-navale-loin-de-la-mer-noire) <span class="carte-meta">28 nov.</span>
 - [Semaine record d'actions hostiles contre l'Europe](../2026/11/2026-11-28.md#semaine-record-dactions-hostiles-contre-leurope) <span class="carte-meta">28 nov.</span>

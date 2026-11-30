@@ -8,12 +8,15 @@ search:
 
 # Moyen-Orient
 
-21 actus sur ce thème · [tous les thèmes](../tags.md)
+24 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge](../2026/11/2026-11-30.md#yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge) <span class="carte-meta">30 nov.</span>
+- [Golfe d'Aden : retour des pirates, un porte-conteneurs abordé](../2026/11/2026-11-30.md#golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde) <span class="carte-meta">30 nov.</span>
+- [Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément](../2026/11/2026-11-30.md#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement) <span class="carte-meta">30 nov.</span>
 - [Israël : Nétanyahou cède la première place à Eisenkot pour sauver une union nationale](../2026/11/2026-11-29.md#israel-netanyahou-cede-la-premiere-place-a-eisenkot-pour-sauver-une-union-nationale) <span class="carte-meta">29 nov.</span>
 - [Iran : le blocus maritime américain asphyxie l'économie](../2026/11/2026-11-27.md#iran-le-blocus-maritime-americain-asphyxie-leconomie) <span class="carte-meta">27 nov.</span>
 - [Libye : Khalifa Haftar reçu pour la première fois par Erdogan](../2026/11/2026-11-26.md#libye-khalifa-haftar-recu-pour-la-premiere-fois-par-erdogan) <span class="carte-meta">26 nov.</span>

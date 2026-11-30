@@ -15,122 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/11/2026-11-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/11/2026-11-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 29 novembre 2026](2026/11/2026-11-29.md) { .jour }
+## [Lundi 30 novembre 2026](2026/11/2026-11-30.md) { .jour }
 
 **10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Espagne : législatives anticipées ce dimanche, la droite en position de force { #espagne-legislatives-anticipees-ce-dimanche-la-droite-en-position-de-force data-fav="2026/11/2026-11-29/#espagne-legislatives-anticipees-ce-dimanche-la-droite-en-position-de-force" }
+### Espagne : la droite gagne les législatives, Vox aux portes du gouvernement { #espagne-la-droite-gagne-les-legislatives-vox-aux-portes-du-gouvernement data-fav="2026/11/2026-11-30/#espagne-la-droite-gagne-les-legislatives-vox-aux-portes-du-gouvernement" }
 
-Les Espagnols votent ce 29 novembre lors d'élections anticipées convoquées par Pedro Sánchez, dont le gouvernement n'a pas réussi à faire adopter de budget depuis trois ans faute de majorité stable. Les sondages donnent environ 15 points d'avance au bloc de droite (PP et Vox) sur la gauche, alors que le PP et le PSOE sont au coude à coude. L'enjeu principal est une éventuelle entrée de Vox au gouvernement. Le logement, l'inflation et des affaires de corruption touchant l'entourage de Sánchez ont dominé la campagne.
+Le Parti populaire (PP) d'Alberto Núñez Feijóo arrive en tête des législatives du 29 novembre avec 132 sièges (32,5 % des voix), contre 116 pour le PSOE de Pedro Sánchez ; avec le parti d'extrême droite Vox, la droite dépasse la majorité absolue de 176 sièges au Congrès. La participation, proche de 80 %, est très élevée. Si une coalition PP-Vox se forme, l'extrême droite entrera au gouvernement pour la première fois depuis la fin du franquisme, dans la quatrième économie de la zone euro.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/analyse-legislatives-en-espagne-et-si-pedro-sanchez-concretisait-sa-prophetie-de-la-remontada_289941){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/politique-la-droite-conservatrice-remporte-les-legislatives-espagnoles-l-extreme-droite-aux-portes-du-gouvernement_291360){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Israël : Nétanyahou cède la première place à Eisenkot pour sauver une union nationale { #israel-netanyahou-cede-la-premiere-place-a-eisenkot-pour-sauver-une-union-nationale data-fav="2026/11/2026-11-29/#israel-netanyahou-cede-la-premiere-place-a-eisenkot-pour-sauver-une-union-nationale" }
+### Ukraine : frappes record en Russie, Zelensky propose de geler le front { #ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front data-fav="2026/11/2026-11-30/#ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front" }
 
-Le Likoud a perdu sa majorité aux législatives d'octobre, et Gadi Eisenkot, chargé de former le gouvernement, a conclu cette semaine des accords avec Les Démocrates et Israël Beytenou. Samedi, Benyamin Nétanyahou lui a proposé d'occuper en premier le poste de Premier ministre dans un gouvernement à direction tournante, lui-même devenant Premier ministre suppléant. Les deux hommes devaient se rencontrer ce dimanche matin pour des négociations décisives.
+L'armée ukrainienne a lancé plus de 2 000 drones explosifs sur la Russie ce week-end ; une quarantaine de sites militaires et pétroliers russes ont été touchés en 50 jours, ce qui aurait réduit d'un tiers la production de carburant russe selon l'Agence internationale de l'énergie. Kiev poursuit ces frappes malgré l'opposition de Washington. Le 29 novembre, Volodymyr Zelensky a proposé un cessez-le-feu sur toute la ligne de contact actuelle pour passer à la diplomatie.
 
-[Courrier international](https://www.courrierinternational.com/article/israel-apres-une-concession-surprise-de-netanyahou-eisenkot-accepte-une-rencontre-pour-d-ultimes-negociations_291162){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261130-l-ukraine-continue-%C3%A0-frapper-la-russie-malgr%C3%A9-les-pressions-am%C3%A9ricaines){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales { #taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales data-fav="2026/11/2026-11-29/#taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales" }
+### Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge { #yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge data-fav="2026/11/2026-11-30/#yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge" }
 
-Aux élections locales de samedi, le Kuomintang, plus conciliant envers Pékin, a conservé Taipei, New Taipei et Keelung. Le Parti démocrate progressiste remporte toutefois 10 des 22 villes et comtés, contre 5 en 2022. Ce scrutin servait de test avant la présidentielle de 2028, où la relation avec la Chine sera centrale.
+La coalition menée par l'Arabie saoudite a ordonné le 29 novembre l'évacuation des civils du port de Ras Isa, tenu par les Houthis, puis confirmé l'avoir frappé. En réponse, les Houthis pro-iraniens menacent de viser Djeddah et tous les ports saoudiens de la mer Rouge. Les échanges de frappes sont quasi quotidiens depuis la reprise du conflit ces derniers mois, alors que les forces gouvernementales soutenues par Riyad reculent.
 
-[Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-seisme-a-los-angeles-elections-a-taiwan-frappes-en-birmanie-et-revers-argentin-aux-iles-malouines-les-informations-de-la-nuit_291164){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261129-y%C3%A9men-les-houthis-et-les-saoudiens-se-menacent-mutuellement-de-frapper-des-infrastructures-portuaires){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Malouines : le Tribunal du droit de la mer rejette la demande argentine contre le projet pétrolier Sea Lion { #malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion data-fav="2026/11/2026-11-29/#malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion" }
+### Éthiopie : l'armée fédérale avance vers la frontière érythréenne { #ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne data-fav="2026/11/2026-11-30/#ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne" }
 
-Le Tribunal international du droit de la mer a rejeté samedi, par 18 voix contre 3, les mesures conservatoires que demandait Buenos Aires pour suspendre le projet pétrolier britannique Sea Lion au large des Malouines. Selon le tribunal, statuer impliquait de trancher d'abord la question de la souveraineté sur l'archipel, ce qui dépasse sa compétence. Javier Milei assure que ce ne sera « pas le dernier mot » de l'Argentine, 44 ans après la guerre de 1982.
+Les combats entre l'armée fédérale éthiopienne et les Forces de défense du Tigré (TDF) se sont intensifiés les 28 et 29 novembre dans le nord du Tigré. L'armée a pris plusieurs localités et se rapproche du territoire de l'Érythrée, pays qui soutient les TDF, ce qui fait craindre une extension régionale du conflit dans la Corne de l'Afrique.
 
-[Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-seisme-a-los-angeles-elections-a-taiwan-frappes-en-birmanie-et-revers-argentin-aux-iles-malouines-les-informations-de-la-nuit_291164){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261130-%C3%A9thiopie-l-arm%C3%A9e-f%C3%A9d%C3%A9rale-se-rapproche-toujours-plus-de-la-fronti%C3%A8re-avec-l-%C3%A9rythr%C3%A9e){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Guinée-Bissau : la Cédéao s'inquiète du report des élections à 2028 { #guinee-bissau-la-cedeao-sinquiete-du-report-des-elections-a-2028 data-fav="2026/11/2026-11-29/#guinee-bissau-la-cedeao-sinquiete-du-report-des-elections-a-2028" }
+### Niger : la junte sanctionne trois compagnies pétrolières chinoises { #niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises data-fav="2026/11/2026-11-30/#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises" }
 
-La junte au pouvoir depuis un an a repoussé de deux ans les élections présidentielle et législatives prévues en décembre, prolongeant la transition jusqu'au 26 novembre 2028. Elle invoque un manque de moyens et la préparation des premières municipales du pays. La Cédéao exprime sa « profonde préoccupation », demande de raccourcir ce calendrier et appelle à reprendre le dialogue avec le Sénégal, médiateur. Un sommet de l'organisation se tient à Abuja dans deux semaines.
+Le régime militaire nigérien a annoncé le 28 novembre des sanctions contre trois sociétés pétrolières chinoises, accusées de ne pas avoir respecté leurs engagements. Niamey veut reprendre le contrôle des revenus des exportations de pétrole et accélérer le développement de sa production nationale.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261129-guin%C3%A9e-bissau-la-c%C3%A9d%C3%A9ao-exprime-sa-profonde-pr%C3%A9occupation-apr%C3%A8s-le-report-des-%C3%A9lections-de-deux-ans){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261129-le-niger-sanctionne-trois-soci%C3%A9t%C3%A9s-p%C3%A9troli%C3%A8res-chinoises){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Après Benghazi, la Russie traque le « navire-mère » ukrainien { #apres-benghazi-la-russie-traque-le-navire-mere-ukrainien data-fav="2026/11/2026-11-29/#apres-benghazi-la-russie-traque-le-navire-mere-ukrainien" }
+### Méditerranée : un second convoi russe fait demi-tour après Benghazi { #mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi data-fav="2026/11/2026-11-30/#mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi" }
 
-Une semaine après le naufrage de la corvette Merkury (projet 20380), touchée par des drones de surface à Benghazi, Moscou renforce la protection de ses positions en Libye. D'après Intelligence Online, la Russie veut y déployer un avion de patrouille maritime Il-38 pour retrouver le navire-mère qui aurait lancé ces drones, et livrer des radars de surveillance côtière Monolit-B aux forces de Haftar. Un convoi russe en route vers la Libye aurait fait demi-tour. Benghazi se trouve à environ 2 100 km des côtes contrôlées par l'Ukraine, ce qui rend peu probable un lancement depuis l'Ukraine. Depuis la chute d'Assad, la Libye est devenue la principale base logistique russe vers l'Afrique.
+Un convoi russe escorté par la frégate Admiral Golovko (projet 22350), comprenant le pétrolier Yelnya et trois transports d'armes liés à l'État, a renoncé à traverser la Méditerranée. Il naviguait environ un jour derrière le convoi frappé à Benghazi le 22 novembre par des drones de surface ukrainiens, attaque qui a coulé la corvette Merkury à quai. Ces convois pourraient ravitailler l'Africa Corps russe, en difficulté au Mali ; aucun signe de récupération des équipements sensibles du Merkury n'est observé.
 
-[The War Zone](https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Italie : catapultes et propulsion nucléaire envisagées pour le successeur du Cavour { #italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour data-fav="2026/11/2026-11-29/#italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour" }
+### Russie : mise en service du sous-marin nucléaire Perm, premier Yasen-M armé de Tsirkon { #russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon data-fav="2026/11/2026-11-30/#russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon" }
 
-La nouvelle programmation de défense italienne (DPP 2026-2028) maintient des crédits d'études pour un futur porte-avions destiné à remplacer le Cavour (28 100 t, en service depuis 2009) dans les années 2040. La Marina militare étudie des catapultes électromagnétiques et des brins d'arrêt, ce qui marquerait la fin du modèle à avions à décollage court (Harrier puis F-35B). Elle envisage aussi la propulsion nucléaire, mais l'Italie devrait alors créer toute une filière nucléaire militaire, contrairement à la France qui en dispose depuis des décennies.
+Le 27 novembre à Severodvinsk, en présence de Vladimir Poutine, la marine russe a admis au service actif le Perm (K-572), cinquième sous-marin nucléaire lanceur de missiles de croisière de classe Yasen-M. C'est le premier conçu pour emporter en standard le missile hypersonique 3M22 Tsirkon. Affecté à la flotte du Pacifique, il devrait rejoindre Kamtchatka par la route maritime du Nord vers août-septembre 2027.
 
-[Mer et Marine](https://www.meretmarine.com/fr/defense/catapultes-propulsion-nucleaire-l-italie-etudie-un-changement-de-dimension-pour-son-futur-porte){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Allemagne : un budget de défense record que la Bundeswehr peine à dépenser { #allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser data-fav="2026/11/2026-11-29/#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser" }
+### Golfe d'Aden : retour des pirates, un porte-conteneurs abordé { #golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde data-fav="2026/11/2026-11-30/#golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde" }
 
-Le Bundestag a adopté pour 2027 un budget de défense de 139,4 milliards d'euros, fonds spécial compris, soit plus du double des 63,4 milliards prévus pour les armées françaises. 60 milliards iront aux acquisitions. Mais selon Der Spiegel, environ 14 milliards du budget 2026 (13 %) ne seront pas consommés d'ici la fin de l'année. En cause notamment, des contrats non finalisés comme Arminius, qui prévoit plus de 1 800 blindés Boxer pour environ 25 milliards d'euros.
+Le 28 novembre, des pirates armés ont abordé le porte-conteneurs Marsa Virgo (147 m, pavillon panaméen) à 64 milles au sud-ouest de Bal'haf, au Yémen. L'équipage de 19 marins s'est réfugié dans la citadelle et les assaillants ont abandonné le navire, selon l'UKMTO britannique. La fin de la mousson rend la zone plus propice aux attaques : la marine indienne avait déjà libéré un boutre détourné début novembre.
 
-[Zone Militaire](https://www.opex360.com/2026/11/28/le-ministere-allemand-de-la-defense-peine-a-depenser-lintegralite-de-son-budget/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Mer et Marine](https://www.meretmarine.com/fr/marine-marchande/golfe-d-aden-un-petit-porte-conteneurs-aborde-par-des-pirates){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger { #drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger data-fav="2026/11/2026-11-29/#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger" }
+### Naval Group dévoile le SCX-26, concept de croiseur porte-drones { #naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones data-fav="2026/11/2026-11-30/#naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones" }
 
-Le général Jérôme Bellanger, chef d'état-major de l'armée de l'Air et de l'Espace, estime qu'un achat de drones « ailiers » (CCA) sur étagère est probable faute d'offre française, les solutions actuelles étant américaines. La DGA a lancé une demande d'information internationale. Le projet HypAIRion, mené avec deux Mirage 2000D, doit tester des algorithmes d'IA en vol, en vue d'une expérimentation chasseur + CCA en 2028. Le Rafale F5 ne sera donc plus associé à un drone unique dérivé du nEUROn, mais à plusieurs types de drones.
+Naval Group a présenté un concept de navire de combat de surface à l'horizon 2040, testé en bassin de carène, pensé pour mettre en œuvre drones aériens, de surface et sous-marins et faire face à la saturation des défenses, à la guerre électronique et aux menaces hypervéloces. Ce n'est pas un projet de construction mais un laboratoire d'idées : il réserve de larges volumes pour intégrer de nouvelles capacités au fil de sa vie, leçon des engagements récents.
 
-[Zone Militaire](https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Mer et Marine](https://www.meretmarine.com/fr/defense/naval-group-devoile-un-concept-de-croiseur-porte-drones){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Baltique : Stark présente un drone de surface armé de 24 m { #baltique-stark-presente-un-drone-de-surface-arme-de-24-m data-fav="2026/11/2026-11-29/#baltique-stark-presente-un-drone-de-surface-arme-de-24-m" }
+### Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément { #starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement data-fav="2026/11/2026-11-30/#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement" }
 
-L'industriel européen Stark a dévoilé le Vanta 24, un drone de surface conçu pour la sécurité de la Baltique. Ses missions : escorter des navires, protéger les câbles et pipelines sous-marins et surveiller la « flotte fantôme » russe. Il pourra emporter 50 tonnes de charge utile, dont un radar longue portée, des missiles antinavires et un canon de 30 mm, filer à plus de 35 nœuds et rester en mer plusieurs semaines. Il est produit en Allemagne et au Royaume-Uni et succède aux Vanta 6 et 12.
+Selon le Washington Post, un rapport secret du CENTCOM affirme que l'armée iranienne a utilisé à deux reprises Starlink pour commander et superviser des attaques de drones contre des bases américaines dans le Golfe, dont une frappe ayant tué six militaires américains au Koweït le 1er mars. SpaceX dément formellement et réclame une rectification. L'affaire relance la question du contrôle des constellations commerciales en temps de guerre.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/telecommunications-l-iran-aurait-utilise-le-reseau-starlink-pour-attaquer-des-bases-americaines-dans-le-golfe_291294){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/moyen-orient/20261129-l-iran-a-utilis%C3%A9-starlink-lors-d-attaques-contre-les-forces-am%C3%A9ricaines-selon-le-washington-post){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +138,13 @@ L'industriel européen Stark a dévoilé le Vanta 24, un drone de surface conçu
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Espagne : législatives anticipées ce dimanche, la droite en position de force
+    - Israël : Nétanyahou cède la première place à Eisenkot pour sauver une union nationale
+    - Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales
+    - *et 7 autres…*
 
 - [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">10 actus · 3 min</span>
 
@@ -174,16 +181,9 @@ L'industriel européen Stark a dévoilé le Vanta 24, un drone de surface conçu
     - Turquie-PKK : 14 nouvelles bases évacuées dans le nord de l'Irak
     - *et 4 autres…*
 
-- [**Lundi 23 novembre 2026**](2026/11/2026-11-23.md) <span class="carte-meta">8 actus · 4 min</span>
-
-    - Ukraine : au moins une douzaine de morts dans des frappes russes autour de Kiev
-    - Soudan : drones sur Khartoum, l'Éthiopie mise en cause
-    - Climat : la COP31 d'Antalya s'achève sans accord
-    - *et 5 autres…*
-
 </div>
 
-[Les 18 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 19 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

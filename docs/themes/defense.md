@@ -8,12 +8,15 @@ search:
 
 # défense
 
-69 actus sur ce thème · [tous les thèmes](../tags.md)
+72 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Ukraine : frappes record en Russie, Zelensky propose de geler le front](../2026/11/2026-11-30.md#ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front) <span class="carte-meta">30 nov.</span>
+- [Éthiopie : l'armée fédérale avance vers la frontière érythréenne](../2026/11/2026-11-30.md#ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne) <span class="carte-meta">30 nov.</span>
+- [Naval Group dévoile le SCX-26, concept de croiseur porte-drones](../2026/11/2026-11-30.md#naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones) <span class="carte-meta">30 nov.</span>
 - [Italie : catapultes et propulsion nucléaire envisagées pour le successeur du Cavour](../2026/11/2026-11-29.md#italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour) <span class="carte-meta">29 nov.</span>
 - [Allemagne : un budget de défense record que la Bundeswehr peine à dépenser](../2026/11/2026-11-29.md#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser) <span class="carte-meta">29 nov.</span>
 - [Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger](../2026/11/2026-11-29.md#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger) <span class="carte-meta">29 nov.</span>

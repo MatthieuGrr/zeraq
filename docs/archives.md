@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-18 veilles et 166 actus, de la plus récente à la plus ancienne.
+19 veilles et 176 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Novembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">10 actus</span>  
+Espagne : la droite gagne les législatives, Vox aux portes du… · Ukraine : frappes record en Russie, Zelensky propose de geler le front · Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la… · Éthiopie : l'armée fédérale avance vers la frontière érythréenne · Niger : la junte sanctionne trois compagnies pétrolières chinoises · Méditerranée : un second convoi russe fait demi-tour après Benghazi · Russie : mise en service du sous-marin nucléaire Perm, premier… · Golfe d'Aden : retour des pirates, un porte-conteneurs abordé · Naval Group dévoile le SCX-26, concept de croiseur porte-drones · Starlink utilisé par l'Iran contre les forces américaines ? SpaceX…
 
 [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">10 actus</span>  
 Espagne : législatives anticipées ce dimanche, la droite en position… · Israël : Nétanyahou cède la première place à Eisenkot pour sauver… · Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales · Malouines : le Tribunal du droit de la mer rejette la demande… · Guinée-Bissau : la Cédéao s'inquiète du report des élections à 2028 · Après Benghazi, la Russie traque le « navire-mère » ukrainien · Italie : catapultes et propulsion nucléaire envisagées pour le… · Allemagne : un budget de défense record que la Bundeswehr peine à… · Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un… · Baltique : Stark présente un drone de surface armé de 24 m

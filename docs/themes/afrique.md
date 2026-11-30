@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-28 actus sur ce thème · [tous les thèmes](../tags.md)
+30 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Éthiopie : l'armée fédérale avance vers la frontière érythréenne](../2026/11/2026-11-30.md#ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne) <span class="carte-meta">30 nov.</span>
+- [Niger : la junte sanctionne trois compagnies pétrolières chinoises](../2026/11/2026-11-30.md#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises) <span class="carte-meta">30 nov.</span>
 - [Guinée-Bissau : la Cédéao s'inquiète du report des élections à 2028](../2026/11/2026-11-29.md#guinee-bissau-la-cedeao-sinquiete-du-report-des-elections-a-2028) <span class="carte-meta">29 nov.</span>
 - [RDC : l'Ouganda annonce un retrait de Lubero](../2026/11/2026-11-28.md#rdc-louganda-annonce-un-retrait-de-lubero) <span class="carte-meta">28 nov.</span>
 - [Soudan : un général transfuge des FSR accuse ses anciens chefs de massacres à El-Fasher](../2026/11/2026-11-27.md#soudan-un-general-transfuge-des-fsr-accuse-ses-anciens-chefs-de-massacres-a-el-fasher) <span class="carte-meta">27 nov.</span>

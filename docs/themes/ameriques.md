@@ -8,12 +8,13 @@ search:
 
 # Amériques
 
-28 actus sur ce thème · [tous les thèmes](../tags.md)
+29 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément](../2026/11/2026-11-30.md#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement) <span class="carte-meta">30 nov.</span>
 - [Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger](../2026/11/2026-11-29.md#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger) <span class="carte-meta">29 nov.</span>
 - [Le futur porte-avions France Libre vu par l'US Navy](../2026/11/2026-11-28.md#le-futur-porte-avions-france-libre-vu-par-lus-navy) <span class="carte-meta">28 nov.</span>
 - [Nouveaux droits de douane américains : levée de boucliers](../2026/11/2026-11-27.md#nouveaux-droits-de-douane-americains-levee-de-boucliers) <span class="carte-meta">27 nov.</span>

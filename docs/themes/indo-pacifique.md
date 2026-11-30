@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-18 actus sur ce thème · [tous les thèmes](../tags.md)
+19 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Niger : la junte sanctionne trois compagnies pétrolières chinoises](../2026/11/2026-11-30.md#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises) <span class="carte-meta">30 nov.</span>
 - [Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales](../2026/11/2026-11-29.md#taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales) <span class="carte-meta">29 nov.</span>
 - [Malouines : le Tribunal du droit de la mer rejette la demande argentine contre le projet pétrolier Sea Lion](../2026/11/2026-11-29.md#malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion) <span class="carte-meta">29 nov.</span>
 - [Taïwan : élections locales sous le regard de Pékin](../2026/11/2026-11-28.md#taiwan-elections-locales-sous-le-regard-de-pekin) <span class="carte-meta">28 nov.</span>
