@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>67</small>](#marine){ .tag } [défense <small>72</small>](#defense){ .tag } [dissuasion <small>3</small>](#dissuasion){ .tag } [industrie <small>12</small>](#industrie){ .tag } [Europe <small>21</small>](#europe){ .tag } [Russie-Ukraine <small>43</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>24</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>19</small>](#indo-pacifique){ .tag } [Afrique <small>30</small>](#afrique){ .tag } [Amériques <small>29</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
+[marine <small>72</small>](#marine){ .tag } [défense <small>76</small>](#defense){ .tag } [dissuasion <small>3</small>](#dissuasion){ .tag } [industrie <small>12</small>](#industrie){ .tag } [Europe <small>23</small>](#europe){ .tag } [Russie-Ukraine <small>44</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>26</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>22</small>](#indo-pacifique){ .tag } [Afrique <small>30</small>](#afrique){ .tag } [Amériques <small>30</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
+- [Un trimaran militaire inédit repéré dans un chantier chinois](2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
+- [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>
+- [La deuxième FDI grecque arrive en Grèce](2026/12/2026-12-01.md#la-deuxieme-fdi-grecque-arrive-en-grece) <span class="carte-meta">1er déc.</span>
+- [Rheinmetall dévoile un drone de surface « arsenal »](2026/12/2026-12-01.md#rheinmetall-devoile-un-drone-de-surface-arsenal) <span class="carte-meta">1er déc.</span>
 - [Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge](2026/11/2026-11-30.md#yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge) <span class="carte-meta">30 nov.</span>
-- [Méditerranée : un second convoi russe fait demi-tour après Benghazi](2026/11/2026-11-30.md#mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi) <span class="carte-meta">30 nov.</span>
-- [Russie : mise en service du sous-marin nucléaire Perm, premier Yasen-M armé de Tsirkon](2026/11/2026-11-30.md#russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon) <span class="carte-meta">30 nov.</span>
-- [Golfe d'Aden : retour des pirates, un porte-conteneurs abordé](2026/11/2026-11-30.md#golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde) <span class="carte-meta">30 nov.</span>
-- [Naval Group dévoile le SCX-26, concept de croiseur porte-drones](2026/11/2026-11-30.md#naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones) <span class="carte-meta">30 nov.</span>
-- [Après Benghazi, la Russie traque le « navire-mère » ukrainien](2026/11/2026-11-29.md#apres-benghazi-la-russie-traque-le-navire-mere-ukrainien) <span class="carte-meta">29 nov.</span>
 
-[Les 67 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 72 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
+- [Kim Jong-un en visite d'État en Chine](2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
+- [La deuxième FDI grecque arrive en Grèce](2026/12/2026-12-01.md#la-deuxieme-fdi-grecque-arrive-en-grece) <span class="carte-meta">1er déc.</span>
+- [Rheinmetall dévoile un drone de surface « arsenal »](2026/12/2026-12-01.md#rheinmetall-devoile-un-drone-de-surface-arsenal) <span class="carte-meta">1er déc.</span>
+- [La Turquie envisagerait de déployer ses S-400 en Arabie saoudite](2026/12/2026-12-01.md#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite) <span class="carte-meta">1er déc.</span>
 - [Ukraine : frappes record en Russie, Zelensky propose de geler le front](2026/11/2026-11-30.md#ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front) <span class="carte-meta">30 nov.</span>
 - [Éthiopie : l'armée fédérale avance vers la frontière érythréenne](2026/11/2026-11-30.md#ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne) <span class="carte-meta">30 nov.</span>
-- [Naval Group dévoile le SCX-26, concept de croiseur porte-drones](2026/11/2026-11-30.md#naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones) <span class="carte-meta">30 nov.</span>
-- [Italie : catapultes et propulsion nucléaire envisagées pour le successeur du Cavour](2026/11/2026-11-29.md#italie-catapultes-et-propulsion-nucleaire-envisagees-pour-le-successeur-du-cavour) <span class="carte-meta">29 nov.</span>
-- [Allemagne : un budget de défense record que la Bundeswehr peine à dépenser](2026/11/2026-11-29.md#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser) <span class="carte-meta">29 nov.</span>
-- [Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger](2026/11/2026-11-29.md#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger) <span class="carte-meta">29 nov.</span>
 
-[Les 72 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 76 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
@@ -57,47 +57,47 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Europe { #europe }
 
+- [L'Estonie ferme sa frontière terrestre avec la Russie](2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
+- [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 - [Allemagne : un budget de défense record que la Bundeswehr peine à dépenser](2026/11/2026-11-29.md#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser) <span class="carte-meta">29 nov.</span>
 - [Baltique : Stark présente un drone de surface armé de 24 m](2026/11/2026-11-29.md#baltique-stark-presente-un-drone-de-surface-arme-de-24-m) <span class="carte-meta">29 nov.</span>
 - [UE : pas d'accord sur le budget 2028-2034](2026/11/2026-11-28.md#ue-pas-daccord-sur-le-budget-2028-2034) <span class="carte-meta">28 nov.</span>
 - [Semaine record d'actions hostiles contre l'Europe](2026/11/2026-11-28.md#semaine-record-dactions-hostiles-contre-leurope) <span class="carte-meta">28 nov.</span>
-- [Négociations Russie-Ukraine : Kaja Kallas mise sur la touche](2026/11/2026-11-26.md#negociations-russie-ukraine-kaja-kallas-mise-sur-la-touche) <span class="carte-meta">26 nov.</span>
-- [Pêche : accord entre la Mauritanie et l'UE](2026/11/2026-11-25.md#peche-accord-entre-la-mauritanie-et-lue) <span class="carte-meta">25 nov.</span>
 
-[Les 21 actus « Europe » →](themes/europe.md){ .lien-suite }
+[Les 23 actus « Europe » →](themes/europe.md){ .lien-suite }
 
 ## Russie-Ukraine { #russie-ukraine }
 
+- [L'Estonie ferme sa frontière terrestre avec la Russie](2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
 - [Ukraine : frappes record en Russie, Zelensky propose de geler le front](2026/11/2026-11-30.md#ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front) <span class="carte-meta">30 nov.</span>
 - [Méditerranée : un second convoi russe fait demi-tour après Benghazi](2026/11/2026-11-30.md#mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi) <span class="carte-meta">30 nov.</span>
 - [Russie : mise en service du sous-marin nucléaire Perm, premier Yasen-M armé de Tsirkon](2026/11/2026-11-30.md#russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon) <span class="carte-meta">30 nov.</span>
 - [Après Benghazi, la Russie traque le « navire-mère » ukrainien](2026/11/2026-11-29.md#apres-benghazi-la-russie-traque-le-navire-mere-ukrainien) <span class="carte-meta">29 nov.</span>
 - [L'Ukraine étend sa guerre navale loin de la mer Noire](2026/11/2026-11-28.md#lukraine-etend-sa-guerre-navale-loin-de-la-mer-noire) <span class="carte-meta">28 nov.</span>
-- [Semaine record d'actions hostiles contre l'Europe](2026/11/2026-11-28.md#semaine-record-dactions-hostiles-contre-leurope) <span class="carte-meta">28 nov.</span>
 
-[Les 43 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
+[Les 44 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
 
 ## Moyen-Orient { #moyen-orient }
 
+- [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
+- [La Turquie envisagerait de déployer ses S-400 en Arabie saoudite](2026/12/2026-12-01.md#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite) <span class="carte-meta">1er déc.</span>
 - [Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge](2026/11/2026-11-30.md#yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge) <span class="carte-meta">30 nov.</span>
 - [Golfe d'Aden : retour des pirates, un porte-conteneurs abordé](2026/11/2026-11-30.md#golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde) <span class="carte-meta">30 nov.</span>
 - [Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément](2026/11/2026-11-30.md#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement) <span class="carte-meta">30 nov.</span>
 - [Israël : Nétanyahou cède la première place à Eisenkot pour sauver une union nationale](2026/11/2026-11-29.md#israel-netanyahou-cede-la-premiere-place-a-eisenkot-pour-sauver-une-union-nationale) <span class="carte-meta">29 nov.</span>
-- [Iran : le blocus maritime américain asphyxie l'économie](2026/11/2026-11-27.md#iran-le-blocus-maritime-americain-asphyxie-leconomie) <span class="carte-meta">27 nov.</span>
-- [Libye : Khalifa Haftar reçu pour la première fois par Erdogan](2026/11/2026-11-26.md#libye-khalifa-haftar-recu-pour-la-premiere-fois-par-erdogan) <span class="carte-meta">26 nov.</span>
 
-[Les 24 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 26 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
+- [Kim Jong-un en visite d'État en Chine](2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
+- [Un trimaran militaire inédit repéré dans un chantier chinois](2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
+- [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>
 - [Niger : la junte sanctionne trois compagnies pétrolières chinoises](2026/11/2026-11-30.md#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises) <span class="carte-meta">30 nov.</span>
 - [Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales](2026/11/2026-11-29.md#taiwan-le-kmt-garde-taipei-le-pdp-progresse-aux-elections-locales) <span class="carte-meta">29 nov.</span>
 - [Malouines : le Tribunal du droit de la mer rejette la demande argentine contre le projet pétrolier Sea Lion](2026/11/2026-11-29.md#malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-argentine-contre-le-projet-petrolier-sea-lion) <span class="carte-meta">29 nov.</span>
-- [Taïwan : élections locales sous le regard de Pékin](2026/11/2026-11-28.md#taiwan-elections-locales-sous-le-regard-de-pekin) <span class="carte-meta">28 nov.</span>
-- [Nouveaux droits de douane américains : levée de boucliers](2026/11/2026-11-27.md#nouveaux-droits-de-douane-americains-levee-de-boucliers) <span class="carte-meta">27 nov.</span>
-- [Marine nationale : patrouille conjointe avec les Philippines en mer de Sulu](2026/11/2026-11-27.md#marine-nationale-patrouille-conjointe-avec-les-philippines-en-mer-de-sulu) <span class="carte-meta">27 nov.</span>
 
-[Les 19 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
+[Les 22 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
 
 ## Afrique { #afrique }
 
@@ -112,14 +112,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Amériques { #ameriques }
 
+- [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 - [Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément](2026/11/2026-11-30.md#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement) <span class="carte-meta">30 nov.</span>
 - [Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger](2026/11/2026-11-29.md#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger) <span class="carte-meta">29 nov.</span>
 - [Le futur porte-avions France Libre vu par l'US Navy](2026/11/2026-11-28.md#le-futur-porte-avions-france-libre-vu-par-lus-navy) <span class="carte-meta">28 nov.</span>
 - [Nouveaux droits de douane américains : levée de boucliers](2026/11/2026-11-27.md#nouveaux-droits-de-douane-americains-levee-de-boucliers) <span class="carte-meta">27 nov.</span>
 - [Espace : manœuvre conjointe franco-américaine autour d'un satellite « compétiteur »](2026/11/2026-11-26.md#espace-manuvre-conjointe-franco-americaine-autour-dun-satellite-competiteur) <span class="carte-meta">26 nov.</span>
-- [Espace : les satellites patrouilleurs français YODA lancés par des Américains ?](2026/11/2026-11-25.md#espace-les-satellites-patrouilleurs-francais-yoda-lances-par-des-americains) <span class="carte-meta">25 nov.</span>
 
-[Les 29 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 30 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

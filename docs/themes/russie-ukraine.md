@@ -8,9 +8,13 @@ search:
 
 # Russie-Ukraine
 
-43 actus sur ce thème · [tous les thèmes](../tags.md)
+44 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [L'Estonie ferme sa frontière terrestre avec la Russie](../2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

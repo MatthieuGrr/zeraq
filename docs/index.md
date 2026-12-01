@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/11/2026-11-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Lundi 30 novembre 2026](2026/11/2026-11-30.md) { .jour }
+## [Mardi 1er décembre 2026](2026/12/2026-12-01.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Espagne : la droite gagne les législatives, Vox aux portes du gouvernement { #espagne-la-droite-gagne-les-legislatives-vox-aux-portes-du-gouvernement data-fav="2026/11/2026-11-30/#espagne-la-droite-gagne-les-legislatives-vox-aux-portes-du-gouvernement" }
+### L'Estonie ferme sa frontière terrestre avec la Russie { #lestonie-ferme-sa-frontiere-terrestre-avec-la-russie data-fav="2026/12/2026-12-01/#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie" }
 
-Le Parti populaire (PP) d'Alberto Núñez Feijóo arrive en tête des législatives du 29 novembre avec 132 sièges (32,5 % des voix), contre 116 pour le PSOE de Pedro Sánchez ; avec le parti d'extrême droite Vox, la droite dépasse la majorité absolue de 176 sièges au Congrès. La participation, proche de 80 %, est très élevée. Si une coalition PP-Vox se forme, l'extrême droite entrera au gouvernement pour la première fois depuis la fin du franquisme, dans la quatrième économie de la zone euro.
+Depuis ce mardi 1er décembre, les points de passage routiers de Narva, Koidula, Luhamaa et Saatse sont fermés aux piétons comme aux véhicules, pour six mois au moins (jusqu'au 1er juin 2027). Tallinn justifie cette décision par une série d'attaques attribuées au renseignement militaire russe (GRU) contre des entreprises de défense estoniennes, dont l'incendie de Milrem Robotics en août et une tentative contre le fabricant de drones Threod Systems le 14 novembre. Narva était l'un des derniers points de passage terrestres ouverts entre l'UE et la Russie ; le chef de la diplomatie estonienne présente la mesure comme une protection de tout l'espace Schengen.
 
-[Courrier international](https://www.courrierinternational.com/article/politique-la-droite-conservatrice-remporte-les-legislatives-espagnoles-l-extreme-droite-aux-portes-du-gouvernement_291360){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/01/apres-plusieurs-attaques-attribuees-a-moscou-lestonie-ferme-sa-frontiere-avec-la-russie/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ukraine : frappes record en Russie, Zelensky propose de geler le front { #ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front data-fav="2026/11/2026-11-30/#ukraine-frappes-record-en-russie-zelensky-propose-de-geler-le-front" }
+### Kim Jong-un en visite d'État en Chine { #kim-jong-un-en-visite-detat-en-chine data-fav="2026/12/2026-12-01/#kim-jong-un-en-visite-detat-en-chine" }
 
-L'armée ukrainienne a lancé plus de 2 000 drones explosifs sur la Russie ce week-end ; une quarantaine de sites militaires et pétroliers russes ont été touchés en 50 jours, ce qui aurait réduit d'un tiers la production de carburant russe selon l'Agence internationale de l'énergie. Kiev poursuit ces frappes malgré l'opposition de Washington. Le 29 novembre, Volodymyr Zelensky a proposé un cessez-le-feu sur toute la ligne de contact actuelle pour passer à la diplomatie.
+Le dirigeant nord-coréen a quitté Pyongyang lundi soir dans son train blindé et a franchi vers minuit le pont Sinuiju–Dandong, en route vers Pékin, accompagné de hauts responsables du Parti et du gouvernement. La visite intervient un mois et demi après l'inauguration, le 15 octobre, d'un nouveau pont sur le Yalou destiné à développer les échanges entre les deux pays. Elle illustre le poids diplomatique accru de Pyongyang, courtisé à la fois par Moscou et par Washington.
 
-[RFI](https://www.rfi.fr/fr/europe/20261130-l-ukraine-continue-%C3%A0-frapper-la-russie-malgr%C3%A9-les-pressions-am%C3%A9ricaines){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/asie-la-visite-de-kim-jong-un-en-chine-reflet-d-un-rapprochement-strategique_291789){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge { #yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge data-fav="2026/11/2026-11-30/#yemen-riyad-et-les-houthis-menacent-mutuellement-leurs-ports-de-la-mer-rouge" }
+### Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman { #yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman data-fav="2026/12/2026-12-01/#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman" }
 
-La coalition menée par l'Arabie saoudite a ordonné le 29 novembre l'évacuation des civils du port de Ras Isa, tenu par les Houthis, puis confirmé l'avoir frappé. En réponse, les Houthis pro-iraniens menacent de viser Djeddah et tous les ports saoudiens de la mer Rouge. Les échanges de frappes sont quasi quotidiens depuis la reprise du conflit ces derniers mois, alors que les forces gouvernementales soutenues par Riyad reculent.
+Le président du Conseil politique suprême des houthistes, Mahdi Al-Mashat, affirme avoir transmis à Oman une proposition de cessez-le-feu global avec l'Arabie saoudite, sur terre, en mer et dans les airs. Le même soir, la coalition menée par Riyad signalait un incendie dans une installation gazière du sud du royaume visée par les rebelles. Les échanges de frappes sont quasi quotidiens depuis que les houthistes se sont emparés en septembre du littoral occidental yéménite, qui borde le détroit de Bab el-Mandeb.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261129-y%C3%A9men-les-houthis-et-les-saoudiens-se-menacent-mutuellement-de-frapper-des-infrastructures-portuaires){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-emmanuel-macron-houthistes-philippines-condamnation-d-emilie-konig-les-informations-de-la-nuit_291723){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Éthiopie : l'armée fédérale avance vers la frontière érythréenne { #ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne data-fav="2026/11/2026-11-30/#ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne" }
+### Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française { #macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise data-fav="2026/12/2026-12-01/#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise" }
 
-Les combats entre l'armée fédérale éthiopienne et les Forces de défense du Tigré (TDF) se sont intensifiés les 28 et 29 novembre dans le nord du Tigré. L'armée a pris plusieurs localités et se rapproche du territoire de l'Érythrée, pays qui soutient les TDF, ce qui fait craindre une extension régionale du conflit dans la Corne de l'Afrique.
+Interrogé par Politico, Emmanuel Macron a estimé qu'il était « toujours mieux » que le président américain reste en dehors de l'élection de 2027, rappelant ne s'être « jamais ingéré dans la politique américaine ». Donald Trump avait décrit fin octobre la France comme « pillée et incendiée par des migrants, des djihadistes et des communistes » et jugé que Marine Le Pen avait été « mal traitée ». L'épisode s'inscrit dans les inquiétudes européennes face aux ingérences étrangères dans les scrutins.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261130-%C3%A9thiopie-l-arm%C3%A9e-f%C3%A9d%C3%A9rale-se-rapproche-toujours-plus-de-la-fronti%C3%A8re-avec-l-%C3%A9rythr%C3%A9e){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-emmanuel-macron-houthistes-philippines-condamnation-d-emilie-konig-les-informations-de-la-nuit_291723){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Niger : la junte sanctionne trois compagnies pétrolières chinoises { #niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises data-fav="2026/11/2026-11-30/#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises" }
+### Un trimaran militaire inédit repéré dans un chantier chinois { #un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois data-fav="2026/12/2026-12-01/#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois" }
 
-Le régime militaire nigérien a annoncé le 28 novembre des sanctions contre trois sociétés pétrolières chinoises, accusées de ne pas avoir respecté leurs engagements. Niamey veut reprendre le contrôle des revenus des exportations de pétrole et accélérer le développement de sa production nationale.
+Des images satellites montrent un navire trimaran jusqu'ici inconnu au chantier Jiangnan (île de Changxing, Shanghai), apparu entre le 20 et le 25 novembre. Long d'environ 55 m pour 15 m de large, sans passerelle clairement visible, il pourrait être un « navire arsenal » doté d'une importante batterie de missiles, peut-être sans équipage ; certaines zones semblent conçues pour accueillir des conteneurs standards. Il s'ajoute à une série de coques expérimentales dévoilées par la marine chinoise, qui ne communique pas sur ses nouveaux programmes.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261129-le-niger-sanctionne-trois-soci%C3%A9t%C3%A9s-p%C3%A9troli%C3%A8res-chinoises){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Méditerranée : un second convoi russe fait demi-tour après Benghazi { #mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi data-fav="2026/11/2026-11-30/#mediterranee-un-second-convoi-russe-fait-demi-tour-apres-benghazi" }
+### Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough { #mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough data-fav="2026/12/2026-12-01/#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough" }
 
-Un convoi russe escorté par la frégate Admiral Golovko (projet 22350), comprenant le pétrolier Yelnya et trois transports d'armes liés à l'État, a renoncé à traverser la Méditerranée. Il naviguait environ un jour derrière le convoi frappé à Benghazi le 22 novembre par des drones de surface ukrainiens, attaque qui a coulé la corvette Merkury à quai. Ces convois pourraient ravitailler l'Africa Corps russe, en difficulté au Mali ; aucun signe de récupération des équipements sensibles du Merkury n'est observé.
+Le groupe aéronaval du USS George Washington (CVN-73), escorté de trois destroyers, est passé en mer de Chine méridionale après plusieurs mois au Moyen-Orient, où restent deux groupes aéronavals (Bush et Roosevelt). Au même moment, la Chine publie le bilan de ses patrouilles de novembre autour du récif de Scarborough, à 120 milles nautiques des Philippines : frégates, destroyer, garde-côtes, drones WZ-7 et bombardiers H-6 armés de missiles antinavires YJ-12, avec interceptions répétées d'avions et de navires philippins.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
+[USNI News](https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea){ .src target="_blank" rel="noopener" } [USNI News (2)](https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Russie : mise en service du sous-marin nucléaire Perm, premier Yasen-M armé de Tsirkon { #russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon data-fav="2026/11/2026-11-30/#russie-mise-en-service-du-sous-marin-nucleaire-perm-premier-yasen-m-arme-de-tsirkon" }
+### La deuxième FDI grecque arrive en Grèce { #la-deuxieme-fdi-grecque-arrive-en-grece data-fav="2026/12/2026-12-01/#la-deuxieme-fdi-grecque-arrive-en-grece" }
 
-Le 27 novembre à Severodvinsk, en présence de Vladimir Poutine, la marine russe a admis au service actif le Perm (K-572), cinquième sous-marin nucléaire lanceur de missiles de croisière de classe Yasen-M. C'est le premier conçu pour emporter en standard le missile hypersonique 3M22 Tsirkon. Affecté à la flotte du Pacifique, il devrait rejoindre Kamtchatka par la route maritime du Nord vers août-septembre 2027.
+La frégate de défense et d'intervention HS Nearchos (F-602), livrée par Naval Group à Lorient en octobre, a rejoint les eaux grecques le 30 novembre, accueillie dans le golfe Saronique par le ministre de la Défense Nikos Dendias et par sa sister-ship HS Kimon (F-601). La cérémonie mettait en avant la coopération entre plateformes habitées et drones, avec le passage du drone de surface Pyrpolitis, conçu par la marine grecque. Athènes est le premier client export de la FDI, la frégate dont la Marine nationale reçoit aussi des exemplaires.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Golfe d'Aden : retour des pirates, un porte-conteneurs abordé { #golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde data-fav="2026/11/2026-11-30/#golfe-daden-retour-des-pirates-un-porte-conteneurs-aborde" }
+### Rheinmetall dévoile un drone de surface « arsenal » { #rheinmetall-devoile-un-drone-de-surface-arsenal data-fav="2026/12/2026-12-01/#rheinmetall-devoile-un-drone-de-surface-arsenal" }
 
-Le 28 novembre, des pirates armés ont abordé le porte-conteneurs Marsa Virgo (147 m, pavillon panaméen) à 64 milles au sud-ouest de Bal'haf, au Yémen. L'équipage de 19 marins s'est réfugié dans la citadelle et les assaillants ont abandonné le navire, selon l'UKMTO britannique. La fin de la mousson rend la zone plus propice aux attaques : la marine indienne avait déjà libéré un boutre détourné début novembre.
+Le groupe allemand propose d'associer à sa frégate GMF-140 (64 cellules de lancement vertical) deux drones navals semi-autonomes « Modular Effector Carrier 80 », dotés chacun de 32 cellules, soit 128 cellules au total pour l'ensemble. Le concept relance l'idée du navire arsenal, remise au goût du jour par les croiseurs chinois de type 055 (112 cellules), le programme américain de cuirassés BBG(X) ou le concept SCX-26 de Naval Group présenté à Euronaval.
 
-[Mer et Marine](https://www.meretmarine.com/fr/marine-marchande/golfe-d-aden-un-petit-porte-conteneurs-aborde-par-des-pirates){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Naval Group dévoile le SCX-26, concept de croiseur porte-drones { #naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones data-fav="2026/11/2026-11-30/#naval-group-devoile-le-scx-26-concept-de-croiseur-porte-drones" }
+### La Turquie envisagerait de déployer ses S-400 en Arabie saoudite { #la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite data-fav="2026/12/2026-12-01/#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite" }
 
-Naval Group a présenté un concept de navire de combat de surface à l'horizon 2040, testé en bassin de carène, pensé pour mettre en œuvre drones aériens, de surface et sous-marins et faire face à la saturation des défenses, à la guerre électronique et aux menaces hypervéloces. Ce n'est pas un projet de construction mais un laboratoire d'idées : il réserve de larges volumes pour intégrer de nouvelles capacités au fil de sa vie, leçon des engagements récents.
+Selon le quotidien grec Kathimeriní, Ankara pourrait installer ses quatre systèmes de défense aérienne russes S-400 en Arabie saoudite dans le cadre du « pacte de La Mecque » signé le 7 août avec Riyad et Islamabad : les Saoudiens financeraient l'opération, mais les forces turques en garderaient le contrôle. Riyad, visé par les missiles houthistes, cherche à renforcer sa défense aérienne. Pour Ankara, se défaire de ces S-400 est la condition pour lever les sanctions américaines et espérer revenir dans le programme F-35.
 
-[Mer et Marine](https://www.meretmarine.com/fr/defense/naval-group-devoile-un-concept-de-croiseur-porte-drones){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément { #starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement data-fav="2026/11/2026-11-30/#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement" }
-
-Selon le Washington Post, un rapport secret du CENTCOM affirme que l'armée iranienne a utilisé à deux reprises Starlink pour commander et superviser des attaques de drones contre des bases américaines dans le Golfe, dont une frappe ayant tué six militaires américains au Koweït le 1er mars. SpaceX dément formellement et réclame une rectification. L'affaire relance la question du contrôle des constellations commerciales en temps de guerre.
-
-[Courrier international](https://www.courrierinternational.com/article/telecommunications-l-iran-aurait-utilise-le-reseau-starlink-pour-attaquer-des-bases-americaines-dans-le-golfe_291294){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/moyen-orient/20261129-l-iran-a-utilis%C3%A9-starlink-lors-d-attaques-contre-les-forces-am%C3%A9ricaines-selon-le-washington-post){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite/){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ Selon le Washington Post, un rapport secret du CENTCOM affirme que l'armée iran
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Espagne : la droite gagne les législatives, Vox aux portes du gouvernement
+    - Ukraine : frappes record en Russie, Zelensky propose de geler le front
+    - Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge
+    - *et 7 autres…*
 
 - [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -174,16 +170,9 @@ Selon le Washington Post, un rapport secret du CENTCOM affirme que l'armée iran
     - RDC : suspension des exportations de cobalt
     - *et 7 autres…*
 
-- [**Mardi 24 novembre 2026**](2026/11/2026-11-24.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - Benghazi : la guerre russo-ukrainienne gagne la Libye
-    - Gaz : les prix s'envolent en Europe avec le premier froid
-    - Turquie-PKK : 14 nouvelles bases évacuées dans le nord de l'Irak
-    - *et 4 autres…*
-
 </div>
 
-[Les 19 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 20 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

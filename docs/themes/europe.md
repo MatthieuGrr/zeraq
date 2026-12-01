@@ -8,9 +8,14 @@ search:
 
 # Europe
 
-21 actus sur ce thème · [tous les thèmes](../tags.md)
+23 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [L'Estonie ferme sa frontière terrestre avec la Russie](../2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
+- [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](../2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

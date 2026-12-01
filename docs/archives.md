@@ -6,8 +6,17 @@ hide:
 
 # Archives
 
-19 veilles et 176 actus, de la plus récente à la plus ancienne.
+20 veilles et 185 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
+
+## Décembre 2026
+
+<div class="archives" markdown>
+
+[**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">9 actus</span>  
+L'Estonie ferme sa frontière terrestre avec la Russie · Kim Jong-un en visite d'État en Chine · Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman · Macron demande à Trump de ne pas « s'ingérer » dans la… · Un trimaran militaire inédit repéré dans un chantier chinois · Mer de Chine méridionale : porte-avions américain et patrouilles… · La deuxième FDI grecque arrive en Grèce · Rheinmetall dévoile un drone de surface « arsenal » · La Turquie envisagerait de déployer ses S-400 en Arabie saoudite
+
+</div>
 
 ## Novembre 2026
 

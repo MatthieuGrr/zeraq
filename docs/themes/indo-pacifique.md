@@ -8,9 +8,15 @@ search:
 
 # Indo-Pacifique
 
-19 actus sur ce thème · [tous les thèmes](../tags.md)
+22 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Kim Jong-un en visite d'État en Chine](../2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
+- [Un trimaran militaire inédit repéré dans un chantier chinois](../2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
+- [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](../2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

@@ -8,9 +8,13 @@ search:
 
 # Amériques
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+30 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](../2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

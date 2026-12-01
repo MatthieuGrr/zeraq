@@ -8,9 +8,16 @@ search:
 
 # défense
 
-72 actus sur ce thème · [tous les thèmes](../tags.md)
+76 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Kim Jong-un en visite d'État en Chine](../2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
+- [La deuxième FDI grecque arrive en Grèce](../2026/12/2026-12-01.md#la-deuxieme-fdi-grecque-arrive-en-grece) <span class="carte-meta">1er déc.</span>
+- [Rheinmetall dévoile un drone de surface « arsenal »](../2026/12/2026-12-01.md#rheinmetall-devoile-un-drone-de-surface-arsenal) <span class="carte-meta">1er déc.</span>
+- [La Turquie envisagerait de déployer ses S-400 en Arabie saoudite](../2026/12/2026-12-01.md#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

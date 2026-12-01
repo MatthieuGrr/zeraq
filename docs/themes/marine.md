@@ -8,9 +8,17 @@ search:
 
 # marine
 
-67 actus sur ce thème · [tous les thèmes](../tags.md)
+72 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](../2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
+- [Un trimaran militaire inédit repéré dans un chantier chinois](../2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
+- [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](../2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>
+- [La deuxième FDI grecque arrive en Grèce](../2026/12/2026-12-01.md#la-deuxieme-fdi-grecque-arrive-en-grece) <span class="carte-meta">1er déc.</span>
+- [Rheinmetall dévoile un drone de surface « arsenal »](../2026/12/2026-12-01.md#rheinmetall-devoile-un-drone-de-surface-arsenal) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

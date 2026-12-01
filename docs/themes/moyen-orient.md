@@ -8,9 +8,14 @@ search:
 
 # Moyen-Orient
 
-24 actus sur ce thème · [tous les thèmes](../tags.md)
+26 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](../2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
+- [La Turquie envisagerait de déployer ses S-400 en Arabie saoudite](../2026/12/2026-12-01.md#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 
