@@ -8,12 +8,16 @@ search:
 
 # marine
 
-72 actus sur ce thème · [tous les thèmes](../tags.md)
+76 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](../2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
+- [Un cargo russe sous sanctions aurait été coulé au large de l'Égypte](../2026/12/2026-12-02.md#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte) <span class="carte-meta">2 déc.</span>
+- [Bab el-Mandeb : les hangars de l'île de Perim détruits](../2026/12/2026-12-02.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">2 déc.</span>
+- [ArianeGroup présente un missile balistique antinavire, le B-Strike 1000](../2026/12/2026-12-02.md#arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000) <span class="carte-meta">2 déc.</span>
 - [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](../2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
 - [Un trimaran militaire inédit repéré dans un chantier chinois](../2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
 - [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](../2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>

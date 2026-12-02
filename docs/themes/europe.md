@@ -8,12 +8,13 @@ search:
 
 # Europe
 
-23 actus sur ce thème · [tous les thèmes](../tags.md)
+24 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](../2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
 - [L'Estonie ferme sa frontière terrestre avec la Russie](../2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
 - [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](../2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 

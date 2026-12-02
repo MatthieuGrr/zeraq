@@ -8,12 +8,15 @@ search:
 
 # Moyen-Orient
 
-26 actus sur ce thème · [tous les thèmes](../tags.md)
+29 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou](../2026/12/2026-12-02.md#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou) <span class="carte-meta">2 déc.</span>
+- [Liban : le Hezbollah dans la rue contre une justice d'exception](../2026/12/2026-12-02.md#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception) <span class="carte-meta">2 déc.</span>
+- [Bab el-Mandeb : les hangars de l'île de Perim détruits](../2026/12/2026-12-02.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">2 déc.</span>
 - [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](../2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
 - [La Turquie envisagerait de déployer ses S-400 en Arabie saoudite](../2026/12/2026-12-01.md#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite) <span class="carte-meta">1er déc.</span>
 

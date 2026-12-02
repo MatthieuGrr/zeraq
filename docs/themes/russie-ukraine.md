@@ -8,12 +8,14 @@ search:
 
 # Russie-Ukraine
 
-44 actus sur ce thème · [tous les thèmes](../tags.md)
+46 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [La Russie ouvre une ambassade aux Comores](../2026/12/2026-12-02.md#la-russie-ouvre-une-ambassade-aux-comores) <span class="carte-meta">2 déc.</span>
+- [Un cargo russe sous sanctions aurait été coulé au large de l'Égypte](../2026/12/2026-12-02.md#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte) <span class="carte-meta">2 déc.</span>
 - [L'Estonie ferme sa frontière terrestre avec la Russie](../2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026

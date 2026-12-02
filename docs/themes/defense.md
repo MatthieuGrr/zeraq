@@ -8,12 +8,15 @@ search:
 
 # défense
 
-76 actus sur ce thème · [tous les thèmes](../tags.md)
+79 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [RDC : les combats se rapprochent d'Uvira](../2026/12/2026-12-02.md#rdc-les-combats-se-rapprochent-duvira) <span class="carte-meta">2 déc.</span>
+- [ArianeGroup présente un missile balistique antinavire, le B-Strike 1000](../2026/12/2026-12-02.md#arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000) <span class="carte-meta">2 déc.</span>
+- [La Cour des comptes alerte sur un modèle d'armée « en surchauffe budgétaire »](../2026/12/2026-12-02.md#la-cour-des-comptes-alerte-sur-un-modele-darmee-en-surchauffe-budgetaire) <span class="carte-meta">2 déc.</span>
 - [Kim Jong-un en visite d'État en Chine](../2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
 - [La deuxième FDI grecque arrive en Grèce](../2026/12/2026-12-01.md#la-deuxieme-fdi-grecque-arrive-en-grece) <span class="carte-meta">1er déc.</span>
 - [Rheinmetall dévoile un drone de surface « arsenal »](../2026/12/2026-12-01.md#rheinmetall-devoile-un-drone-de-surface-arsenal) <span class="carte-meta">1er déc.</span>

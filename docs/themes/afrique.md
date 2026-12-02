@@ -8,9 +8,14 @@ search:
 
 # Afrique
 
-30 actus sur ce thème · [tous les thèmes](../tags.md)
+32 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [RDC : les combats se rapprochent d'Uvira](../2026/12/2026-12-02.md#rdc-les-combats-se-rapprochent-duvira) <span class="carte-meta">2 déc.</span>
+- [La Russie ouvre une ambassade aux Comores](../2026/12/2026-12-02.md#la-russie-ouvre-une-ambassade-aux-comores) <span class="carte-meta">2 déc.</span>
 
 ## Novembre 2026
 

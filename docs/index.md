@@ -15,111 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-02.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 1er décembre 2026](2026/12/2026-12-01.md) { .jour }
+## [Mercredi 2 décembre 2026](2026/12/2026-12-02.md) { .jour }
 
-**9 actus** · 4 min de lecture
+**9 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### L'Estonie ferme sa frontière terrestre avec la Russie { #lestonie-ferme-sa-frontiere-terrestre-avec-la-russie data-fav="2026/12/2026-12-01/#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie" }
+### Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer { #berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer data-fav="2026/12/2026-12-02/#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer" }
 
-Depuis ce mardi 1er décembre, les points de passage routiers de Narva, Koidula, Luhamaa et Saatse sont fermés aux piétons comme aux véhicules, pour six mois au moins (jusqu'au 1er juin 2027). Tallinn justifie cette décision par une série d'attaques attribuées au renseignement militaire russe (GRU) contre des entreprises de défense estoniennes, dont l'incendie de Milrem Robotics en août et une tentative contre le fabricant de drones Threod Systems le 14 novembre. Narva était l'un des derniers points de passage terrestres ouverts entre l'UE et la Russie ; le chef de la diplomatie estonienne présente la mesure comme une protection de tout l'espace Schengen.
+L'Allemagne et l'Italie s'inquiètent des attaques ukrainiennes contre des navires russes hors de la mer Noire : corvette Merkury et cargo Angara frappés à Benghazi (Libye) le 22 novembre, cargo Sparta II visé dans le golfe de Finlande. Reçu à Rome le 30 novembre, le chancelier Friedrich Merz a appelé à ne pas « mettre en danger les voies maritimes », tandis que Giorgia Meloni a jugé que porter le conflit en Méditerranée était « une erreur ». Selon Der Spiegel, Berlin aurait prévenu Kiev que de nouvelles attaques en Baltique pourraient compromettre son soutien.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/01/apres-plusieurs-attaques-attribuees-a-moscou-lestonie-ferme-sa-frontiere-avec-la-russie/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Kim Jong-un en visite d'État en Chine { #kim-jong-un-en-visite-detat-en-chine data-fav="2026/12/2026-12-01/#kim-jong-un-en-visite-detat-en-chine" }
+### Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou { #israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou data-fav="2026/12/2026-12-02/#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou" }
 
-Le dirigeant nord-coréen a quitté Pyongyang lundi soir dans son train blindé et a franchi vers minuit le pont Sinuiju–Dandong, en route vers Pékin, accompagné de hauts responsables du Parti et du gouvernement. La visite intervient un mois et demi après l'inauguration, le 15 octobre, d'un nouveau pont sur le Yalou destiné à développer les échanges entre les deux pays. Elle illustre le poids diplomatique accru de Pyongyang, courtisé à la fois par Moscou et par Washington.
+Principal adversaire de Benyamin Nétanyahou, l'ancien chef d'état-major Gadi Eisenkot a conclu un accord avec l'ex-Premier ministre Naftali Bennett et s'est entendu avec toutes les formations de son « bloc du changement ». Il promet de présenter rapidement un gouvernement devant la Knesset, mais le camp Nétanyahou cherche encore à bloquer l'alternance.
 
-[Courrier international](https://www.courrierinternational.com/article/asie-la-visite-de-kim-jong-un-en-chine-reflet-d-un-rapprochement-strategique_291789){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
+[Courrier international](https://www.courrierinternational.com/article/politique-en-israel-un-accord-en-vue-d-un-gouvernement-eisenkot-sans-netanyahou_292092){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman { #yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman data-fav="2026/12/2026-12-01/#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman" }
+### Liban : le Hezbollah dans la rue contre une justice d'exception { #liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception data-fav="2026/12/2026-12-02/#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception" }
 
-Le président du Conseil politique suprême des houthistes, Mahdi Al-Mashat, affirme avoir transmis à Oman une proposition de cessez-le-feu global avec l'Arabie saoudite, sur terre, en mer et dans les airs. Le même soir, la coalition menée par Riyad signalait un incendie dans une installation gazière du sud du royaume visée par les rebelles. Les échanges de frappes sont quasi quotidiens depuis que les houthistes se sont emparés en septembre du littoral occidental yéménite, qui borde le détroit de Bab el-Mandeb.
+Des partisans du Hezbollah ont manifesté et bloqué des routes après la décision du gouvernement libanais de déférer devant le Conseil de justice, juridiction d'exception, les personnes arrêtées après la saisie en octobre d'une demi-tonne d'explosifs appartenant au mouvement pro-iranien. Le dossier illustre le bras de fer entre l'État libanais, qui cherche à affirmer son monopole sur les armes, et le Hezbollah.
 
-[Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-emmanuel-macron-houthistes-philippines-condamnation-d-emilie-konig-les-informations-de-la-nuit_291723){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française { #macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise data-fav="2026/12/2026-12-01/#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise" }
+### RDC : les combats se rapprochent d'Uvira { #rdc-les-combats-se-rapprochent-duvira data-fav="2026/12/2026-12-02/#rdc-les-combats-se-rapprochent-duvira" }
 
-Interrogé par Politico, Emmanuel Macron a estimé qu'il était « toujours mieux » que le président américain reste en dehors de l'élection de 2027, rappelant ne s'être « jamais ingéré dans la politique américaine ». Donald Trump avait décrit fin octobre la France comme « pillée et incendiée par des migrants, des djihadistes et des communistes » et jugé que Marine Le Pen avait été « mal traitée ». L'épisode s'inscrit dans les inquiétudes européennes face aux ingérences étrangères dans les scrutins.
+Dans l'est de la République démocratique du Congo, le FRN (ex-AFC-M23), désormais dirigé par l'ancien président Joseph Kabila, a pris dimanche Luvungi, à environ 60 km au nord d'Uvira, dans la plaine de la Ruzizi. Des affrontements avec l'armée congolaise sont signalés à Lemera et Mulenge ; Uvira, ville clé du Sud-Kivu à la frontière du Burundi, vit dans un calme précaire. Le CICR alerte sur les conséquences humanitaires.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-emmanuel-macron-houthistes-philippines-condamnation-d-emilie-konig-les-informations-de-la-nuit_291723){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261202-les-rebelles-n-ont-pas-recul%C3%A9-des-combats-signal%C3%A9s-au-nord-d-uvira-%C3%A0-l-est-de-la-rdc){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261201-est-de-la-rdc-le-cicr-alerte-sur-les-cons%C3%A9quences-humanitaires-des-combats-dans-le-sud-kivu){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Un trimaran militaire inédit repéré dans un chantier chinois { #un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois data-fav="2026/12/2026-12-01/#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois" }
+### La Russie ouvre une ambassade aux Comores { #la-russie-ouvre-une-ambassade-aux-comores data-fav="2026/12/2026-12-02/#la-russie-ouvre-une-ambassade-aux-comores" }
 
-Des images satellites montrent un navire trimaran jusqu'ici inconnu au chantier Jiangnan (île de Changxing, Shanghai), apparu entre le 20 et le 25 novembre. Long d'environ 55 m pour 15 m de large, sans passerelle clairement visible, il pourrait être un « navire arsenal » doté d'une importante batterie de missiles, peut-être sans équipage ; certaines zones semblent conçues pour accueillir des conteneurs standards. Il s'ajoute à une série de coques expérimentales dévoilées par la marine chinoise, qui ne communique pas sur ses nouveaux programmes.
+Pour la première fois en cinquante ans de relations diplomatiques, Moscou dispose d'un ambassadeur résident à Moroni : Vadim Barabanov a présenté mardi ses lettres de créance au président Azali Assoumani ; la Russie était jusque-là représentée depuis Madagascar. L'ambassadeur invoque la « position géostratégique » de l'archipel, situé à l'entrée nord du canal du Mozambique, près de Mayotte, dans le cadre du retour russe en Afrique.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261202-l-installation-d-une-ambassade-russe-aux-comores-marque-le-rapprochement-diplomatique-entre-moscou-et-moroni){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough { #mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough data-fav="2026/12/2026-12-01/#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough" }
+### Un cargo russe sous sanctions aurait été coulé au large de l'Égypte { #un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte data-fav="2026/12/2026-12-02/#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte" }
 
-Le groupe aéronaval du USS George Washington (CVN-73), escorté de trois destroyers, est passé en mer de Chine méridionale après plusieurs mois au Moyen-Orient, où restent deux groupes aéronavals (Bush et Roosevelt). Au même moment, la Chine publie le bilan de ses patrouilles de novembre autour du récif de Scarborough, à 120 milles nautiques des Philippines : frégates, destroyer, garde-côtes, drones WZ-7 et bombardiers H-6 armés de missiles antinavires YJ-12, avec interceptions répétées d'avions et de navires philippins.
+Selon Reuters, le roulier Baltic Leader, propriété de MG-Flot (sanctionnée par les États-Unis et l'UE pour transport d'armes au profit de la Russie), a disparu le 11 novembre à environ 180 km au nord d'El-Alamein, sur la route Saint-Pétersbourg–Inde. Ses quinze marins ont été recueillis par un vraquier et débarqués à Port-Saïd. Des analystes OSINT privilégient une attaque de drones navals ukrainiens, non revendiquée, onze jours avant celle de Benghazi : un signe de plus de l'extension de la guerre maritime en Méditerranée.
 
-[USNI News](https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea){ .src target="_blank" rel="noopener" } [USNI News (2)](https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/monde/20261202-un-navire-marchand-russe-aurait-sombr%C3%A9-au-large-de-l-%C3%A9gypte){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La deuxième FDI grecque arrive en Grèce { #la-deuxieme-fdi-grecque-arrive-en-grece data-fav="2026/12/2026-12-01/#la-deuxieme-fdi-grecque-arrive-en-grece" }
+### Bab el-Mandeb : les hangars de l'île de Perim détruits { #bab-el-mandeb-les-hangars-de-lile-de-perim-detruits data-fav="2026/12/2026-12-02/#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits" }
 
-La frégate de défense et d'intervention HS Nearchos (F-602), livrée par Naval Group à Lorient en octobre, a rejoint les eaux grecques le 30 novembre, accueillie dans le golfe Saronique par le ministre de la Défense Nikos Dendias et par sa sister-ship HS Kimon (F-601). La cérémonie mettait en avant la coopération entre plateformes habitées et drones, avec le passage du drone de surface Pyrpolitis, conçu par la marine grecque. Athènes est le premier client export de la FDI, la frégate dont la Marine nationale reçoit aussi des exemplaires.
+Des images satellites Planet Labs analysées par The War Zone montrent que trois hangars de la piste aménagée sur Perim, île au cœur du détroit de Bab el-Mandeb tenue par les Houthis depuis septembre, ont été détruits entre fin octobre et décembre. La cause reste inconnue (frappe de la coalition saoudienne probable, raid ou destruction volontaire). Située à moins de 3 km du Yémen et à une vingtaine de kilomètres de Djibouti, l'île commande l'entrée de la mer Rouge et permettrait de menacer la navigation avec des moyens rudimentaires.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Rheinmetall dévoile un drone de surface « arsenal » { #rheinmetall-devoile-un-drone-de-surface-arsenal data-fav="2026/12/2026-12-01/#rheinmetall-devoile-un-drone-de-surface-arsenal" }
+### ArianeGroup présente un missile balistique antinavire, le B-Strike 1000 { #arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000 data-fav="2026/12/2026-12-02/#arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000" }
 
-Le groupe allemand propose d'associer à sa frégate GMF-140 (64 cellules de lancement vertical) deux drones navals semi-autonomes « Modular Effector Carrier 80 », dotés chacun de 32 cellules, soit 128 cellules au total pour l'ensemble. Le concept relance l'idée du navire arsenal, remise au goût du jour par les croiseurs chinois de type 055 (112 cellules), le programme américain de cuirassés BBG(X) ou le concept SCX-26 de Naval Group présenté à Euronaval.
+Dévoilé à Euronaval 2026, le B-Strike 1000 est la variante antinavire de la famille de missiles balistiques B-Strike d'ArianeGroup, issue de l'expérience du M51. Il doit frapper des navires en mouvement à plus de 1 000 km, avec un autodirecteur électromagnétique ou infrarouge et un corps de rentrée manœuvrant capable de percer les défenses aériennes, même sans GNSS. Il pourrait être tiré depuis des frégates FDI (lanceur Sylver), des drones de surface ou des lanceurs terrestres mobiles.
 
-[Zone Militaire](https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Turquie envisagerait de déployer ses S-400 en Arabie saoudite { #la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite data-fav="2026/12/2026-12-01/#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite" }
+### La Cour des comptes alerte sur un modèle d'armée « en surchauffe budgétaire » { #la-cour-des-comptes-alerte-sur-un-modele-darmee-en-surchauffe-budgetaire data-fav="2026/12/2026-12-02/#la-cour-des-comptes-alerte-sur-un-modele-darmee-en-surchauffe-budgetaire" }
 
-Selon le quotidien grec Kathimeriní, Ankara pourrait installer ses quatre systèmes de défense aérienne russes S-400 en Arabie saoudite dans le cadre du « pacte de La Mecque » signé le 7 août avec Riyad et Islamabad : les Saoudiens financeraient l'opération, mais les forces turques en garderaient le contrôle. Riyad, visé par les missiles houthistes, cherche à renforcer sa défense aérienne. Pour Ankara, se défaire de ces S-400 est la condition pour lever les sanctions américaines et espérer revenir dans le programme F-35.
+Malgré une hausse historique des crédits militaires depuis 2017, un rapport de la Cour des comptes pointe les retards de paiement et les « non-choix politiques » des dernières années, qui menacent le modèle d'armée complet français d'obsolescence. Le prochain président de la République devra trancher entre coupes capacitaires et refonte stratégique.
 
-[Zone Militaire](https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite/){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/politique/article/2026/12/01/les-armees-francaises-un-modele-menace-d-obsolescence-et-en-surchauffe-budgetaire_6817199_823448.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +127,13 @@ Selon le quotidien grec Kathimeriní, Ankara pourrait installer ses quatre syst�
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - L'Estonie ferme sa frontière terrestre avec la Russie
+    - Kim Jong-un en visite d'État en Chine
+    - Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman
+    - *et 6 autres…*
 
 - [**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -163,16 +170,9 @@ Selon le quotidien grec Kathimeriní, Ankara pourrait installer ses quatre syst�
     - RDC : le chef de l'armée ougandaise menace d'avancer en territoire congolais
     - *et 7 autres…*
 
-- [**Mercredi 25 novembre 2026**](2026/11/2026-11-25.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Libye : après l'attaque ukrainienne de Benghazi, appels au départ des forces étrangères
-    - Ormuz : les Émirats organisent le convoyage du pétrole du Golfe
-    - RDC : suspension des exportations de cobalt
-    - *et 7 autres…*
-
 </div>
 
-[Les 20 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 21 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).
