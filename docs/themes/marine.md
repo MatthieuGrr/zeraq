@@ -8,12 +8,15 @@ search:
 
 # marine
 
-76 actus sur ce thème · [tous les thèmes](../tags.md)
+79 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [La Marine nationale crée sa flottille de drones navals](../2026/12/2026-12-03.md#la-marine-nationale-cree-sa-flottille-de-drones-navals) <span class="carte-meta">3 déc.</span>
+- [Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe](../2026/12/2026-12-03.md#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe) <span class="carte-meta">3 déc.</span>
+- [Patrouille maritime : le programme PATMAR futur rouvert ?](../2026/12/2026-12-03.md#patrouille-maritime-le-programme-patmar-futur-rouvert) <span class="carte-meta">3 déc.</span>
 - [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](../2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
 - [Un cargo russe sous sanctions aurait été coulé au large de l'Égypte](../2026/12/2026-12-02.md#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte) <span class="carte-meta">2 déc.</span>
 - [Bab el-Mandeb : les hangars de l'île de Perim détruits](../2026/12/2026-12-02.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">2 déc.</span>

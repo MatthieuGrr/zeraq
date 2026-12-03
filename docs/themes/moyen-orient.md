@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+30 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : les Émirats quittent le « Quad » de médiation](../2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
 - [Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou](../2026/12/2026-12-02.md#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou) <span class="carte-meta">2 déc.</span>
 - [Liban : le Hezbollah dans la rue contre une justice d'exception](../2026/12/2026-12-02.md#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception) <span class="carte-meta">2 déc.</span>
 - [Bab el-Mandeb : les hangars de l'île de Perim détruits](../2026/12/2026-12-02.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">2 déc.</span>

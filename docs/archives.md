@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-21 veilles et 194 actus, de la plus récente à la plus ancienne.
+22 veilles et 203 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 3 décembre 2026**](2026/12/2026-12-03.md) <span class="carte-meta">9 actus</span>  
+Ukraine : Kiev frappée en plein jour, pertes russes record sur le… · Soudan : les Émirats quittent le « Quad » de médiation · Sénégal : une agence d'influence russe diffuse des documents… · Taïwan redoute une action chinoise après la présidentielle de 2028 · Washington autorise l'aide militaire à la Syrie · La Marine nationale crée sa flottille de drones navals · Atalanta arraisonne pour la première fois un pétrolier de la flotte… · Le Pentagone accuse la Chine d'avoir testé une arme spatiale · Patrouille maritime : le programme PATMAR futur rouvert ?
 
 [**Mercredi 2 décembre 2026**](2026/12/2026-12-02.md) <span class="carte-meta">9 actus</span>  
 Berlin et Rome mettent Kiev en garde contre l'extension de la guerre… · Israël : Gadi Eisenkot proche de former un gouvernement sans… · Liban : le Hezbollah dans la rue contre une justice d'exception · RDC : les combats se rapprochent d'Uvira · La Russie ouvre une ambassade aux Comores · Un cargo russe sous sanctions aurait été coulé au large de l'Égypte · Bab el-Mandeb : les hangars de l'île de Perim détruits · ArianeGroup présente un missile balistique antinavire, le B-Strike… · La Cour des comptes alerte sur un modèle d'armée « en surchauffe…

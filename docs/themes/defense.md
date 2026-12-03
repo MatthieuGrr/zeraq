@@ -8,12 +8,18 @@ search:
 
 # défense
 
-79 actus sur ce thème · [tous les thèmes](../tags.md)
+85 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](../2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>
+- [Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais](../2026/12/2026-12-03.md#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais) <span class="carte-meta">3 déc.</span>
+- [Taïwan redoute une action chinoise après la présidentielle de 2028](../2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>
+- [Washington autorise l'aide militaire à la Syrie](../2026/12/2026-12-03.md#washington-autorise-laide-militaire-a-la-syrie) <span class="carte-meta">3 déc.</span>
+- [La Marine nationale crée sa flottille de drones navals](../2026/12/2026-12-03.md#la-marine-nationale-cree-sa-flottille-de-drones-navals) <span class="carte-meta">3 déc.</span>
+- [Patrouille maritime : le programme PATMAR futur rouvert ?](../2026/12/2026-12-03.md#patrouille-maritime-le-programme-patmar-futur-rouvert) <span class="carte-meta">3 déc.</span>
 - [RDC : les combats se rapprochent d'Uvira](../2026/12/2026-12-02.md#rdc-les-combats-se-rapprochent-duvira) <span class="carte-meta">2 déc.</span>
 - [ArianeGroup présente un missile balistique antinavire, le B-Strike 1000](../2026/12/2026-12-02.md#arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000) <span class="carte-meta">2 déc.</span>
 - [La Cour des comptes alerte sur un modèle d'armée « en surchauffe budgétaire »](../2026/12/2026-12-02.md#la-cour-des-comptes-alerte-sur-un-modele-darmee-en-surchauffe-budgetaire) <span class="carte-meta">2 déc.</span>

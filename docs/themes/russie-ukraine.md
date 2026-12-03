@@ -8,12 +8,15 @@ search:
 
 # Russie-Ukraine
 
-46 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](../2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>
+- [Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais](../2026/12/2026-12-03.md#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais) <span class="carte-meta">3 déc.</span>
+- [Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe](../2026/12/2026-12-03.md#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe) <span class="carte-meta">3 déc.</span>
 - [La Russie ouvre une ambassade aux Comores](../2026/12/2026-12-02.md#la-russie-ouvre-une-ambassade-aux-comores) <span class="carte-meta">2 déc.</span>
 - [Un cargo russe sous sanctions aurait été coulé au large de l'Égypte](../2026/12/2026-12-02.md#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte) <span class="carte-meta">2 déc.</span>
 - [L'Estonie ferme sa frontière terrestre avec la Russie](../2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>

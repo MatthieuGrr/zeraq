@@ -15,111 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-02.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-03.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mercredi 2 décembre 2026](2026/12/2026-12-02.md) { .jour }
+## [Jeudi 3 décembre 2026](2026/12/2026-12-03.md) { .jour }
 
-**9 actus** · 3 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer { #berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer data-fav="2026/12/2026-12-02/#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer" }
+### Ukraine : Kiev frappée en plein jour, pertes russes record sur le front { #ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front data-fav="2026/12/2026-12-03/#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front" }
 
-L'Allemagne et l'Italie s'inquiètent des attaques ukrainiennes contre des navires russes hors de la mer Noire : corvette Merkury et cargo Angara frappés à Benghazi (Libye) le 22 novembre, cargo Sparta II visé dans le golfe de Finlande. Reçu à Rome le 30 novembre, le chancelier Friedrich Merz a appelé à ne pas « mettre en danger les voies maritimes », tandis que Giorgia Meloni a jugé que porter le conflit en Méditerranée était « une erreur ». Selon Der Spiegel, Berlin aurait prévenu Kiev que de nouvelles attaques en Baltique pourraient compromettre son soutien.
+Le 2 décembre, la Russie a lancé 35 drones à réaction en pleine journée, dont 29 sur Kiev, endommageant l'ambassade d'Allemagne et l'Opéra national ; au moins quatre bâtiments diplomatiques ont été touchés en deux semaines (Autriche, Pays-Bas, résidence de l'ambassadeur britannique). Le bilan national de la journée dépasse 24 morts et Paris dénonce le « choix de l'escalade » de Moscou. Sur le front, en revanche, la Russie piétine : selon l'ISW, son gain net en novembre est inférieur à 20 km², alors que Kiev évalue ses pertes à plus de 68 000 tués et blessés sur le mois, plus du double de novembre 2025.
 
-[Zone Militaire](https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/03/les-pertes-de-larmee-russe-ont-double-en-un-an-tandis-que-ses-gains-territoriaux-sont-quasi-nuls/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou { #israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou data-fav="2026/12/2026-12-02/#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou" }
+### Soudan : les Émirats quittent le « Quad » de médiation { #soudan-les-emirats-quittent-le-quad-de-mediation data-fav="2026/12/2026-12-03/#soudan-les-emirats-quittent-le-quad-de-mediation" }
 
-Principal adversaire de Benyamin Nétanyahou, l'ancien chef d'état-major Gadi Eisenkot a conclu un accord avec l'ex-Premier ministre Naftali Bennett et s'est entendu avec toutes les formations de son « bloc du changement ». Il promet de présenter rapidement un gouvernement devant la Knesset, mais le camp Nétanyahou cherche encore à bloquer l'alternance.
+Les Émirats arabes unis se sont retirés le 2 décembre du « Quad » (avec l'Arabie saoudite et l'Égypte, sous l'égide des États-Unis), l'un des principaux cadres de médiation dans la guerre entre l'armée du général al-Burhan et les Forces de soutien rapide (FSR). Abou Dhabi invoque « une divergence sur l'approche », alors que plusieurs enquêtes de l'ONU l'accusent d'armer les FSR, ce qu'il nie. Le camp Burhan, qui refusait de travailler avec le Quad à cause de la présence émirienne, pourrait désormais se montrer plus réceptif.
 
-[Courrier international](https://www.courrierinternational.com/article/politique-en-israel-un-accord-en-vue-d-un-gouvernement-eisenkot-sans-netanyahou_292092){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261202-guerre-au-soudan-les-%C3%A9mirats-arabes-unis-se-retirent-du-quad){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban : le Hezbollah dans la rue contre une justice d'exception { #liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception data-fav="2026/12/2026-12-02/#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception" }
+### Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais { #senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais data-fav="2026/12/2026-12-03/#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais" }
 
-Des partisans du Hezbollah ont manifesté et bloqué des routes après la décision du gouvernement libanais de déférer devant le Conseil de justice, juridiction d'exception, les personnes arrêtées après la saisie en octobre d'une demi-tonne d'explosifs appartenant au mouvement pro-iranien. Le dossier illustre le bras de fer entre l'État libanais, qui cherche à affirmer son monopole sur les armes, et le Hezbollah.
+Rybar, relais de la propagande du Kremlin sanctionné par l'UE, a publié depuis le 23 novembre des documents confidentiels sur la coopération militaire entre la France et le Sénégal (lettre de l'attaché de défense, calendrier d'activités 2026-2028). L'état-major français confirme leur authenticité tout en les jugeant « vieux et tronqués » ; l'armée sénégalaise a ouvert une enquête. L'opération vise à attiser la rivalité entre le président Diomaye Faye et Ousmane Sonko, au moment où le chef de l'État peut constitutionnellement dissoudre l'Assemblée.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261202-france-s%C3%A9n%C3%A9gal-une-agence-russe-derri%C3%A8re-la-fuite-de-documents-militaires-confidentiels){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RDC : les combats se rapprochent d'Uvira { #rdc-les-combats-se-rapprochent-duvira data-fav="2026/12/2026-12-02/#rdc-les-combats-se-rapprochent-duvira" }
+### Taïwan redoute une action chinoise après la présidentielle de 2028 { #taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028 data-fav="2026/12/2026-12-03/#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028" }
 
-Dans l'est de la République démocratique du Congo, le FRN (ex-AFC-M23), désormais dirigé par l'ancien président Joseph Kabila, a pris dimanche Luvungi, à environ 60 km au nord d'Uvira, dans la plaine de la Ruzizi. Des affrontements avec l'armée congolaise sont signalés à Lemera et Mulenge ; Uvira, ville clé du Sud-Kivu à la frontière du Burundi, vit dans un calme précaire. Le CICR alerte sur les conséquences humanitaires.
+En marge du Forum de sécurité d'Halifax, le vice-ministre taïwanais des Affaires étrangères Chen Ming-chi estime que Pékin pourrait « lancer quelque chose de majeur » si l'élection présidentielle taïwanaise de 2028 ne lui convient pas. Cette échéance décale légèrement l'horizon 2027, date à laquelle Xi Jinping aurait demandé à l'APL d'avoir la capacité d'envahir l'île. Selon lui, la Chine est déjà « très préparée », mais les purges au sommet de l'armée freinent ses plans.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261202-les-rebelles-n-ont-pas-recul%C3%A9-des-combats-signal%C3%A9s-au-nord-d-uvira-%C3%A0-l-est-de-la-rdc){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261201-est-de-la-rdc-le-cicr-alerte-sur-les-cons%C3%A9quences-humanitaires-des-combats-dans-le-sud-kivu){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[Breaking Defense](https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Russie ouvre une ambassade aux Comores { #la-russie-ouvre-une-ambassade-aux-comores data-fav="2026/12/2026-12-02/#la-russie-ouvre-une-ambassade-aux-comores" }
+### Washington autorise l'aide militaire à la Syrie { #washington-autorise-laide-militaire-a-la-syrie data-fav="2026/12/2026-12-03/#washington-autorise-laide-militaire-a-la-syrie" }
 
-Pour la première fois en cinquante ans de relations diplomatiques, Moscou dispose d'un ambassadeur résident à Moroni : Vadim Barabanov a présenté mardi ses lettres de créance au président Azali Assoumani ; la Russie était jusque-là représentée depuis Madagascar. L'ambassadeur invoque la « position géostratégique » de l'archipel, situé à l'entrée nord du canal du Mozambique, près de Mayotte, dans le cadre du retour russe en Afrique.
+Donald Trump a autorisé l'aide militaire américaine à la Syrie, nouvelle étape du rapprochement avec le pouvoir d'Ahmed Al-Charaa, l'ex-djihadiste arrivé au pouvoir après la chute de Bachar Al-Assad en décembre 2024. Les États-Unis avaient déjà progressivement levé leurs sanctions contre Damas.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261202-l-installation-d-une-ambassade-russe-aux-comores-marque-le-rapprochement-diplomatique-entre-moscou-et-moroni){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/02/donald-trump-autorise-l-aide-militaire-americaine-a-la-syrie-nouvelle-etape-dans-le-retablissement-des-relations-entre-les-deux-pays_6817610_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Un cargo russe sous sanctions aurait été coulé au large de l'Égypte { #un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte data-fav="2026/12/2026-12-02/#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte" }
+### La Marine nationale crée sa flottille de drones navals { #la-marine-nationale-cree-sa-flottille-de-drones-navals data-fav="2026/12/2026-12-03/#la-marine-nationale-cree-sa-flottille-de-drones-navals" }
 
-Selon Reuters, le roulier Baltic Leader, propriété de MG-Flot (sanctionnée par les États-Unis et l'UE pour transport d'armes au profit de la Russie), a disparu le 11 novembre à environ 180 km au nord d'El-Alamein, sur la route Saint-Pétersbourg–Inde. Ses quinze marins ont été recueillis par un vraquier et débarqués à Port-Saïd. Des analystes OSINT privilégient une attaque de drones navals ukrainiens, non revendiquée, onze jours avant celle de Benghazi : un signe de plus de l'extension de la guerre maritime en Méditerranée.
+Le 2 décembre à Brest, le chef d'état-major de la Marine, l'amiral Christophe Cluzel, a lancé la Flottille Atlantique de drones navals (FADN), qui succède à la Flottille de lutte contre les mines créée en 2021 pour le programme SLAM-F. Un centre d'opérations à terre (Shore Operation Center) permettra de conduire depuis la terre la guerre des mines avec les drones de surface et sous-marins du système MMCM franco-britannique. La flottille a vocation à accueillir d'autres drones, dans une logique d'« hybridation » de la flotte avec les bâtiments habités.
 
-[RFI](https://www.rfi.fr/fr/monde/20261202-un-navire-marchand-russe-aurait-sombr%C3%A9-au-large-de-l-%C3%A9gypte){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Bab el-Mandeb : les hangars de l'île de Perim détruits { #bab-el-mandeb-les-hangars-de-lile-de-perim-detruits data-fav="2026/12/2026-12-02/#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits" }
+### Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe { #atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe data-fav="2026/12/2026-12-03/#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe" }
 
-Des images satellites Planet Labs analysées par The War Zone montrent que trois hangars de la piste aménagée sur Perim, île au cœur du détroit de Bab el-Mandeb tenue par les Houthis depuis septembre, ont été détruits entre fin octobre et décembre. La cause reste inconnue (frappe de la coalition saoudienne probable, raid ou destruction volontaire). Située à moins de 3 km du Yémen et à une vingtaine de kilomètres de Djibouti, l'île commande l'entrée de la mer Rouge et permettrait de menacer la navigation avec des moyens rudimentaires.
+Le 1er décembre en mer d'Arabie, des commandos de marine espagnols déployés depuis la frégate ESPS Santa María, navire amiral de l'opération européenne Atalanta, ont abordé le pétrolier Soufia 1, sanctionné par l'UE. L'équipe a confirmé que le navire, sur lest avec 24 marins, naviguait sans pavillon valide. L'opération s'appuie sur l'article 110 de la convention de Montego Bay (CNUDM), qui autorise un navire de guerre à visiter un navire suspecté d'être sans nationalité.
 
-[The War Zone](https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/){ .src target="_blank" rel="noopener" } [USNI News](https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ArianeGroup présente un missile balistique antinavire, le B-Strike 1000 { #arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000 data-fav="2026/12/2026-12-02/#arianegroup-presente-un-missile-balistique-antinavire-le-b-strike-1000" }
+### Le Pentagone accuse la Chine d'avoir testé une arme spatiale { #le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale data-fav="2026/12/2026-12-03/#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale" }
 
-Dévoilé à Euronaval 2026, le B-Strike 1000 est la variante antinavire de la famille de missiles balistiques B-Strike d'ArianeGroup, issue de l'expérience du M51. Il doit frapper des navires en mouvement à plus de 1 000 km, avec un autodirecteur électromagnétique ou infrarouge et un corps de rentrée manœuvrant capable de percer les défenses aériennes, même sans GNSS. Il pourrait être tiré depuis des frégates FDI (lanceur Sylver), des drones de surface ou des lanceurs terrestres mobiles.
+Un responsable du Pentagone a confirmé le 1er décembre que la Chine aurait testé en octobre une « arme spatiale » en orbite basse, mise en orbite plusieurs mois auparavant ; faute de débris détectés, il ne s'agirait pas d'une frappe cinétique destructrice. Pékin dément et prône un usage pacifique de l'espace. L'affaire rappelle le satellite russe Cosmos-2543, accusé en 2020 d'avoir tiré un projectile, et intervient en plein débat sur une hausse inédite du budget de l'US Space Force.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/02/la-chine-est-soupconnee-davoir-teste-une-arme-spatiale-en-orbite-basse/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Cour des comptes alerte sur un modèle d'armée « en surchauffe budgétaire » { #la-cour-des-comptes-alerte-sur-un-modele-darmee-en-surchauffe-budgetaire data-fav="2026/12/2026-12-02/#la-cour-des-comptes-alerte-sur-un-modele-darmee-en-surchauffe-budgetaire" }
+### Patrouille maritime : le programme PATMAR futur rouvert ? { #patrouille-maritime-le-programme-patmar-futur-rouvert data-fav="2026/12/2026-12-03/#patrouille-maritime-le-programme-patmar-futur-rouvert" }
 
-Malgré une hausse historique des crédits militaires depuis 2017, un rapport de la Cour des comptes pointe les retards de paiement et les « non-choix politiques » des dernières années, qui menacent le modèle d'armée complet français d'obsolescence. Le prochain président de la République devra trancher entre coupes capacitaires et refonte stratégique.
+Choisi par la DGA en 2025 pour remplacer l'Atlantique 2 vers 2035-2040, l'A321XLR d'Airbus voit ses coûts s'envoler : environ 12 milliards d'euros pour douze appareils, selon le rapporteur budgétaire. La notification prévue fin 2026 n'aura pas lieu et la DGA envisage de remettre Airbus et Dassault en concurrence. La ministre des Armées Catherine Vautrin visite ce 3 décembre l'usine Dassault de Mérignac, dont la chaîne du Falcon 10X, qui a fait son premier vol en juin.
 
-[Le Monde](https://www.lemonde.fr/politique/article/2026/12/01/les-armees-francaises-un-modele-menace-d-obsolescence-et-en-surchauffe-budgetaire_6817199_823448.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +127,13 @@ Malgré une hausse historique des crédits militaires depuis 2017, un rapport de
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mercredi 2 décembre 2026**](2026/12/2026-12-02.md) <span class="carte-meta">9 actus · 3 min</span>
+
+    - Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer
+    - Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou
+    - Liban : le Hezbollah dans la rue contre une justice d'exception
+    - *et 6 autres…*
 
 - [**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -163,16 +170,9 @@ Malgré une hausse historique des crédits militaires depuis 2017, un rapport de
     - Soudan : un général transfuge des FSR accuse ses anciens chefs de massacres à El-Fasher
     - *et 5 autres…*
 
-- [**Jeudi 26 novembre 2026**](2026/11/2026-11-26.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Négociations Russie-Ukraine : Kaja Kallas mise sur la touche
-    - La Pologne va créer une zone d'exclusion aérienne à sa frontière avec l'Ukraine
-    - RDC : le chef de l'armée ougandaise menace d'avancer en territoire congolais
-    - *et 7 autres…*
-
 </div>
 
-[Les 21 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 22 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

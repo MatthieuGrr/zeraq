@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-22 actus sur ce thème · [tous les thèmes](../tags.md)
+24 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Taïwan redoute une action chinoise après la présidentielle de 2028](../2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>
+- [Le Pentagone accuse la Chine d'avoir testé une arme spatiale](../2026/12/2026-12-03.md#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale) <span class="carte-meta">3 déc.</span>
 - [Kim Jong-un en visite d'État en Chine](../2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
 - [Un trimaran militaire inédit repéré dans un chantier chinois](../2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
 - [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](../2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>
