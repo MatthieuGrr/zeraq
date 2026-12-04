@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-22 veilles et 203 actus, de la plus récente à la plus ancienne.
+23 veilles et 213 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">10 actus</span>  
+Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier » · Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces · Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et… · Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le… · Recrutements russes en Afrique : le Burundi et le Zimbabwe en… · Flotte fantôme russe : conférence internationale à Paris · Marine nationale : tir d'Aster 15 pour la FREMM Languedoc · US Navy : la course à la future frégate relancée · Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami · Dissuasion avancée : les Pays-Bas signent avec la France
 
 [**Jeudi 3 décembre 2026**](2026/12/2026-12-03.md) <span class="carte-meta">9 actus</span>  
 Ukraine : Kiev frappée en plein jour, pertes russes record sur le… · Soudan : les Émirats quittent le « Quad » de médiation · Sénégal : une agence d'influence russe diffuse des documents… · Taïwan redoute une action chinoise après la présidentielle de 2028 · Washington autorise l'aide militaire à la Syrie · La Marine nationale crée sa flottille de drones navals · Atalanta arraisonne pour la première fois un pétrolier de la flotte… · Le Pentagone accuse la Chine d'avoir testé une arme spatiale · Patrouille maritime : le programme PATMAR futur rouvert ?

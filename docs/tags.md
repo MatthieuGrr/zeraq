@@ -11,38 +11,39 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>79</small>](#marine){ .tag } [défense <small>85</small>](#defense){ .tag } [dissuasion <small>3</small>](#dissuasion){ .tag } [industrie <small>12</small>](#industrie){ .tag } [Europe <small>24</small>](#europe){ .tag } [Russie-Ukraine <small>49</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>30</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>24</small>](#indo-pacifique){ .tag } [Afrique <small>33</small>](#afrique){ .tag } [Amériques <small>32</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
+[marine <small>84</small>](#marine){ .tag } [défense <small>87</small>](#defense){ .tag } [dissuasion <small>4</small>](#dissuasion){ .tag } [industrie <small>12</small>](#industrie){ .tag } [Europe <small>25</small>](#europe){ .tag } [Russie-Ukraine <small>52</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>31</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>26</small>](#indo-pacifique){ .tag } [Afrique <small>35</small>](#afrique){ .tag } [Amériques <small>34</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [Flotte fantôme russe : conférence internationale à Paris](2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
+- [Marine nationale : tir d'Aster 15 pour la FREMM Languedoc](2026/12/2026-12-04.md#marine-nationale-tir-daster-15-pour-la-fremm-languedoc) <span class="carte-meta">4 déc.</span>
+- [US Navy : la course à la future frégate relancée](2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>
+- [Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami](2026/12/2026-12-04.md#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami) <span class="carte-meta">4 déc.</span>
+- [Dissuasion avancée : les Pays-Bas signent avec la France](2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>
 - [La Marine nationale crée sa flottille de drones navals](2026/12/2026-12-03.md#la-marine-nationale-cree-sa-flottille-de-drones-navals) <span class="carte-meta">3 déc.</span>
-- [Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe](2026/12/2026-12-03.md#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe) <span class="carte-meta">3 déc.</span>
-- [Patrouille maritime : le programme PATMAR futur rouvert ?](2026/12/2026-12-03.md#patrouille-maritime-le-programme-patmar-futur-rouvert) <span class="carte-meta">3 déc.</span>
-- [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
-- [Un cargo russe sous sanctions aurait été coulé au large de l'Égypte](2026/12/2026-12-02.md#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte) <span class="carte-meta">2 déc.</span>
-- [Bab el-Mandeb : les hangars de l'île de Perim détruits](2026/12/2026-12-02.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">2 déc.</span>
 
-[Les 79 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 84 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
+- [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
+- [Marine nationale : tir d'Aster 15 pour la FREMM Languedoc](2026/12/2026-12-04.md#marine-nationale-tir-daster-15-pour-la-fremm-languedoc) <span class="carte-meta">4 déc.</span>
 - [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>
 - [Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais](2026/12/2026-12-03.md#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais) <span class="carte-meta">3 déc.</span>
 - [Taïwan redoute une action chinoise après la présidentielle de 2028](2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>
 - [Washington autorise l'aide militaire à la Syrie](2026/12/2026-12-03.md#washington-autorise-laide-militaire-a-la-syrie) <span class="carte-meta">3 déc.</span>
-- [La Marine nationale crée sa flottille de drones navals](2026/12/2026-12-03.md#la-marine-nationale-cree-sa-flottille-de-drones-navals) <span class="carte-meta">3 déc.</span>
-- [Patrouille maritime : le programme PATMAR futur rouvert ?](2026/12/2026-12-03.md#patrouille-maritime-le-programme-patmar-futur-rouvert) <span class="carte-meta">3 déc.</span>
 
-[Les 85 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 87 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
+- [Dissuasion avancée : les Pays-Bas signent avec la France](2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>
 - [Excalibur : premier exercice de « dissuasion avancée » franco-suédois](2026/11/2026-11-20.md#excalibur-premier-exercice-de-dissuasion-avancee-franco-suedois) <span class="carte-meta">20 nov.</span>
 - [Dissuasion : patrouille record de 217 jours pour un SNLE britannique](2026/11/2026-11-17.md#dissuasion-patrouille-record-de-217-jours-pour-un-snle-britannique) <span class="carte-meta">17 nov.</span>
 - [États-Unis : le premier SNLE de classe Columbia de nouveau dans les temps](2026/11/2026-11-15.md#etats-unis-le-premier-snle-de-classe-columbia-de-nouveau-dans-les-temps) <span class="carte-meta">15 nov.</span>
 
-[Les 3 actus « dissuasion » →](themes/dissuasion.md){ .lien-suite }
+[Les 4 actus « dissuasion » →](themes/dissuasion.md){ .lien-suite }
 
 ## industrie { #industrie }
 
@@ -57,69 +58,69 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Europe { #europe }
 
+- [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
 - [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
 - [L'Estonie ferme sa frontière terrestre avec la Russie](2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
 - [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 - [Allemagne : un budget de défense record que la Bundeswehr peine à dépenser](2026/11/2026-11-29.md#allemagne-un-budget-de-defense-record-que-la-bundeswehr-peine-a-depenser) <span class="carte-meta">29 nov.</span>
 - [Baltique : Stark présente un drone de surface armé de 24 m](2026/11/2026-11-29.md#baltique-stark-presente-un-drone-de-surface-arme-de-24-m) <span class="carte-meta">29 nov.</span>
-- [UE : pas d'accord sur le budget 2028-2034](2026/11/2026-11-28.md#ue-pas-daccord-sur-le-budget-2028-2034) <span class="carte-meta">28 nov.</span>
 
-[Les 24 actus « Europe » →](themes/europe.md){ .lien-suite }
+[Les 25 actus « Europe » →](themes/europe.md){ .lien-suite }
 
 ## Russie-Ukraine { #russie-ukraine }
 
+- [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
+- [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
+- [Flotte fantôme russe : conférence internationale à Paris](2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
 - [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>
 - [Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais](2026/12/2026-12-03.md#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais) <span class="carte-meta">3 déc.</span>
 - [Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe](2026/12/2026-12-03.md#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe) <span class="carte-meta">3 déc.</span>
-- [La Russie ouvre une ambassade aux Comores](2026/12/2026-12-02.md#la-russie-ouvre-une-ambassade-aux-comores) <span class="carte-meta">2 déc.</span>
-- [Un cargo russe sous sanctions aurait été coulé au large de l'Égypte](2026/12/2026-12-02.md#un-cargo-russe-sous-sanctions-aurait-ete-coule-au-large-de-legypte) <span class="carte-meta">2 déc.</span>
-- [L'Estonie ferme sa frontière terrestre avec la Russie](2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>
 
-[Les 49 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
+[Les 52 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
 
 ## Moyen-Orient { #moyen-orient }
 
+- [Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah](2026/12/2026-12-04.md#liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
 - [Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou](2026/12/2026-12-02.md#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou) <span class="carte-meta">2 déc.</span>
 - [Liban : le Hezbollah dans la rue contre une justice d'exception](2026/12/2026-12-02.md#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception) <span class="carte-meta">2 déc.</span>
 - [Bab el-Mandeb : les hangars de l'île de Perim détruits](2026/12/2026-12-02.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">2 déc.</span>
 - [Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman](2026/12/2026-12-01.md#yemen-les-houthistes-proposent-un-cessez-le-feu-a-riyad-via-oman) <span class="carte-meta">1er déc.</span>
-- [La Turquie envisagerait de déployer ses S-400 en Arabie saoudite](2026/12/2026-12-01.md#la-turquie-envisagerait-de-deployer-ses-s-400-en-arabie-saoudite) <span class="carte-meta">1er déc.</span>
 
-[Les 30 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 31 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
+- [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
+- [Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami](2026/12/2026-12-04.md#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami) <span class="carte-meta">4 déc.</span>
 - [Taïwan redoute une action chinoise après la présidentielle de 2028](2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>
 - [Le Pentagone accuse la Chine d'avoir testé une arme spatiale](2026/12/2026-12-03.md#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale) <span class="carte-meta">3 déc.</span>
 - [Kim Jong-un en visite d'État en Chine](2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>
 - [Un trimaran militaire inédit repéré dans un chantier chinois](2026/12/2026-12-01.md#un-trimaran-militaire-inedit-repere-dans-un-chantier-chinois) <span class="carte-meta">1er déc.</span>
-- [Mer de Chine méridionale : porte-avions américain et patrouilles chinoises à Scarborough](2026/12/2026-12-01.md#mer-de-chine-meridionale-porte-avions-americain-et-patrouilles-chinoises-a-scarborough) <span class="carte-meta">1er déc.</span>
-- [Niger : la junte sanctionne trois compagnies pétrolières chinoises](2026/11/2026-11-30.md#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises) <span class="carte-meta">30 nov.</span>
 
-[Les 24 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
+[Les 26 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
 
 ## Afrique { #afrique }
 
+- [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
+- [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
 - [RDC : les combats se rapprochent d'Uvira](2026/12/2026-12-02.md#rdc-les-combats-se-rapprochent-duvira) <span class="carte-meta">2 déc.</span>
 - [La Russie ouvre une ambassade aux Comores](2026/12/2026-12-02.md#la-russie-ouvre-une-ambassade-aux-comores) <span class="carte-meta">2 déc.</span>
 - [Éthiopie : l'armée fédérale avance vers la frontière érythréenne](2026/11/2026-11-30.md#ethiopie-larmee-federale-avance-vers-la-frontiere-erythreenne) <span class="carte-meta">30 nov.</span>
-- [Niger : la junte sanctionne trois compagnies pétrolières chinoises](2026/11/2026-11-30.md#niger-la-junte-sanctionne-trois-compagnies-petrolieres-chinoises) <span class="carte-meta">30 nov.</span>
-- [Guinée-Bissau : la Cédéao s'inquiète du report des élections à 2028](2026/11/2026-11-29.md#guinee-bissau-la-cedeao-sinquiete-du-report-des-elections-a-2028) <span class="carte-meta">29 nov.</span>
 
-[Les 33 actus « Afrique » →](themes/afrique.md){ .lien-suite }
+[Les 35 actus « Afrique » →](themes/afrique.md){ .lien-suite }
 
 ## Amériques { #ameriques }
 
+- [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
+- [US Navy : la course à la future frégate relancée](2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>
 - [Washington autorise l'aide militaire à la Syrie](2026/12/2026-12-03.md#washington-autorise-laide-militaire-a-la-syrie) <span class="carte-meta">3 déc.</span>
 - [Le Pentagone accuse la Chine d'avoir testé une arme spatiale](2026/12/2026-12-03.md#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale) <span class="carte-meta">3 déc.</span>
 - [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>
 - [Starlink utilisé par l'Iran contre les forces américaines ? SpaceX dément](2026/11/2026-11-30.md#starlink-utilise-par-liran-contre-les-forces-americaines-spacex-dement) <span class="carte-meta">30 nov.</span>
-- [Drones de combat collaboratifs : l'armée de l'Air n'exclut pas un achat à l'étranger](2026/11/2026-11-29.md#drones-de-combat-collaboratifs-larmee-de-lair-nexclut-pas-un-achat-a-letranger) <span class="carte-meta">29 nov.</span>
-- [Le futur porte-avions France Libre vu par l'US Navy](2026/11/2026-11-28.md#le-futur-porte-avions-france-libre-vu-par-lus-navy) <span class="carte-meta">28 nov.</span>
 
-[Les 32 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 34 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

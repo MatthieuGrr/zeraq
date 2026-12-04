@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-32 actus sur ce thème · [tous les thèmes](../tags.md)
+34 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](../2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
+- [US Navy : la course à la future frégate relancée](../2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>
 - [Washington autorise l'aide militaire à la Syrie](../2026/12/2026-12-03.md#washington-autorise-laide-militaire-a-la-syrie) <span class="carte-meta">3 déc.</span>
 - [Le Pentagone accuse la Chine d'avoir testé une arme spatiale](../2026/12/2026-12-03.md#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale) <span class="carte-meta">3 déc.</span>
 - [Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française](../2026/12/2026-12-01.md#macron-demande-a-trump-de-ne-pas-singerer-dans-la-presidentielle-francaise) <span class="carte-meta">1er déc.</span>

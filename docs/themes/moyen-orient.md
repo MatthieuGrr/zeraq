@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-30 actus sur ce thème · [tous les thèmes](../tags.md)
+31 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah](../2026/12/2026-12-04.md#liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](../2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
 - [Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou](../2026/12/2026-12-02.md#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou) <span class="carte-meta">2 déc.</span>
 - [Liban : le Hezbollah dans la rue contre une justice d'exception](../2026/12/2026-12-02.md#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception) <span class="carte-meta">2 déc.</span>

@@ -8,12 +8,15 @@ search:
 
 # Russie-Ukraine
 
-49 actus sur ce thème · [tous les thèmes](../tags.md)
+52 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](../2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
+- [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](../2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
+- [Flotte fantôme russe : conférence internationale à Paris](../2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
 - [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](../2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>
 - [Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais](../2026/12/2026-12-03.md#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais) <span class="carte-meta">3 déc.</span>
 - [Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe](../2026/12/2026-12-03.md#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe) <span class="carte-meta">3 déc.</span>

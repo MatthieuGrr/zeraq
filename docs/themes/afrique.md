@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-33 actus sur ce thème · [tous les thèmes](../tags.md)
+35 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](../2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
+- [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](../2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](../2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
 - [RDC : les combats se rapprochent d'Uvira](../2026/12/2026-12-02.md#rdc-les-combats-se-rapprochent-duvira) <span class="carte-meta">2 déc.</span>
 - [La Russie ouvre une ambassade aux Comores](../2026/12/2026-12-02.md#la-russie-ouvre-une-ambassade-aux-comores) <span class="carte-meta">2 déc.</span>

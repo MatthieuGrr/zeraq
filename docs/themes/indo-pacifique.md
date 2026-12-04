@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-24 actus sur ce thème · [tous les thèmes](../tags.md)
+26 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](../2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
+- [Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami](../2026/12/2026-12-04.md#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami) <span class="carte-meta">4 déc.</span>
 - [Taïwan redoute une action chinoise après la présidentielle de 2028](../2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>
 - [Le Pentagone accuse la Chine d'avoir testé une arme spatiale](../2026/12/2026-12-03.md#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale) <span class="carte-meta">3 déc.</span>
 - [Kim Jong-un en visite d'État en Chine](../2026/12/2026-12-01.md#kim-jong-un-en-visite-detat-en-chine) <span class="carte-meta">1er déc.</span>

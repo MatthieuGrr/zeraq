@@ -8,12 +8,17 @@ search:
 
 # marine
 
-79 actus sur ce thème · [tous les thèmes](../tags.md)
+84 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Flotte fantôme russe : conférence internationale à Paris](../2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
+- [Marine nationale : tir d'Aster 15 pour la FREMM Languedoc](../2026/12/2026-12-04.md#marine-nationale-tir-daster-15-pour-la-fremm-languedoc) <span class="carte-meta">4 déc.</span>
+- [US Navy : la course à la future frégate relancée](../2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>
+- [Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami](../2026/12/2026-12-04.md#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami) <span class="carte-meta">4 déc.</span>
+- [Dissuasion avancée : les Pays-Bas signent avec la France](../2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>
 - [La Marine nationale crée sa flottille de drones navals](../2026/12/2026-12-03.md#la-marine-nationale-cree-sa-flottille-de-drones-navals) <span class="carte-meta">3 déc.</span>
 - [Atalanta arraisonne pour la première fois un pétrolier de la flotte fantôme russe](../2026/12/2026-12-03.md#atalanta-arraisonne-pour-la-premiere-fois-un-petrolier-de-la-flotte-fantome-russe) <span class="carte-meta">3 déc.</span>
 - [Patrouille maritime : le programme PATMAR futur rouvert ?](../2026/12/2026-12-03.md#patrouille-maritime-le-programme-patmar-futur-rouvert) <span class="carte-meta">3 déc.</span>

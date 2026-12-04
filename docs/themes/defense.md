@@ -8,12 +8,14 @@ search:
 
 # défense
 
-85 actus sur ce thème · [tous les thèmes](../tags.md)
+87 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](../2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
+- [Marine nationale : tir d'Aster 15 pour la FREMM Languedoc](../2026/12/2026-12-04.md#marine-nationale-tir-daster-15-pour-la-fremm-languedoc) <span class="carte-meta">4 déc.</span>
 - [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](../2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>
 - [Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais](../2026/12/2026-12-03.md#senegal-une-agence-dinfluence-russe-diffuse-des-documents-militaires-franco-senegalais) <span class="carte-meta">3 déc.</span>
 - [Taïwan redoute une action chinoise après la présidentielle de 2028](../2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>

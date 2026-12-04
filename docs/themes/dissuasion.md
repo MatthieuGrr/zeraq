@@ -8,9 +8,13 @@ search:
 
 # dissuasion
 
-3 actus sur ce thème · [tous les thèmes](../tags.md)
+4 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Dissuasion avancée : les Pays-Bas signent avec la France](../2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>
 
 ## Novembre 2026
 
