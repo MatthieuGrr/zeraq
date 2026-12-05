@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-26 actus sur ce thème · [tous les thèmes](../tags.md)
+27 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Corée du Nord : le premier sous-marin nucléaire en phase finale de construction](../2026/12/2026-12-05.md#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction) <span class="carte-meta">5 déc.</span>
 - [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](../2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
 - [Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami](../2026/12/2026-12-04.md#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami) <span class="carte-meta">4 déc.</span>
 - [Taïwan redoute une action chinoise après la présidentielle de 2028](../2026/12/2026-12-03.md#taiwan-redoute-une-action-chinoise-apres-la-presidentielle-de-2028) <span class="carte-meta">3 déc.</span>

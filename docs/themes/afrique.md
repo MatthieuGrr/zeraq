@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-35 actus sur ce thème · [tous les thèmes](../tags.md)
+37 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Gambie : une présidentielle test pour une jeune démocratie](../2026/12/2026-12-05.md#gambie-une-presidentielle-test-pour-une-jeune-democratie) <span class="carte-meta">5 déc.</span>
+- [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](../2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>
 - [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](../2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
 - [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](../2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](../2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # défense
 
-87 actus sur ce thème · [tous les thèmes](../tags.md)
+89 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](../2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>
+- [Le missile balistique français de 2 500 km fait débat](../2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
 - [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](../2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
 - [Marine nationale : tir d'Aster 15 pour la FREMM Languedoc](../2026/12/2026-12-04.md#marine-nationale-tir-daster-15-pour-la-fremm-languedoc) <span class="carte-meta">4 déc.</span>
 - [Ukraine : Kiev frappée en plein jour, pertes russes record sur le front](../2026/12/2026-12-03.md#ukraine-kiev-frappee-en-plein-jour-pertes-russes-record-sur-le-front) <span class="carte-meta">3 déc.</span>

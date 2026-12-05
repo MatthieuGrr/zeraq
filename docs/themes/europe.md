@@ -8,12 +8,15 @@ search:
 
 # Europe
 
-25 actus sur ce thème · [tous les thèmes](../tags.md)
+28 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un faux appel Macron-Burnham au service de la propagande russe](../2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
+- [Gaz : les stocks français se vident à un rythme record](../2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
+- [Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26](../2026/12/2026-12-05.md#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26) <span class="carte-meta">5 déc.</span>
 - [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](../2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
 - [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](../2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
 - [L'Estonie ferme sa frontière terrestre avec la Russie](../2026/12/2026-12-01.md#lestonie-ferme-sa-frontiere-terrestre-avec-la-russie) <span class="carte-meta">1er déc.</span>

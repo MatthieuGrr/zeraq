@@ -8,12 +8,14 @@ search:
 
 # Russie-Ukraine
 
-52 actus sur ce thème · [tous les thèmes](../tags.md)
+54 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un faux appel Macron-Burnham au service de la propagande russe](../2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
+- [Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements](../2026/12/2026-12-05.md#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements) <span class="carte-meta">5 déc.</span>
 - [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](../2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
 - [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](../2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
 - [Flotte fantôme russe : conférence internationale à Paris](../2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>

@@ -8,12 +8,16 @@ search:
 
 # marine
 
-84 actus sur ce thème · [tous les thèmes](../tags.md)
+88 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Gaz : les stocks français se vident à un rythme record](../2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
+- [Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements](../2026/12/2026-12-05.md#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements) <span class="carte-meta">5 déc.</span>
+- [Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26](../2026/12/2026-12-05.md#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26) <span class="carte-meta">5 déc.</span>
+- [Corée du Nord : le premier sous-marin nucléaire en phase finale de construction](../2026/12/2026-12-05.md#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction) <span class="carte-meta">5 déc.</span>
 - [Flotte fantôme russe : conférence internationale à Paris](../2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
 - [Marine nationale : tir d'Aster 15 pour la FREMM Languedoc](../2026/12/2026-12-04.md#marine-nationale-tir-daster-15-pour-la-fremm-languedoc) <span class="carte-meta">4 déc.</span>
 - [US Navy : la course à la future frégate relancée](../2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>

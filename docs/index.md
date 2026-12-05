@@ -15,122 +15,100 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-04.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-05.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 4 décembre 2026](2026/12/2026-12-04.md) { .jour }
+## [Samedi 5 décembre 2026](2026/12/2026-12-05.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**8 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier » { #kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier data-fav="2026/12/2026-12-04/#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier" }
+### Un faux appel Macron-Burnham au service de la propagande russe { #un-faux-appel-macron-burnham-au-service-de-la-propagande-russe data-fav="2026/12/2026-12-05/#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe" }
 
-Le porte-parole du Kremlin et le ministère russe de la Défense ont affirmé jeudi 3 décembre que plusieurs pays européens prépareraient l'annexion de Kaliningrad, l'enclave russe située entre la Pologne et la Lituanie. Ces accusations s'appuient sur une prétendue transcription d'un appel entre Emmanuel Macron et le Premier ministre britannique, Andy Burnham ; Moscou a convoqué les ambassadeurs français et britannique. Paris dénonce un « faux grossier ». L'épisode s'ajoute à une série de provocations russes contre les soutiens de l'Ukraine, dont des frappes près du quartier des ambassades à Kiev.
+Une prétendue transcription d'un appel entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, publiée le 1er décembre sur Medium, leur prête un projet de blocus de Kaliningrad et de la Crimée et la volonté de prolonger la guerre en Ukraine jusqu'en 2029. Reprise dès le 2 décembre par les médias d'État russes, elle a servi de prétexte à la convocation des ambassadeurs français et britannique à Moscou. Londres parle d'un faux et Paris, qui relève des incohérences de date, a convoqué à son tour le chargé d'affaires russe. Selon Le Grand Continent, 13 actions hostiles contre l'Europe ont été recensées du 28 novembre au 4 décembre, dont 6 attribuées à la Russie ou soupçonnées de l'être.
 
-[Le Monde](https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-paris-denonce-un-faux-grossier-a-l-origine-de-la-convocation-par-la-russie-des-ambassadeurs-francais-et-britannique_6816226_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/guerre-en-ukraine-la-france-et-le-royaume-uni-denoncent-la-desinformation-grossiere-du-kremlin-visant-a-les-ecarter-des-negociations_292878){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces { #affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces data-fav="2026/12/2026-12-04/#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces" }
+### Gaz : les stocks français se vident à un rythme record { #gaz-les-stocks-francais-se-vident-a-un-rythme-record data-fav="2026/12/2026-12-05/#gaz-les-stocks-francais-se-vident-a-un-rythme-record" }
 
-Auditionné publiquement jeudi par la commission bancaire du Sénat américain, consacrée au contrôle des exportations, le PDG de Nvidia a reconnu que des puces de l'entreprise avaient fait l'objet d'une contrebande, notamment vers la Chine. Selon un élu démocrate présent lors d'une audition à huis clos, il aurait aussi déclaré que l'administration Trump avait sollicité le don de 25 millions de dollars versé par Nvidia pour la salle de bal de la Maison-Blanche, peu avant l'autorisation des ventes de puces H200 à la Chine. Au cœur de l'affaire : la rivalité technologique sino-américaine sur l'IA et des soupçons de corruption qui pourraient atteindre le président.
+Selon les données de Gas Infrastructure Europe, la France a prélevé 27,1 TWh dans ses stockages en novembre : leur taux de remplissage a perdu près de 22 points, un record depuis 2011, soit deux fois plus vite qu'en Allemagne ou en Italie. Au rythme de novembre, les stocks seraient vides fin février 2027. Les stocks de l'UE sont remplis à 63,9 %, contre 82,8 % en moyenne sur cinq ans, à cause des perturbations des livraisons de GNL liées à la guerre contre l'Iran et au détroit d'Ormuz.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/03/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-trump/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président { #ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president data-fav="2026/12/2026-12-04/#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president" }
+### Gambie : une présidentielle test pour une jeune démocratie { #gambie-une-presidentielle-test-pour-une-jeune-democratie data-fav="2026/12/2026-12-05/#gambie-une-presidentielle-test-pour-une-jeune-democratie" }
 
-Le Parlement éthiopien a adopté jeudi la première réforme constitutionnelle depuis 32 ans : la fonction présidentielle, jusqu'ici honorifique, est fusionnée avec celle de Premier ministre. Abiy Ahmed prêtera serment comme président le 9 avril pour un mandat de six ans, renouvelable une fois, alors qu'il n'existait jusqu'ici aucune limite. Le texte supprime aussi le droit à la sécession des régions et autorise la privatisation partielle des terres. Sa légitimité est contestée : le Tigré, privé d'assemblée régionale, n'a pas pu se prononcer, sur fond de tensions militaires avec l'Érythrée.
+Les Gambiens élisent leur président ce samedi 5 décembre, parmi sept candidats. Le sortant Adama Barrow, au pouvoir depuis la chute de la dictature de Yahya Jammeh en 2017, brigue un troisième mandat, faute de limitation dans la Constitution qu'il avait promis de réformer. Le chômage (40 % des moins de 35 ans), la corruption et la vie chère ont dominé la campagne. Des troupes de la Cedeao sont toujours déployées dans le pays.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah { #liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah data-fav="2026/12/2026-12-04/#liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah" }
+### Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux { #mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux data-fav="2026/12/2026-12-05/#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux" }
 
-Dans un rapport publié le 1er décembre, le Haut-Commissariat des Nations unies aux droits de l'homme dénonce la « destruction systématique de villages entiers » et le « déplacement forcé » des populations au Liban. Le Hezbollah est lui aussi mis en cause. Le rapport tombe alors que les tensions internes s'accentuent au Liban autour de l'arsenal du mouvement chiite.
+Depuis le 28 novembre, le Jnim, lié à al-Qaïda, impose un blocus à Tonka, dans la région de Tombouctou, et a miné les abords de la ville : un véhicule civil y a sauté jeudi et ses 8 à 9 passagers sont morts. L'armée malienne et l'Africa Corps russe multiplient les frappes et les ratissages, mais des habitants accusent une patrouille d'avoir exécuté onze civils près d'Arabébé. Le blocus des villes est devenu l'une des principales tactiques du Jnim au Sahel.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/03/liban-l-onu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah_6817915_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne { #recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne data-fav="2026/12/2026-12-04/#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne" }
+### Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements { #flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements data-fav="2026/12/2026-12-05/#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements" }
 
-Près de 700 Burundais de 18 à 32 ans auraient été enrôlés de force dans l'armée russe entre janvier et juillet, contre une trentaine en 2025, selon un observatoire burundais qui parle de « traite d'êtres humains ». Au Zimbabwe, deuxième pays touché (530 recrues sur neuf mois selon le renseignement ukrainien cité par Bloomberg), le gouvernement a approuvé le 1er décembre une réforme pénale pour sanctionner les enrôlements non autorisés à l'étranger. La Russie compense ainsi une partie de ses lourdes pertes en Ukraine.
+Réunis à Paris le 4 décembre sous coprésidence franco-britannique, 19 pays et le Service européen pour l'action extérieure ont adopté une déclaration pour intensifier les arraisonnements et inspections en mer des pétroliers de la flotte fantôme, dans le respect de la convention des Nations unies sur le droit de la mer. Elle prévoit aussi des contrôles d'assurance dans les eaux territoriales, une pression accrue sur les États du pavillon via l'OMI et des limites aux importations russes de produits pétroliers. La Marine nationale a mené six interceptions de ce type en un an, dont celle du DF Peak au sud de La Réunion.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261204-burundi-les-jeunes-enr%C3%B4l%C3%A9s-de-force-dans-l-arm%C3%A9e-russe-sont-de-plus-en-plus-nombreux-s-inqui%C3%A8te-une-ong){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261203-le-zimbabwe-veut-criminaliser-les-activit%C3%A9s-de-mercenaires-sur-fond-d-enr%C3%B4lements-par-la-russie){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Flotte fantôme russe : conférence internationale à Paris { #flotte-fantome-russe-conference-internationale-a-paris data-fav="2026/12/2026-12-04/#flotte-fantome-russe-conference-internationale-a-paris" }
+### Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26 { #royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26 data-fav="2026/12/2026-12-05/#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26" }
 
-À l'initiative de la France et du Royaume-Uni, une conférence internationale sur la « flotte fantôme » russe se tient à Paris ce vendredi 4 décembre. L'Ukraine et ses soutiens veulent mieux coordonner leur action contre ces pétroliers sous sanctions, naviguant sous faux pavillon, notamment en matière de renseignement. Cette semaine, l'opération européenne Atalanta a mené en mer d'Arabie sa première visite de pavillon d'un pétrolier de cette flotte, en vertu de l'article 110 de la convention de Montego Bay.
+Un an après l'accord de défense de Lunna House, Londres et Oslo ont annoncé le 3 décembre une flotte anti-sous-marine interchangeable de 13 frégates Type 26 face aux sous-marins de la Flotte du Nord russe. La Norvège a choisi l'hélicoptère AW101 de Leonardo pour ses futures frégates et vise un contrat Type 26 en avril 2027. Le Royaume-Uni va doubler les effectifs de Royal Marines qui s'entraînent en Norvège et y prépositionner du matériel.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Marine nationale : tir d'Aster 15 pour la FREMM Languedoc { #marine-nationale-tir-daster-15-pour-la-fremm-languedoc data-fav="2026/12/2026-12-04/#marine-nationale-tir-daster-15-pour-la-fremm-languedoc" }
+### Le missile balistique français de 2 500 km fait débat { #le-missile-balistique-francais-de-2-500-km-fait-debat data-fav="2026/12/2026-12-05/#le-missile-balistique-francais-de-2-500-km-fait-debat" }
 
-La frégate multimissions Languedoc (D653) a tiré le 1er décembre un missile surface-air Aster 15 au large du Var, contre une cible à trajectoire complexe représentative des menaces modernes, mise en œuvre par le centre d'essais de missiles de la DGA de l'île du Levant. L'équipage n'avait reçu aucune information préalable sur la trajectoire. L'Aster 15 (MBDA) porte à environ 30 km ; les FREMM anti-sous-marines en emportent 16 en silos SYLVER A43, à côté de 16 cellules A70 pour missiles de croisière navals.
+La DGA prévoit de confier à ArianeGroup la conception d'un missile balistique sol-sol conventionnel de 2 500 km de portée, doté d'un planeur hypersonique, éventuellement avec l'Allemagne et le Royaume-Uni (programme Deep Precision Strike), où la venue de la France ne fait pas l'unanimité. Au Sénat, des parlementaires estiment que le besoin le plus urgent est un missile opératif d'environ 1 000 km tirable depuis l'air, la terre et la mer. Ce débat touche à la capacité européenne de frappe conventionnelle dans la profondeur, sujet relancé par la guerre en Ukraine.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/french-navy-fremm-languedoc-aster-15-firing/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### US Navy : la course à la future frégate relancée { #us-navy-la-course-a-la-future-fregate-relancee data-fav="2026/12/2026-12-04/#us-navy-la-course-a-la-future-fregate-relancee" }
+### Corée du Nord : le premier sous-marin nucléaire en phase finale de construction { #coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction data-fav="2026/12/2026-12-05/#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction" }
 
-Deux nouveaux concepts se sont ajoutés à la compétition pour succéder au programme de frégates Constellation, annulé : une « Super Frigate » de près de 9 000 tonnes de la société américaine Tridentis et une frégate d'export de 6 000 tonnes de l'allemand Rheinmetall. Ils rejoignent six projets étrangers et la FF(X) de HII dérivée des garde-côtes de classe Legend. La Super Frigate (64 cellules Mk 41, radar SPY-7, 31,5 nœuds) approche les capacités d'un destroyer Arleigh Burke ; Tridentis reproche au programme Constellation d'avoir vu sa commonalité avec la FREMM italienne tomber de 85 % promis à moins de 20 %.
+D'après le renseignement militaire sud-coréen, cité par Yonhap le 4 décembre, la construction extérieure du sous-marin à propulsion nucléaire nord-coréen, repéré à Sinpo depuis 2024, arrive à son terme. L'état du réacteur et la date de mise en service restent inconnus : essais, intégration des armes et formation de l'équipage prendront encore du temps. Armé de missiles balistiques, il donnerait à Pyongyang une dissuasion en mer plus difficile à neutraliser, mais un premier modèle serait sans doute bruyant, donc facile à détecter.
 
-[USNI News](https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program){ .src target="_blank" rel="noopener" } [Naval News](https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami { #inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami data-fav="2026/12/2026-12-04/#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami" }
-
-La marine indienne va acheter un premier lot de huit mâts intégrés japonais UNICORN pour ses futurs navires, mais écarte l'achat de frégates de classe Mogami. Son chef d'état-major, l'amiral Krishna Swaminathan, juge inutile d'abandonner les programmes nationaux, dont le Project 17B (sept frégates, appel d'offres lancé en 2026). New Delhi et Tokyo étudient en revanche la conception conjointe de futurs navires, signe d'un rapprochement naval face à la Chine.
-
-[Naval News](https://www.navalnews.com/news-naval/2026/12/indian-navy-unicorn-masts-rules-out-mogami-frigates/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Dissuasion avancée : les Pays-Bas signent avec la France { #dissuasion-avancee-les-pays-bas-signent-avec-la-france data-fav="2026/12/2026-12-04/#dissuasion-avancee-les-pays-bas-signent-avec-la-france" }
-
-Lors du séminaire intergouvernemental franco-néerlandais du 2 décembre à Paris, les Pays-Bas ont signé un accord de coopération sur la « dissuasion avancée » proposée par Emmanuel Macron en mars : un dialogue stratégique et une participation conventionnelle aux activités des forces nucléaires françaises, sans partage de la décision. Dix pays européens s'y disent intéressés ; le Royaume-Uni et la Suède ont déjà participé à un exercice. Trois lettres d'intention prévoient aussi un partenariat stratégique, notamment naval (les Pays-Bas ont choisi quatre sous-marins Naval Group) ; le Danemark renforce également sa coopération avec Paris.
-
-[Zone Militaire](https://www.opex360.com/2026/12/03/au-titre-de-la-dissuasion-avancee-les-pays-bas-et-le-danemark-renforcent-leur-cooperation-militaire-avec-la-france/){ .src target="_blank" rel="noopener" } [dissuasion](themes/dissuasion.md){ .tag } [marine](themes/marine.md){ .tag }
+[The War Zone](https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +116,13 @@ Lors du séminaire intergouvernemental franco-néerlandais du 2 décembre à Par
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »
+    - Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces
+    - Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président
+    - *et 7 autres…*
 
 - [**Jeudi 3 décembre 2026**](2026/12/2026-12-03.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -174,16 +159,9 @@ Lors du séminaire intergouvernemental franco-néerlandais du 2 décembre à Par
     - Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales
     - *et 7 autres…*
 
-- [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">10 actus · 3 min</span>
-
-    - L'Ukraine étend sa guerre navale loin de la mer Noire
-    - UE : pas d'accord sur le budget 2028-2034
-    - Semaine record d'actions hostiles contre l'Europe
-    - *et 7 autres…*
-
 </div>
 
-[Les 23 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 24 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

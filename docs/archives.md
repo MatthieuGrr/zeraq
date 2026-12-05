@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-23 veilles et 213 actus, de la plus récente à la plus ancienne.
+24 veilles et 221 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 5 décembre 2026**](2026/12/2026-12-05.md) <span class="carte-meta">8 actus</span>  
+Un faux appel Macron-Burnham au service de la propagande russe · Gaz : les stocks français se vident à un rythme record · Gambie : une présidentielle test pour une jeune démocratie · Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux · Flotte fantôme russe : 19 pays s'engagent à multiplier les… · Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type… · Le missile balistique français de 2 500 km fait débat · Corée du Nord : le premier sous-marin nucléaire en phase finale de…
 
 [**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">10 actus</span>  
 Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier » · Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces · Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et… · Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le… · Recrutements russes en Afrique : le Burundi et le Zimbabwe en… · Flotte fantôme russe : conférence internationale à Paris · Marine nationale : tir d'Aster 15 pour la FREMM Languedoc · US Navy : la course à la future frégate relancée · Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami · Dissuasion avancée : les Pays-Bas signent avec la France

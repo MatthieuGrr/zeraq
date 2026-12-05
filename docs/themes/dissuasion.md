@@ -8,12 +8,13 @@ search:
 
 # dissuasion
 
-4 actus sur ce thème · [tous les thèmes](../tags.md)
+5 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Le missile balistique français de 2 500 km fait débat](../2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
 - [Dissuasion avancée : les Pays-Bas signent avec la France](../2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>
 
 ## Novembre 2026
