@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-34 actus sur ce thème · [tous les thèmes](../tags.md)
+36 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](../2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>
+- [US Navy : quille posée pour le porte-avions Doris Miller (CVN 81)](../2026/12/2026-12-06.md#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81) <span class="carte-meta">6 déc.</span>
 - [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](../2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
 - [US Navy : la course à la future frégate relancée](../2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>
 - [Washington autorise l'aide militaire à la Syrie](../2026/12/2026-12-03.md#washington-autorise-laide-militaire-a-la-syrie) <span class="carte-meta">3 déc.</span>

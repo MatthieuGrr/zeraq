@@ -8,12 +8,14 @@ search:
 
 # Moyen-Orient
 
-31 actus sur ce thème · [tous les thèmes](../tags.md)
+33 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence »](../2026/12/2026-12-06.md#liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence) <span class="carte-meta">6 déc.</span>
+- [Chypre : législatives dans la partie turque, enjeu pour la réunification](../2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
 - [Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah](../2026/12/2026-12-04.md#liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](../2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
 - [Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou](../2026/12/2026-12-02.md#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou) <span class="carte-meta">2 déc.</span>

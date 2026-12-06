@@ -15,100 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-05.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-06.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 5 décembre 2026](2026/12/2026-12-05.md) { .jour }
+## [Dimanche 6 décembre 2026](2026/12/2026-12-06.md) { .jour }
 
-**8 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Un faux appel Macron-Burnham au service de la propagande russe { #un-faux-appel-macron-burnham-au-service-de-la-propagande-russe data-fav="2026/12/2026-12-05/#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe" }
+### Pakistan : attaque et prise d'otages sur le site minier de Reko Diq { #pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq data-fav="2026/12/2026-12-06/#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq" }
 
-Une prétendue transcription d'un appel entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, publiée le 1er décembre sur Medium, leur prête un projet de blocus de Kaliningrad et de la Crimée et la volonté de prolonger la guerre en Ukraine jusqu'en 2029. Reprise dès le 2 décembre par les médias d'État russes, elle a servi de prétexte à la convocation des ambassadeurs français et britannique à Moscou. Londres parle d'un faux et Paris, qui relève des incohérences de date, a convoqué à son tour le chargé d'affaires russe. Selon Le Grand Continent, 13 actions hostiles contre l'Europe ont été recensées du 28 novembre au 4 décembre, dont 6 attribuées à la Russie ou soupçonnées de l'être.
+Des séparatistes baloutches ont attaqué le 4 décembre le camp minier de Reko Diq, au Baloutchistan (sud-ouest du Pakistan), et pris des dizaines d'otages, dont des ressortissants australiens et sud-africains selon la presse internationale. L'assaut et l'intervention de l'armée pakistanaise ont fait au moins cinq morts civils pakistanais et trois étrangers, ainsi qu'au moins quatorze blessés. La province, la plus riche en minerais mais la plus pauvre du pays, est en proie à une insurrection séparatiste depuis des années, ce qui fragilise les ambitions minières d'Islamabad.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/guerre-en-ukraine-la-france-et-le-royaume-uni-denoncent-la-desinformation-grossiere-du-kremlin-visant-a-les-ecarter-des-negociations_292878){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/pakistan-attaque-d-un-projet-minier-au-baloutchistan-au-moins-cinq-morts-et-des-dizaines-d-otages_292977){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Gaz : les stocks français se vident à un rythme record { #gaz-les-stocks-francais-se-vident-a-un-rythme-record data-fav="2026/12/2026-12-05/#gaz-les-stocks-francais-se-vident-a-un-rythme-record" }
+### Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence » { #liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence data-fav="2026/12/2026-12-06/#liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence" }
 
-Selon les données de Gas Infrastructure Europe, la France a prélevé 27,1 TWh dans ses stockages en novembre : leur taux de remplissage a perdu près de 22 points, un record depuis 2011, soit deux fois plus vite qu'en Allemagne ou en Italie. Au rythme de novembre, les stocks seraient vides fin février 2027. Les stocks de l'UE sont remplis à 63,9 %, contre 82,8 % en moyenne sur cinq ans, à cause des perturbations des livraisons de GNL liées à la guerre contre l'Iran et au détroit d'Ormuz.
+Le chef du Hezbollah, Naïm Qassem, s'est exprimé le 5 décembre pour la première fois depuis le début de la mobilisation de ses partisans contre les poursuites engagées par l'État contre des membres du parti dans l'affaire des saisies d'explosifs. Dans un discours très ferme envers le gouvernement libanais, il a qualifié la résistance au désarmement de « combat pour l'existence ». La veille, une journée de « colère populaire » avait opposé ses partisans aux forces de sécurité à Beyrouth.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261205-liban-le-chef-du-hezbollah-hausse-le-ton-contre-le-gouvernement-et-appelle-%C3%A0-un-combat-pour-l-existence){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Gambie : une présidentielle test pour une jeune démocratie { #gambie-une-presidentielle-test-pour-une-jeune-democratie data-fav="2026/12/2026-12-05/#gambie-une-presidentielle-test-pour-une-jeune-democratie" }
+### La Russie étend ses bases face à la Finlande { #la-russie-etend-ses-bases-face-a-la-finlande data-fav="2026/12/2026-12-06/#la-russie-etend-ses-bases-face-a-la-finlande" }
 
-Les Gambiens élisent leur président ce samedi 5 décembre, parmi sept candidats. Le sortant Adama Barrow, au pouvoir depuis la chute de la dictature de Yahya Jammeh en 2017, brigue un troisième mandat, faute de limitation dans la Constitution qu'il avait promis de réformer. Le chômage (40 % des moins de 35 ans), la corruption et la vie chère ont dominé la campagne. Des troupes de la Cedeao sont toujours déployées dans le pays.
+Des images satellites commerciales montrent l'extension rapide de cinq sites militaires russes, de la région de Leningrad à l'Arctique : logements pour les troupes, stockage d'équipements, terrains d'entraînement agrandis. Ces travaux s'inscrivent dans la réorganisation lancée en 2024 avec le rétablissement du district militaire de Leningrad, après l'adhésion de la Finlande (2023) et de la Suède (2024) à l'OTAN, qui a allongé de plus de 1 300 km la frontière directe de l'Alliance avec la Russie. Ils interviennent alors que l'Estonie vient de fermer formellement sa frontière avec la Russie.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[Defense News](https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux { #mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux data-fav="2026/12/2026-12-05/#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux" }
+### Chypre : législatives dans la partie turque, enjeu pour la réunification { #chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification data-fav="2026/12/2026-12-06/#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification" }
 
-Depuis le 28 novembre, le Jnim, lié à al-Qaïda, impose un blocus à Tonka, dans la région de Tombouctou, et a miné les abords de la ville : un véhicule civil y a sauté jeudi et ses 8 à 9 passagers sont morts. L'armée malienne et l'Africa Corps russe multiplient les frappes et les ratissages, mais des habitants accusent une patrouille d'avoir exécuté onze civils près d'Arabébé. Le blocus des villes est devenu l'une des principales tactiques du Jnim au Sahel.
+Les Chypriotes turcs renouvellent leur Parlement ce dimanche 6 décembre. Le président Tufan Erhürman, élu en octobre 2025 et partisan d'une solution fédérale, espère en tirer un gouvernement prêt à soutenir la relance du dialogue avec les Chypriotes grecs. Les négociations de réunification de l'île sont au point mort depuis près de dix ans.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261205-l%C3%A9gislatives-anticip%C3%A9es-dans-la-partie-turque-de-chypre-une-nouvelle-relance-de-la-r%C3%A9unification){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements { #flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements data-fav="2026/12/2026-12-05/#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements" }
+### Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface { #detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface data-fav="2026/12/2026-12-06/#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface" }
 
-Réunis à Paris le 4 décembre sous coprésidence franco-britannique, 19 pays et le Service européen pour l'action extérieure ont adopté une déclaration pour intensifier les arraisonnements et inspections en mer des pétroliers de la flotte fantôme, dans le respect de la convention des Nations unies sur le droit de la mer. Elle prévoit aussi des contrôles d'assurance dans les eaux territoriales, une pression accrue sur les États du pavillon via l'OMI et des limites aux importations russes de produits pétroliers. La Marine nationale a mené six interceptions de ce type en un an, dont celle du DF Peak au sud de La Réunion.
+Un F-16 de l'US Air Force est tombé le 4 décembre près du détroit d'Ormuz pendant une mission, dans le cadre de la guerre en cours entre les États-Unis et l'Iran. Selon plusieurs responsables américains, l'appareil aurait été abattu par un missile sol-air iranien ; Téhéran évoque au contraire un tir fratricide d'un autre F-16. Le pilote a été récupéré par un drone de surface Saronic Corsair, la deuxième récupération d'aviateurs américains par ce type d'embarcation autonome après celle de l'équipage d'un Apache en juin.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[The War Zone](https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz){ .src target="_blank" rel="noopener" } [Defense News](https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26 { #royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26 data-fav="2026/12/2026-12-05/#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26" }
+### Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite { #espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite data-fav="2026/12/2026-12-06/#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite" }
 
-Un an après l'accord de défense de Lunna House, Londres et Oslo ont annoncé le 3 décembre une flotte anti-sous-marine interchangeable de 13 frégates Type 26 face aux sous-marins de la Flotte du Nord russe. La Norvège a choisi l'hélicoptère AW101 de Leonardo pour ses futures frégates et vise un contrat Type 26 en avril 2027. Le Royaume-Uni va doubler les effectifs de Royal Marines qui s'entraînent en Norvège et y prépositionner du matériel.
+Selon Reuters, le satellite chinois Shiyan-33, lancé en mars, aurait tiré en octobre un projectile depuis l'orbite basse pour intercepter un missile balistique lancé depuis le sol. Le Pentagone confirme avoir connaissance d'un essai d'arme spatiale, sans en préciser le résultat. Cet essai fait écho au programme américain de défense antimissile Golden Dome, dont le coût est estimé par le Bureau du budget du Congrès à 1 200 milliards de dollars sur vingt ans.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/){ .src target="_blank" rel="noopener" } [Breaking Defense](https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le missile balistique français de 2 500 km fait débat { #le-missile-balistique-francais-de-2-500-km-fait-debat data-fav="2026/12/2026-12-05/#le-missile-balistique-francais-de-2-500-km-fait-debat" }
+### Le mystérieux trimaran chinois est un navire arsenal sans équipage { #le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage data-fav="2026/12/2026-12-06/#le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage" }
 
-La DGA prévoit de confier à ArianeGroup la conception d'un missile balistique sol-sol conventionnel de 2 500 km de portée, doté d'un planeur hypersonique, éventuellement avec l'Allemagne et le Royaume-Uni (programme Deep Precision Strike), où la venue de la France ne fait pas l'unanimité. Au Sénat, des parlementaires estiment que le besoin le plus urgent est un missile opératif d'environ 1 000 km tirable depuis l'air, la terre et la mer. Ce débat touche à la capacité européenne de frappe conventionnelle dans la profondeur, sujet relancé par la guerre en Ukraine.
+Une maquette présentée en marge du salon de Zhuhai permet d'identifier le trimaran repéré par satellite au chantier Jiangnan de Shanghai : un navire furtif sans équipage d'environ 55 m (500 t), entièrement conçu autour de charges modulaires conteneurisées. Il porte des tourelles d'artillerie à courte portée, des conteneurs de missiles à longue portée et un lanceur vertical à nombreuses cellules, probablement destiné à des drones. Il s'ajoute à une série de trimarans, dont des drones, apparus en Chine ces dernières années.
 
-[Zone Militaire](https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
+[The War Zone](https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Corée du Nord : le premier sous-marin nucléaire en phase finale de construction { #coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction data-fav="2026/12/2026-12-05/#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction" }
+### US Navy : quille posée pour le porte-avions Doris Miller (CVN 81) { #us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81 data-fav="2026/12/2026-12-06/#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81" }
 
-D'après le renseignement militaire sud-coréen, cité par Yonhap le 4 décembre, la construction extérieure du sous-marin à propulsion nucléaire nord-coréen, repéré à Sinpo depuis 2024, arrive à son terme. L'état du réacteur et la date de mise en service restent inconnus : essais, intégration des armes et formation de l'équipage prendront encore du temps. Armé de missiles balistiques, il donnerait à Pyongyang une dissuasion en mer plus difficile à neutraliser, mais un premier modèle serait sans doute bruyant, donc facile à détecter.
+Le chantier Newport News de HII a posé le 5 décembre la quille du futur porte-avions USS Doris Miller (CVN 81), quatrième unité de la classe Ford. Le navire gardera finalement le nom du marin afro-américain décoré de la Navy Cross pour son action à Pearl Harbor, alors que l'US Navy avait envisagé cette année de le rebaptiser, potentiellement en l'honneur de Donald Trump.
 
-[The War Zone](https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/){ .src target="_blank" rel="noopener" } [USNI News](https://news.usni.org/2026/11/20/pearl-harbor-hero-doris-miller-will-stay-namesake-of-cvn-81){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Successeur du Leclerc : le char intermédiaire CAPINT en débat { #successeur-du-leclerc-le-char-intermediaire-capint-en-debat data-fav="2026/12/2026-12-06/#successeur-du-leclerc-le-char-intermediaire-capint-en-debat" }
+
+Faute de char franco-allemand MGCS à court terme, Berlin développant seul le successeur du Leopard 2, l'armée de Terre a lancé des études sur un char intermédiaire (CAPINT), le Leclerc devant être retiré à partir de 2037. KNDS France propose une tourelle ASCALON sur un châssis dérivé du Leopard 2A8, mais un rapport sénatorial pointe les limites logistiques de ce châssis jugé trop ancien. Arquus et Michelin ont fait savoir qu'ils comptaient développer un châssis alternatif.
+
+[Zone Militaire](https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -116,6 +127,13 @@ D'après le renseignement militaire sud-coréen, cité par Yonhap le 4 décembre
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 5 décembre 2026**](2026/12/2026-12-05.md) <span class="carte-meta">8 actus · 4 min</span>
+
+    - Un faux appel Macron-Burnham au service de la propagande russe
+    - Gaz : les stocks français se vident à un rythme record
+    - Gambie : une présidentielle test pour une jeune démocratie
+    - *et 5 autres…*
 
 - [**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -152,16 +170,9 @@ D'après le renseignement militaire sud-coréen, cité par Yonhap le 4 décembre
     - Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge
     - *et 7 autres…*
 
-- [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Espagne : législatives anticipées ce dimanche, la droite en position de force
-    - Israël : Nétanyahou cède la première place à Eisenkot pour sauver une union nationale
-    - Taïwan : le KMT garde Taipei, le PDP progresse aux élections locales
-    - *et 7 autres…*
-
 </div>
 
-[Les 24 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 25 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

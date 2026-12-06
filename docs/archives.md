@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-24 veilles et 221 actus, de la plus récente à la plus ancienne.
+25 veilles et 230 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">9 actus</span>  
+Pakistan : attaque et prise d'otages sur le site minier de Reko Diq · Liban : le Hezbollah fait du refus du désarmement un « combat pour… · La Russie étend ses bases face à la Finlande · Chypre : législatives dans la partie turque, enjeu pour la… · Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par… · Espace : la Chine aurait tenté d'intercepter un missile balistique… · Le mystérieux trimaran chinois est un navire arsenal sans équipage · US Navy : quille posée pour le porte-avions Doris Miller (CVN 81) · Successeur du Leclerc : le char intermédiaire CAPINT en débat
 
 [**Samedi 5 décembre 2026**](2026/12/2026-12-05.md) <span class="carte-meta">8 actus</span>  
 Un faux appel Macron-Burnham au service de la propagande russe · Gaz : les stocks français se vident à un rythme record · Gambie : une présidentielle test pour une jeune démocratie · Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux · Flotte fantôme russe : 19 pays s'engagent à multiplier les… · Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type… · Le missile balistique français de 2 500 km fait débat · Corée du Nord : le premier sous-marin nucléaire en phase finale de…

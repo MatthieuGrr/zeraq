@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-27 actus sur ce thème · [tous les thèmes](../tags.md)
+29 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pakistan : attaque et prise d'otages sur le site minier de Reko Diq](../2026/12/2026-12-06.md#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq) <span class="carte-meta">6 déc.</span>
+- [Le mystérieux trimaran chinois est un navire arsenal sans équipage](../2026/12/2026-12-06.md#le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage) <span class="carte-meta">6 déc.</span>
 - [Corée du Nord : le premier sous-marin nucléaire en phase finale de construction](../2026/12/2026-12-05.md#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction) <span class="carte-meta">5 déc.</span>
 - [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](../2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
 - [Inde-Japon : des mâts UNICORN, mais pas de frégates Mogami](../2026/12/2026-12-04.md#inde-japon-des-mats-unicorn-mais-pas-de-fregates-mogami) <span class="carte-meta">4 déc.</span>

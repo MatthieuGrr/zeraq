@@ -8,12 +8,18 @@ search:
 
 # défense
 
-89 actus sur ce thème · [tous les thèmes](../tags.md)
+95 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pakistan : attaque et prise d'otages sur le site minier de Reko Diq](../2026/12/2026-12-06.md#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq) <span class="carte-meta">6 déc.</span>
+- [La Russie étend ses bases face à la Finlande](../2026/12/2026-12-06.md#la-russie-etend-ses-bases-face-a-la-finlande) <span class="carte-meta">6 déc.</span>
+- [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](../2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>
+- [Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite](../2026/12/2026-12-06.md#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite) <span class="carte-meta">6 déc.</span>
+- [Le mystérieux trimaran chinois est un navire arsenal sans équipage](../2026/12/2026-12-06.md#le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage) <span class="carte-meta">6 déc.</span>
+- [Successeur du Leclerc : le char intermédiaire CAPINT en débat](../2026/12/2026-12-06.md#successeur-du-leclerc-le-char-intermediaire-capint-en-debat) <span class="carte-meta">6 déc.</span>
 - [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](../2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>
 - [Le missile balistique français de 2 500 km fait débat](../2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
 - [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](../2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>

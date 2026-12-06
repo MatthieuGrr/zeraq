@@ -8,12 +8,13 @@ search:
 
 # Europe
 
-28 actus sur ce thème · [tous les thèmes](../tags.md)
+29 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Chypre : législatives dans la partie turque, enjeu pour la réunification](../2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
 - [Un faux appel Macron-Burnham au service de la propagande russe](../2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
 - [Gaz : les stocks français se vident à un rythme record](../2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
 - [Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26](../2026/12/2026-12-05.md#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26) <span class="carte-meta">5 déc.</span>

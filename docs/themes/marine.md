@@ -8,12 +8,13 @@ search:
 
 # marine
 
-88 actus sur ce thème · [tous les thèmes](../tags.md)
+89 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [US Navy : quille posée pour le porte-avions Doris Miller (CVN 81)](../2026/12/2026-12-06.md#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81) <span class="carte-meta">6 déc.</span>
 - [Gaz : les stocks français se vident à un rythme record](../2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
 - [Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements](../2026/12/2026-12-05.md#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements) <span class="carte-meta">5 déc.</span>
 - [Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26](../2026/12/2026-12-05.md#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26) <span class="carte-meta">5 déc.</span>
