@@ -15,111 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-06.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-08.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 6 décembre 2026](2026/12/2026-12-06.md) { .jour }
+## [Mardi 8 décembre 2026](2026/12/2026-12-08.md) { .jour }
 
-**9 actus** · 4 min de lecture
+**10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Pakistan : attaque et prise d'otages sur le site minier de Reko Diq { #pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq data-fav="2026/12/2026-12-06/#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq" }
+### Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt { #allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt data-fav="2026/12/2026-12-08/#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt" }
 
-Des séparatistes baloutches ont attaqué le 4 décembre le camp minier de Reko Diq, au Baloutchistan (sud-ouest du Pakistan), et pris des dizaines d'otages, dont des ressortissants australiens et sud-africains selon la presse internationale. L'assaut et l'intervention de l'armée pakistanaise ont fait au moins cinq morts civils pakistanais et trois étrangers, ainsi qu'au moins quatorze blessés. La province, la plus riche en minerais mais la plus pauvre du pays, est en proie à une insurrection séparatiste depuis des années, ce qui fragilise les ambitions minières d'Islamabad.
+Le parlement régional de Saxe-Anhalt élit ce mardi 8 décembre, à bulletins secrets, le chef du gouvernement du Land. Arrivée en tête des régionales de septembre avec 44 % des voix, l'AfD présente Ulrich Siegmund, 36 ans, mais il lui manque trois voix pour la majorité absolue et aucun parti n'a accepté de coalition avec elle. Tout dépendra d'éventuels ralliements d'élus CDU ou du BSW : en cas de succès, l'extrême droite dirigerait un Land pour la première fois depuis 1945.
 
-[RFI](https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/pakistan-attaque-d-un-projet-minier-au-baloutchistan-au-moins-cinq-morts-et-des-dizaines-d-otages_292977){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence » { #liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence data-fav="2026/12/2026-12-06/#liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence" }
+### Israël : Eisenkot négocie son gouvernement minoritaire { #israel-eisenkot-negocie-son-gouvernement-minoritaire data-fav="2026/12/2026-12-08/#israel-eisenkot-negocie-son-gouvernement-minoritaire" }
 
-Le chef du Hezbollah, Naïm Qassem, s'est exprimé le 5 décembre pour la première fois depuis le début de la mobilisation de ses partisans contre les poursuites engagées par l'État contre des membres du parti dans l'affaire des saisies d'explosifs. Dans un discours très ferme envers le gouvernement libanais, il a qualifié la résistance au désarmement de « combat pour l'existence ». La veille, une journée de « colère populaire » avait opposé ses partisans aux forces de sécurité à Beyrouth.
+Le gouvernement d'urgence de Gadi Eisenkot, qui doit écarter Benyamin Netanyahou, devrait être soumis au vote de la Knesset au plus tôt jeudi 10 décembre. Avec 47 sièges contre 46 pour le camp Netanyahou, il compte sur le soutien des 8 députés du parti arabe Raam et l'abstention des 11 élus de la Liste unifiée, une majorité des suffrages exprimés suffisant à l'investiture. La répartition des portefeuilles reste délicate : Avigdor Lieberman vise la Défense, Yaïr Golan la Sécurité nationale, Yaïr Lapid les Affaires étrangères, et la loi de conscription des ultra-orthodoxes reste en discussion.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261205-liban-le-chef-du-hezbollah-hausse-le-ton-contre-le-gouvernement-et-appelle-%C3%A0-un-combat-pour-l-existence){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261207-isra%C3%ABl-les-d%C3%A9licates-tractations-de-gadi-eisenkot-pour-%C3%A9largir-son-gouvernement-minoritaire){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/vu-de-tel-aviv-en-israel-le-gouvernement-eisenkot-a-l-epreuve-avant-meme-son-investiture_293357){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Russie étend ses bases face à la Finlande { #la-russie-etend-ses-bases-face-a-la-finlande data-fav="2026/12/2026-12-06/#la-russie-etend-ses-bases-face-a-la-finlande" }
+### Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse { #iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse data-fav="2026/12/2026-12-08/#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse" }
 
-Des images satellites commerciales montrent l'extension rapide de cinq sites militaires russes, de la région de Leningrad à l'Arctique : logements pour les troupes, stockage d'équipements, terrains d'entraînement agrandis. Ces travaux s'inscrivent dans la réorganisation lancée en 2024 avec le rétablissement du district militaire de Leningrad, après l'adhésion de la Finlande (2023) et de la Suède (2024) à l'OTAN, qui a allongé de plus de 1 300 km la frontière directe de l'Alliance avec la Russie. Ils interviennent alors que l'Estonie vient de fermer formellement sa frontière avec la Russie.
+Le Forum de Doha s'est clos dimanche sur le constat d'une situation de « ni guerre, ni paix » dans le Golfe depuis la fin des combats en avril. Le chef de la diplomatie iranienne s'est dit prêt « pour une nouvelle guerre » comme pour la diplomatie. Des mois de médiation d'Oman, du Pakistan et du Qatar n'ont produit qu'un accord jamais réellement appliqué, tandis que les tensions autour du détroit d'Ormuz continuent de peser sur l'économie mondiale.
 
-[Defense News](https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-fin-d-un-weekend-de-d%C3%A9bats-marqu%C3%A9s-par-l-impossible-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Chypre : législatives dans la partie turque, enjeu pour la réunification { #chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification data-fav="2026/12/2026-12-06/#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification" }
+### Ukraine : Berlin va désigner des cibles militaires en Russie { #ukraine-berlin-va-designer-des-cibles-militaires-en-russie data-fav="2026/12/2026-12-08/#ukraine-berlin-va-designer-des-cibles-militaires-en-russie" }
 
-Les Chypriotes turcs renouvellent leur Parlement ce dimanche 6 décembre. Le président Tufan Erhürman, élu en octobre 2025 et partisan d'une solution fédérale, espère en tirer un gouvernement prêt à soutenir la relance du dialogue avec les Chypriotes grecs. Les négociations de réunification de l'île sont au point mort depuis près de dix ans.
+Selon la chaîne publique WDR, l'Allemagne s'apprête à fournir à Kiev des renseignements de ciblage sur le territoire russe, et non plus seulement sur les forces russes en Ukraine. Une réforme de la loi sur le renseignement, en vigueur au 1er janvier, le permettra ; une unité d'une douzaine de spécialistes a déjà été créée et du personnel pourrait être déployé auprès des unités ukrainiennes de drones et de cyber. Berlin rompt ainsi avec sa prudence, alors que son renseignement extérieur accuse Moscou de mener une « guerre de l'ombre » contre l'Allemagne.
 
-[RFI](https://www.rfi.fr/fr/europe/20261205-l%C3%A9gislatives-anticip%C3%A9es-dans-la-partie-turque-de-chypre-une-nouvelle-relance-de-la-r%C3%A9unification){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface { #detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface data-fav="2026/12/2026-12-06/#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface" }
+### Soudan : des mercenaires des FSR formés aux Émirats, selon HRW { #soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw data-fav="2026/12/2026-12-08/#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw" }
 
-Un F-16 de l'US Air Force est tombé le 4 décembre près du détroit d'Ormuz pendant une mission, dans le cadre de la guerre en cours entre les États-Unis et l'Iran. Selon plusieurs responsables américains, l'appareil aurait été abattu par un missile sol-air iranien ; Téhéran évoque au contraire un tir fratricide d'un autre F-16. Le pilote a été récupéré par un drone de surface Saronic Corsair, la deuxième récupération d'aviateurs américains par ce type d'embarcation autonome après celle de l'équipage d'un Apache en juin.
+Dans un rapport publié le 7 décembre, Human Rights Watch affirme que des mercenaires colombiens partis combattre au Darfour aux côtés des Forces de soutien rapide ont été entraînés aux Émirats arabes unis. Sur la base de 18 témoignages, l'ONG identifie deux bases (Ghayati, à l'ouest d'Abou Dhabi, et Hatta, près d'Oman) où des officiers émiratis auraient enseigné le pilotage de drones et l'artillerie légère. Abou Dhabi a toujours nié soutenir les FSR dans la guerre qui les oppose à l'armée soudanaise.
 
-[The War Zone](https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz){ .src target="_blank" rel="noopener" } [Defense News](https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261208-soudan-une-enqu%C3%AAte-r%C3%A9v%C3%A8lent-que-les-fsr-et-des-mercenaires-s-entra%C3%AEnent-aux-%C3%A9mirats-arabes-unis){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite { #espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite data-fav="2026/12/2026-12-06/#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite" }
+### Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025 { #mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025 data-fav="2026/12/2026-12-08/#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025" }
 
-Selon Reuters, le satellite chinois Shiyan-33, lancé en mars, aurait tiré en octobre un projectile depuis l'orbite basse pour intercepter un missile balistique lancé depuis le sol. Le Pentagone confirme avoir connaissance d'un essai d'arme spatiale, sans en préciser le résultat. Cet essai fait écho au programme américain de défense antimissile Golden Dome, dont le coût est estimé par le Bureau du budget du Congrès à 1 200 milliards de dollars sur vingt ans.
+Une série documentaire de la RAF révèle que le porte-avions britannique HMS Prince of Wales a été visé par un drone d'attaque, probablement un Shahed lancé depuis le Yémen, lors de son passage du détroit de Bab el-Mandeb fin octobre 2025, au retour de l'opération Highmast. Volant à 300 m d'altitude et 185 km/h, le drone a été abattu par un Typhoon de la RAF venu de Chypre en mission de protection aérienne du groupe aéronaval. Le ministère britannique n'avait jamais communiqué sur l'incident.
 
-[Zone Militaire](https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/){ .src target="_blank" rel="noopener" } [Breaking Defense](https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/07/le-porte-avions-britannique-hms-prince-of-wales-a-ete-vise-par-un-drone-dattaque-lors-de-son-dernier-passage-en-mer-rouge/){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le mystérieux trimaran chinois est un navire arsenal sans équipage { #le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage data-fav="2026/12/2026-12-06/#le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage" }
+### Royal Navy : un drone de combat Talon testé sur porte-avions en 2027 { #royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027 data-fav="2026/12/2026-12-08/#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027" }
 
-Une maquette présentée en marge du salon de Zhuhai permet d'identifier le trimaran repéré par satellite au chantier Jiangnan de Shanghai : un navire furtif sans équipage d'environ 55 m (500 t), entièrement conçu autour de charges modulaires conteneurisées. Il porte des tourelles d'artillerie à courte portée, des conteneurs de missiles à longue portée et un lanceur vertical à nombreuses cellules, probablement destiné à des drones. Il s'ajoute à une série de trimarans, dont des drones, apparus en Chine ces dernières années.
+La Royal Navy a signé avec Northrop Grumman une déclaration d'intention pour faire décoller de façon autonome le démonstrateur YFQ-48A Talon depuis un porte-avions de classe Queen Elizabeth non modifié fin 2027 (projet Vanquish). Ce drone collaboratif doit voler devant les F-35B pour étendre la couverture capteurs ou emporter des charges. Faute de catapultes, Londres vise un groupe aérien embarqué « hybride », largement dronisé, d'ici 2040.
 
-[The War Zone](https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### US Navy : quille posée pour le porte-avions Doris Miller (CVN 81) { #us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81 data-fav="2026/12/2026-12-06/#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81" }
+### Pacifique : la Marine nationale veut adapter le code CUES aux drones { #pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones data-fav="2026/12/2026-12-08/#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones" }
 
-Le chantier Newport News de HII a posé le 5 décembre la quille du futur porte-avions USS Doris Miller (CVN 81), quatrième unité de la classe Ford. Le navire gardera finalement le nom du marin afro-américain décoré de la Navy Cross pour son action à Pearl Harbor, alors que l'US Navy avait envisagé cette année de le rebaptiser, potentiellement en l'honneur de Donald Trump.
+À l'issue du 20e sommet du Western Pacific Naval Symposium (WPNS), tenu fin novembre à Papeete sous présidence française, la Marine nationale pousse à actualiser le Code for Unplanned Encounters at Sea (CUES), règles de conduite lors des rencontres imprévues en mer, pour y inclure les systèmes sans équipage. Le sommet a réuni 23 marines autour du chef d'état-major de la Marine, l'amiral Christophe Cluzel. Ce forum, présidé par la France depuis 2024, vise à bâtir un « langage » opérationnel commun dans une région de fortes tensions navales.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/){ .src target="_blank" rel="noopener" } [USNI News](https://news.usni.org/2026/11/20/pearl-harbor-hero-doris-miller-will-stay-namesake-of-cvn-81){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Naval News](https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Successeur du Leclerc : le char intermédiaire CAPINT en débat { #successeur-du-leclerc-le-char-intermediaire-capint-en-debat data-fav="2026/12/2026-12-06/#successeur-du-leclerc-le-char-intermediaire-capint-en-debat" }
+### US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique { #us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique data-fav="2026/12/2026-12-08/#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique" }
 
-Faute de char franco-allemand MGCS à court terme, Berlin développant seul le successeur du Leopard 2, l'armée de Terre a lancé des études sur un char intermédiaire (CAPINT), le Leclerc devant être retiré à partir de 2037. KNDS France propose une tourelle ASCALON sur un châssis dérivé du Leopard 2A8, mais un rapport sénatorial pointe les limites logistiques de ce châssis jugé trop ancien. Arquus et Michelin ont fait savoir qu'ils comptaient développer un châssis alternatif.
+Le destroyer furtif USS Zumwalt (DDG-1000) a quitté le chantier Ingalls de Pascagoula après plus de trois ans de modernisation et navigue dans les Caraïbes. Ses deux canons de 155 mm de l'Advanced Gun System ont été remplacés par de grands tubes de lancement verticaux destinés au missile hypersonique Conventional Prompt Strike. La classe Zumwalt, réduite à trois unités, devient ainsi une plateforme de frappe à longue portée.
 
-[Zone Militaire](https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse { #industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse data-fav="2026/12/2026-12-08/#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse" }
+
+Selon le SIPRI, le chiffre d'affaires armement des 100 premières entreprises mondiales a progressé de 7,7 % en 2025, à 766 milliards de dollars, sur fond de dépenses militaires mondiales de 2 887 milliards. Les 27 industriels européens (hors Russie) du classement ont tous progressé, pour un total de 182 milliards (+13 %), soit 24 % du total, un niveau inédit depuis au moins 2015. Au moins 15 d'entre eux ont lancé ou annoncé des extensions de capacités de production.
+
+[Zone Militaire](https://www.opex360.com/2026/12/07/les-revenus-des-principaux-industriels-de-larmement-dans-le-monde-ont-atteint-un-niveau-record-en-2025/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +138,13 @@ Faute de char franco-allemand MGCS à court terme, Berlin développant seul le s
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Pakistan : attaque et prise d'otages sur le site minier de Reko Diq
+    - Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence »
+    - La Russie étend ses bases face à la Finlande
+    - *et 6 autres…*
 
 - [**Samedi 5 décembre 2026**](2026/12/2026-12-05.md) <span class="carte-meta">8 actus · 4 min</span>
 
@@ -163,16 +181,9 @@ Faute de char franco-allemand MGCS à court terme, Berlin développant seul le s
     - Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman
     - *et 6 autres…*
 
-- [**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Espagne : la droite gagne les législatives, Vox aux portes du gouvernement
-    - Ukraine : frappes record en Russie, Zelensky propose de geler le front
-    - Yémen : Riyad et les Houthis menacent mutuellement leurs ports de la mer Rouge
-    - *et 7 autres…*
-
 </div>
 
-[Les 25 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 26 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

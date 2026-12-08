@@ -8,12 +8,18 @@ search:
 
 # défense
 
-95 actus sur ce thème · [tous les thèmes](../tags.md)
+101 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : Eisenkot négocie son gouvernement minoritaire](../2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
+- [Ukraine : Berlin va désigner des cibles militaires en Russie](../2026/12/2026-12-08.md#ukraine-berlin-va-designer-des-cibles-militaires-en-russie) <span class="carte-meta">8 déc.</span>
+- [Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025](../2026/12/2026-12-08.md#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025) <span class="carte-meta">8 déc.</span>
+- [Royal Navy : un drone de combat Talon testé sur porte-avions en 2027](../2026/12/2026-12-08.md#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027) <span class="carte-meta">8 déc.</span>
+- [Pacifique : la Marine nationale veut adapter le code CUES aux drones](../2026/12/2026-12-08.md#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones) <span class="carte-meta">8 déc.</span>
+- [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](../2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
 - [Pakistan : attaque et prise d'otages sur le site minier de Reko Diq](../2026/12/2026-12-06.md#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq) <span class="carte-meta">6 déc.</span>
 - [La Russie étend ses bases face à la Finlande](../2026/12/2026-12-06.md#la-russie-etend-ses-bases-face-a-la-finlande) <span class="carte-meta">6 déc.</span>
 - [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](../2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>

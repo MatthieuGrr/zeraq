@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-37 actus sur ce thème · [tous les thèmes](../tags.md)
+38 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](../2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
 - [Gambie : une présidentielle test pour une jeune démocratie](../2026/12/2026-12-05.md#gambie-une-presidentielle-test-pour-une-jeune-democratie) <span class="carte-meta">5 déc.</span>
 - [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](../2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>
 - [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](../2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>

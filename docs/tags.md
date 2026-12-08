@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>89</small>](#marine){ .tag } [défense <small>95</small>](#defense){ .tag } [dissuasion <small>6</small>](#dissuasion){ .tag } [industrie <small>13</small>](#industrie){ .tag } [Europe <small>29</small>](#europe){ .tag } [Russie-Ukraine <small>55</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>33</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>29</small>](#indo-pacifique){ .tag } [Afrique <small>37</small>](#afrique){ .tag } [Amériques <small>36</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
+[marine <small>92</small>](#marine){ .tag } [défense <small>101</small>](#defense){ .tag } [dissuasion <small>6</small>](#dissuasion){ .tag } [industrie <small>13</small>](#industrie){ .tag } [Europe <small>31</small>](#europe){ .tag } [Russie-Ukraine <small>56</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>37</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>29</small>](#indo-pacifique){ .tag } [Afrique <small>38</small>](#afrique){ .tag } [Amériques <small>38</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [Royal Navy : un drone de combat Talon testé sur porte-avions en 2027](2026/12/2026-12-08.md#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027) <span class="carte-meta">8 déc.</span>
+- [Pacifique : la Marine nationale veut adapter le code CUES aux drones](2026/12/2026-12-08.md#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones) <span class="carte-meta">8 déc.</span>
+- [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>
 - [US Navy : quille posée pour le porte-avions Doris Miller (CVN 81)](2026/12/2026-12-06.md#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81) <span class="carte-meta">6 déc.</span>
 - [Gaz : les stocks français se vident à un rythme record](2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
 - [Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements](2026/12/2026-12-05.md#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements) <span class="carte-meta">5 déc.</span>
-- [Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26](2026/12/2026-12-05.md#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26) <span class="carte-meta">5 déc.</span>
-- [Corée du Nord : le premier sous-marin nucléaire en phase finale de construction](2026/12/2026-12-05.md#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction) <span class="carte-meta">5 déc.</span>
-- [Flotte fantôme russe : conférence internationale à Paris](2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
 
-[Les 89 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 92 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
-- [Pakistan : attaque et prise d'otages sur le site minier de Reko Diq](2026/12/2026-12-06.md#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq) <span class="carte-meta">6 déc.</span>
-- [La Russie étend ses bases face à la Finlande](2026/12/2026-12-06.md#la-russie-etend-ses-bases-face-a-la-finlande) <span class="carte-meta">6 déc.</span>
-- [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>
-- [Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite](2026/12/2026-12-06.md#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite) <span class="carte-meta">6 déc.</span>
-- [Le mystérieux trimaran chinois est un navire arsenal sans équipage](2026/12/2026-12-06.md#le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage) <span class="carte-meta">6 déc.</span>
-- [Successeur du Leclerc : le char intermédiaire CAPINT en débat](2026/12/2026-12-06.md#successeur-du-leclerc-le-char-intermediaire-capint-en-debat) <span class="carte-meta">6 déc.</span>
+- [Israël : Eisenkot négocie son gouvernement minoritaire](2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
+- [Ukraine : Berlin va désigner des cibles militaires en Russie](2026/12/2026-12-08.md#ukraine-berlin-va-designer-des-cibles-militaires-en-russie) <span class="carte-meta">8 déc.</span>
+- [Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025](2026/12/2026-12-08.md#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025) <span class="carte-meta">8 déc.</span>
+- [Royal Navy : un drone de combat Talon testé sur porte-avions en 2027](2026/12/2026-12-08.md#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027) <span class="carte-meta">8 déc.</span>
+- [Pacifique : la Marine nationale veut adapter le code CUES aux drones](2026/12/2026-12-08.md#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones) <span class="carte-meta">8 déc.</span>
+- [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
 
-[Les 95 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 101 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
@@ -60,36 +60,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Europe { #europe }
 
+- [Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt](2026/12/2026-12-08.md#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt) <span class="carte-meta">8 déc.</span>
+- [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
 - [Chypre : législatives dans la partie turque, enjeu pour la réunification](2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
 - [Un faux appel Macron-Burnham au service de la propagande russe](2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
 - [Gaz : les stocks français se vident à un rythme record](2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
 - [Royaume-Uni et Norvège : vers une flotte commune de 13 frégates Type 26](2026/12/2026-12-05.md#royaume-uni-et-norvege-vers-une-flotte-commune-de-13-fregates-type-26) <span class="carte-meta">5 déc.</span>
-- [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
-- [Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer](2026/12/2026-12-02.md#berlin-et-rome-mettent-kiev-en-garde-contre-lextension-de-la-guerre-en-mer) <span class="carte-meta">2 déc.</span>
 
-[Les 29 actus « Europe » →](themes/europe.md){ .lien-suite }
+[Les 31 actus « Europe » →](themes/europe.md){ .lien-suite }
 
 ## Russie-Ukraine { #russie-ukraine }
 
+- [Ukraine : Berlin va désigner des cibles militaires en Russie](2026/12/2026-12-08.md#ukraine-berlin-va-designer-des-cibles-militaires-en-russie) <span class="carte-meta">8 déc.</span>
 - [La Russie étend ses bases face à la Finlande](2026/12/2026-12-06.md#la-russie-etend-ses-bases-face-a-la-finlande) <span class="carte-meta">6 déc.</span>
 - [Un faux appel Macron-Burnham au service de la propagande russe](2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
 - [Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements](2026/12/2026-12-05.md#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements) <span class="carte-meta">5 déc.</span>
 - [Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »](2026/12/2026-12-04.md#kaliningrad-moscou-accuse-paris-denonce-un-faux-grossier) <span class="carte-meta">4 déc.</span>
 - [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
-- [Flotte fantôme russe : conférence internationale à Paris](2026/12/2026-12-04.md#flotte-fantome-russe-conference-internationale-a-paris) <span class="carte-meta">4 déc.</span>
 
-[Les 55 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
+[Les 56 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
 
 ## Moyen-Orient { #moyen-orient }
 
+- [Israël : Eisenkot négocie son gouvernement minoritaire](2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
+- [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
+- [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
+- [Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025](2026/12/2026-12-08.md#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025) <span class="carte-meta">8 déc.</span>
 - [Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence »](2026/12/2026-12-06.md#liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence) <span class="carte-meta">6 déc.</span>
 - [Chypre : législatives dans la partie turque, enjeu pour la réunification](2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
-- [Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah](2026/12/2026-12-04.md#liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah) <span class="carte-meta">4 déc.</span>
-- [Soudan : les Émirats quittent le « Quad » de médiation](2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
-- [Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou](2026/12/2026-12-02.md#israel-gadi-eisenkot-proche-de-former-un-gouvernement-sans-netanyahou) <span class="carte-meta">2 déc.</span>
-- [Liban : le Hezbollah dans la rue contre une justice d'exception](2026/12/2026-12-02.md#liban-le-hezbollah-dans-la-rue-contre-une-justice-dexception) <span class="carte-meta">2 déc.</span>
 
-[Les 33 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 37 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
@@ -104,25 +104,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Afrique { #afrique }
 
+- [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
 - [Gambie : une présidentielle test pour une jeune démocratie](2026/12/2026-12-05.md#gambie-une-presidentielle-test-pour-une-jeune-democratie) <span class="carte-meta">5 déc.</span>
 - [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>
 - [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
 - [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
 - [Soudan : les Émirats quittent le « Quad » de médiation](2026/12/2026-12-03.md#soudan-les-emirats-quittent-le-quad-de-mediation) <span class="carte-meta">3 déc.</span>
-- [RDC : les combats se rapprochent d'Uvira](2026/12/2026-12-02.md#rdc-les-combats-se-rapprochent-duvira) <span class="carte-meta">2 déc.</span>
 
-[Les 37 actus « Afrique » →](themes/afrique.md){ .lien-suite }
+[Les 38 actus « Afrique » →](themes/afrique.md){ .lien-suite }
 
 ## Amériques { #ameriques }
 
+- [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
+- [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>
 - [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>
 - [US Navy : quille posée pour le porte-avions Doris Miller (CVN 81)](2026/12/2026-12-06.md#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81) <span class="carte-meta">6 déc.</span>
 - [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>
 - [US Navy : la course à la future frégate relancée](2026/12/2026-12-04.md#us-navy-la-course-a-la-future-fregate-relancee) <span class="carte-meta">4 déc.</span>
-- [Washington autorise l'aide militaire à la Syrie](2026/12/2026-12-03.md#washington-autorise-laide-militaire-a-la-syrie) <span class="carte-meta">3 déc.</span>
-- [Le Pentagone accuse la Chine d'avoir testé une arme spatiale](2026/12/2026-12-03.md#le-pentagone-accuse-la-chine-davoir-teste-une-arme-spatiale) <span class="carte-meta">3 déc.</span>
 
-[Les 36 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 38 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

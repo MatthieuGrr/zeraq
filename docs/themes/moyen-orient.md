@@ -8,12 +8,16 @@ search:
 
 # Moyen-Orient
 
-33 actus sur ce thème · [tous les thèmes](../tags.md)
+37 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : Eisenkot négocie son gouvernement minoritaire](../2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
+- [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](../2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
+- [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](../2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
+- [Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025](../2026/12/2026-12-08.md#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025) <span class="carte-meta">8 déc.</span>
 - [Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence »](../2026/12/2026-12-06.md#liban-le-hezbollah-fait-du-refus-du-desarmement-un-combat-pour-lexistence) <span class="carte-meta">6 déc.</span>
 - [Chypre : législatives dans la partie turque, enjeu pour la réunification](../2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
 - [Liban : l'ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah](../2026/12/2026-12-04.md#liban-lonu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah) <span class="carte-meta">4 déc.</span>

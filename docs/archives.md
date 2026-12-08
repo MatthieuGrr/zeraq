@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-25 veilles et 230 actus, de la plus récente à la plus ancienne.
+26 veilles et 240 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">10 actus</span>  
+Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt · Israël : Eisenkot négocie son gouvernement minoritaire · Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse · Ukraine : Berlin va désigner des cibles militaires en Russie · Soudan : des mercenaires des FSR formés aux Émirats, selon HRW · Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025 · Royal Navy : un drone de combat Talon testé sur porte-avions en 2027 · Pacifique : la Marine nationale veut adapter le code CUES aux drones · US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique · Industrie : ventes d'armes record en 2025, l'Europe en tête de la…
 
 [**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">9 actus</span>  
 Pakistan : attaque et prise d'otages sur le site minier de Reko Diq · Liban : le Hezbollah fait du refus du désarmement un « combat pour… · La Russie étend ses bases face à la Finlande · Chypre : législatives dans la partie turque, enjeu pour la… · Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par… · Espace : la Chine aurait tenté d'intercepter un missile balistique… · Le mystérieux trimaran chinois est un navire arsenal sans équipage · US Navy : quille posée pour le porte-avions Doris Miller (CVN 81) · Successeur du Leclerc : le char intermédiaire CAPINT en débat

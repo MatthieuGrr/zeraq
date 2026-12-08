@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-36 actus sur ce thème · [tous les thèmes](../tags.md)
+38 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](../2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
+- [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](../2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>
 - [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](../2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>
 - [US Navy : quille posée pour le porte-avions Doris Miller (CVN 81)](../2026/12/2026-12-06.md#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81) <span class="carte-meta">6 déc.</span>
 - [Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces](../2026/12/2026-12-04.md#affaire-nvidia-jensen-huang-reconnait-une-contrebande-de-puces) <span class="carte-meta">4 déc.</span>

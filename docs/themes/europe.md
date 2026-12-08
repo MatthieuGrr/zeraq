@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+31 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt](../2026/12/2026-12-08.md#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt) <span class="carte-meta">8 déc.</span>
+- [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](../2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
 - [Chypre : législatives dans la partie turque, enjeu pour la réunification](../2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
 - [Un faux appel Macron-Burnham au service de la propagande russe](../2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
 - [Gaz : les stocks français se vident à un rythme record](../2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>

@@ -8,12 +8,15 @@ search:
 
 # marine
 
-89 actus sur ce thème · [tous les thèmes](../tags.md)
+92 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Royal Navy : un drone de combat Talon testé sur porte-avions en 2027](../2026/12/2026-12-08.md#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027) <span class="carte-meta">8 déc.</span>
+- [Pacifique : la Marine nationale veut adapter le code CUES aux drones](../2026/12/2026-12-08.md#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones) <span class="carte-meta">8 déc.</span>
+- [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](../2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>
 - [US Navy : quille posée pour le porte-avions Doris Miller (CVN 81)](../2026/12/2026-12-06.md#us-navy-quille-posee-pour-le-porte-avions-doris-miller-cvn-81) <span class="carte-meta">6 déc.</span>
 - [Gaz : les stocks français se vident à un rythme record](../2026/12/2026-12-05.md#gaz-les-stocks-francais-se-vident-a-un-rythme-record) <span class="carte-meta">5 déc.</span>
 - [Flotte fantôme russe : 19 pays s'engagent à multiplier les arraisonnements](../2026/12/2026-12-05.md#flotte-fantome-russe-19-pays-sengagent-a-multiplier-les-arraisonnements) <span class="carte-meta">5 déc.</span>
