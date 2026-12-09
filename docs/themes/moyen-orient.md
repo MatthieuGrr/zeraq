@@ -8,12 +8,16 @@ search:
 
 # Moyen-Orient
 
-37 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Yémen : les houthistes frappent le cœur de Riyad](../2026/12/2026-12-09.md#yemen-les-houthistes-frappent-le-cur-de-riyad) <span class="carte-meta">9 déc.</span>
+- [Afghanistan-Pakistan : frappes et représailles](../2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>
+- [Iran : un jour férié pour faire face à la pénurie d'énergie](../2026/12/2026-12-09.md#iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie) <span class="carte-meta">9 déc.</span>
+- [Bab el-Mandeb : les hangars de l'île de Périm détruits](../2026/12/2026-12-09.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">9 déc.</span>
 - [Israël : Eisenkot négocie son gouvernement minoritaire](../2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
 - [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](../2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
 - [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](../2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>

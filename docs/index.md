@@ -15,122 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-08.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-09.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 8 décembre 2026](2026/12/2026-12-08.md) { .jour }
+## [Mercredi 9 décembre 2026](2026/12/2026-12-09.md) { .jour }
 
 **10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt { #allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt data-fav="2026/12/2026-12-08/#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt" }
+### Yémen : les houthistes frappent le cœur de Riyad { #yemen-les-houthistes-frappent-le-cur-de-riyad data-fav="2026/12/2026-12-09/#yemen-les-houthistes-frappent-le-cur-de-riyad" }
 
-Le parlement régional de Saxe-Anhalt élit ce mardi 8 décembre, à bulletins secrets, le chef du gouvernement du Land. Arrivée en tête des régionales de septembre avec 44 % des voix, l'AfD présente Ulrich Siegmund, 36 ans, mais il lui manque trois voix pour la majorité absolue et aucun parti n'a accepté de coalition avec elle. Tout dépendra d'éventuels ralliements d'élus CDU ou du BSW : en cas de succès, l'extrême droite dirigerait un Land pour la première fois depuis 1945.
+Le Kingdom Center, gratte-ciel emblématique de 99 étages au centre de la capitale saoudienne, a été touché tôt mercredi 9 décembre par une attaque revendiquée par les houthistes ; la protection civile saoudienne fait état de 13 blessés. Les rebelles yéménites soutenus par l'Iran présentent cette frappe comme une riposte à des bombardements attribués à l'Arabie saoudite, qui auraient fait six morts au Yémen. C'est une nouvelle escalade : quelques jours plus tôt, la tour Al Faisaliah et une centrale électrique avaient déjà été visées.
 
-[RFI](https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/moyen-orient/20261206-arabie-saoudite-au-lendemain-d-une-alerte-des-houthis-l-iconique-tour-al-faisaliah-de-riyad-touch%C3%A9e-par-un-projectile){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Israël : Eisenkot négocie son gouvernement minoritaire { #israel-eisenkot-negocie-son-gouvernement-minoritaire data-fav="2026/12/2026-12-08/#israel-eisenkot-negocie-son-gouvernement-minoritaire" }
+### Afghanistan-Pakistan : frappes et représailles { #afghanistan-pakistan-frappes-et-represailles data-fav="2026/12/2026-12-09/#afghanistan-pakistan-frappes-et-represailles" }
 
-Le gouvernement d'urgence de Gadi Eisenkot, qui doit écarter Benyamin Netanyahou, devrait être soumis au vote de la Knesset au plus tôt jeudi 10 décembre. Avec 47 sièges contre 46 pour le camp Netanyahou, il compte sur le soutien des 8 députés du parti arabe Raam et l'abstention des 11 élus de la Liste unifiée, une majorité des suffrages exprimés suffisant à l'investiture. La répartition des portefeuilles reste délicate : Avigdor Lieberman vise la Défense, Yaïr Golan la Sécurité nationale, Yaïr Lapid les Affaires étrangères, et la loi de conscription des ultra-orthodoxes reste en discussion.
+Kaboul accuse le Pakistan d'avoir tué trois membres de ses forces de sécurité lors d'un bombardement aérien sur la province de Nimroz (sud-ouest) ; Islamabad affirme y avoir éliminé « plusieurs cibles de grande valeur » et plus de 30 personnes. Les talibans afghans disent avoir riposté par des frappes aériennes « meurtrières » sur le sol pakistanais. Les deux voisins s'affrontent depuis des mois, le Pakistan reprochant à Kaboul d'abriter des groupes armés qui l'attaquent.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261207-isra%C3%ABl-les-d%C3%A9licates-tractations-de-gadi-eisenkot-pour-%C3%A9largir-son-gouvernement-minoritaire){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/vu-de-tel-aviv-en-israel-le-gouvernement-eisenkot-a-l-epreuve-avant-meme-son-investiture_293357){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/asie-pacifique/20261208-afghanistan-kaboul-accuse-le-pakistan-d-avoir-tu%C3%A9-trois-membres-de-ses-forces-de-s%C3%A9curit%C3%A9-dans-une-frappe){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse { #iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse data-fav="2026/12/2026-12-08/#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse" }
+### Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide { #ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide data-fav="2026/12/2026-12-09/#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide" }
 
-Le Forum de Doha s'est clos dimanche sur le constat d'une situation de « ni guerre, ni paix » dans le Golfe depuis la fin des combats en avril. Le chef de la diplomatie iranienne s'est dit prêt « pour une nouvelle guerre » comme pour la diplomatie. Des mois de médiation d'Oman, du Pakistan et du Qatar n'ont produit qu'un accord jamais réellement appliqué, tandis que les tensions autour du détroit d'Ormuz continuent de peser sur l'économie mondiale.
+Volodymyr Zelensky s'indigne de ne pas être invité au sommet du G20 organisé par les États-Unis à Miami et demande « qui est le patron ? Trump ou Poutine ? ». Dans le même temps, le secrétaire à la Défense Pete Hegseth a prévenu que l'aide américaine à l'Ukraine serait suspendue en cas de « shutdown » (paralysie budgétaire) du Congrès. Des représentants militaires américains, ukrainiens et européens doivent se réunir prochainement à Bruxelles, selon l'émissaire Jared Kushner.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-fin-d-un-weekend-de-d%C3%A9bats-marqu%C3%A9s-par-l-impossible-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/etats-unis-pete-hegseth-promet-de-couper-l-aide-a-l-ukraine-en-cas-de-shutdown-du-congres_293880){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ukraine : Berlin va désigner des cibles militaires en Russie { #ukraine-berlin-va-designer-des-cibles-militaires-en-russie data-fav="2026/12/2026-12-08/#ukraine-berlin-va-designer-des-cibles-militaires-en-russie" }
+### Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949 { #allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949 data-fav="2026/12/2026-12-09/#allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949" }
 
-Selon la chaîne publique WDR, l'Allemagne s'apprête à fournir à Kiev des renseignements de ciblage sur le territoire russe, et non plus seulement sur les forces russes en Ukraine. Une réforme de la loi sur le renseignement, en vigueur au 1er janvier, le permettra ; une unité d'une douzaine de spécialistes a déjà été créée et du personnel pourrait être déployé auprès des unités ukrainiennes de drones et de cyber. Berlin rompt ainsi avec sa prudence, alors que son renseignement extérieur accuse Moscou de mener une « guerre de l'ombre » contre l'Allemagne.
+Ulrich Siegmund (Alternative pour l'Allemagne) a été investi mardi 8 décembre ministre-président de Saxe-Anhalt, grâce aux voix de cinq élus d'autres partis, possiblement issus de la CDU du chancelier Friedrich Merz. C'est la première fois depuis la fondation de la RFA qu'un dirigeant d'extrême droite gouverne un Land, ce qui fragilise le « cordon sanitaire » des partis traditionnels. Son gouvernement régional, exclusivement masculin, compte des transfuges de la CDU et d'anciens membres d'une organisation néonazie.
 
-[RFI](https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : des mercenaires des FSR formés aux Émirats, selon HRW { #soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw data-fav="2026/12/2026-12-08/#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw" }
+### Iran : un jour férié pour faire face à la pénurie d'énergie { #iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie data-fav="2026/12/2026-12-09/#iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie" }
 
-Dans un rapport publié le 7 décembre, Human Rights Watch affirme que des mercenaires colombiens partis combattre au Darfour aux côtés des Forces de soutien rapide ont été entraînés aux Émirats arabes unis. Sur la base de 18 témoignages, l'ONG identifie deux bases (Ghayati, à l'ouest d'Abou Dhabi, et Hatta, près d'Oman) où des officiers émiratis auraient enseigné le pilotage de drones et l'artillerie légère. Abou Dhabi a toujours nié soutenir les FSR dans la guerre qui les oppose à l'armée soudanaise.
+Face à la multiplication des coupures d'électricité à l'entrée de l'hiver, les autorités iraniennes ont décrété le mercredi 9 décembre jour férié : écoles et administrations fermées, population invitée à ne pas travailler ou à télétravailler. La mesure, aux effets limités, illustre la fragilité énergétique d'un pays pourtant riche en hydrocarbures, sous sanctions et sous la menace d'une nouvelle guerre.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261208-soudan-une-enqu%C3%AAte-r%C3%A9v%C3%A8lent-que-les-fsr-et-des-mercenaires-s-entra%C3%AEnent-aux-%C3%A9mirats-arabes-unis){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261209-iran-face-%C3%A0-la-p%C3%A9nurie-d-%C3%A9nergie-les-autorit%C3%A9s-d%C3%A9cr%C3%A8tent-un-jour-f%C3%A9ri%C3%A9){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025 { #mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025 data-fav="2026/12/2026-12-08/#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025" }
+### Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins { #detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins data-fav="2026/12/2026-12-09/#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins" }
 
-Une série documentaire de la RAF révèle que le porte-avions britannique HMS Prince of Wales a été visé par un drone d'attaque, probablement un Shahed lancé depuis le Yémen, lors de son passage du détroit de Bab el-Mandeb fin octobre 2025, au retour de l'opération Highmast. Volant à 300 m d'altitude et 185 km/h, le drone a été abattu par un Typhoon de la RAF venu de Chypre en mission de protection aérienne du groupe aéronaval. Le ministère britannique n'avait jamais communiqué sur l'incident.
+Le 5 décembre, un garde-côte chinois a utilisé ses canons à eau et des manœuvres agressives contre le BRP Teresa Magbanua, navire amiral des garde-côtes philippins, qui tentait d'éloigner le navire de recherche chinois Tan Suo Er Hao de la zone économique exclusive (ZEE) nord des Philippines. Manille affirme que Pékin n'a demandé aucune autorisation ; la Chine parle de « harcèlement » d'une mission scientifique. Le détroit de Luçon, entre Taïwan et les Philippines, est un passage clé entre la mer de Chine méridionale et le Pacifique.
 
-[Zone Militaire](https://www.opex360.com/2026/12/07/le-porte-avions-britannique-hms-prince-of-wales-a-ete-vise-par-un-drone-dattaque-lors-de-son-dernier-passage-en-mer-rouge/){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Royal Navy : un drone de combat Talon testé sur porte-avions en 2027 { #royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027 data-fav="2026/12/2026-12-08/#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027" }
+### Bab el-Mandeb : les hangars de l'île de Périm détruits { #bab-el-mandeb-les-hangars-de-lile-de-perim-detruits data-fav="2026/12/2026-12-09/#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits" }
 
-La Royal Navy a signé avec Northrop Grumman une déclaration d'intention pour faire décoller de façon autonome le démonstrateur YFQ-48A Talon depuis un porte-avions de classe Queen Elizabeth non modifié fin 2027 (projet Vanquish). Ce drone collaboratif doit voler devant les F-35B pour étendre la couverture capteurs ou emporter des charges. Faute de catapultes, Londres vise un groupe aérien embarqué « hybride », largement dronisé, d'ici 2040.
+Des images satellites Planet Labs publiées par The War Zone montrent que les hangars de l'aérodrome de Périm, île située au milieu du détroit de Bab el-Mandeb, ont été détruits entre fin octobre et début décembre, la piste restant intacte. Les houthistes tiennent l'île depuis septembre avec moins de 100 combattants ; la cause des destructions (frappe de la coalition saoudienne, raid ou sabotage) reste inconnue. À moins de 2 milles du Yémen, Périm commande l'entrée de la mer Rouge et pourrait servir à attaquer le trafic maritime avec des drones ou des embarcations-suicides.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pacifique : la Marine nationale veut adapter le code CUES aux drones { #pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones data-fav="2026/12/2026-12-08/#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones" }
+### US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an { #us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an data-fav="2026/12/2026-12-09/#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an" }
 
-À l'issue du 20e sommet du Western Pacific Naval Symposium (WPNS), tenu fin novembre à Papeete sous présidence française, la Marine nationale pousse à actualiser le Code for Unplanned Encounters at Sea (CUES), règles de conduite lors des rencontres imprévues en mer, pour y inclure les systèmes sans équipage. Le sommet a réuni 23 marines autour du chef d'état-major de la Marine, l'amiral Christophe Cluzel. Ce forum, présidé par la France depuis 2024, vise à bâtir un « langage » opérationnel commun dans une région de fortes tensions navales.
+Le programme SSN(X), successeur des sous-marins nucléaires d'attaque de classe Virginia, a environ un an d'avance vers son jalon « Milestone A », qui ouvrira la phase de maturation des technologies et les premiers appels d'offres. L'US Navy veut une coque entièrement nouvelle : vitesse accrue, plus grande charge utile, meilleure discrétion et capacité à servir de « bateau-mère » pour des drones sous-marins. Elle vise la domination face à des adversaires de rang comparable vers le milieu du siècle.
 
-[Naval News](https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique { #us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique data-fav="2026/12/2026-12-08/#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique" }
+### Guerre des mines : la Royal Navy prête à déployer le système autonome « Mako » { #guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako data-fav="2026/12/2026-12-09/#guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako" }
 
-Le destroyer furtif USS Zumwalt (DDG-1000) a quitté le chantier Ingalls de Pascagoula après plus de trois ans de modernisation et navigue dans les Caraïbes. Ses deux canons de 155 mm de l'Advanced Gun System ont été remplacés par de grands tubes de lancement verticaux destinés au missile hypersonique Conventional Prompt Strike. La classe Zumwalt, réduite à trois unités, devient ainsi une plateforme de frappe à longue portée.
+La marine britannique annonce, le 8 décembre, que son premier système autonome de neutralisation des mines, le projet « Mako », est prêt à être déployé après seulement six mois de développement. Construit autour du robot sous-marin téléopéré Valor, il peut être embarqué sur n'importe quel navire adapté et projeté rapidement, y compris dans le Golfe. Il illustre le passage de la Royal Navy à une flotte « hybride » mêlant navires habités et drones.
 
-[USNI News](https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse { #industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse data-fav="2026/12/2026-12-08/#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse" }
+### Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha { #frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha data-fav="2026/12/2026-12-09/#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha" }
 
-Selon le SIPRI, le chiffre d'affaires armement des 100 premières entreprises mondiales a progressé de 7,7 % en 2025, à 766 milliards de dollars, sur fond de dépenses militaires mondiales de 2 887 milliards. Les 27 industriels européens (hors Russie) du classement ont tous progressé, pour un total de 182 milliards (+13 %), soit 24 % du total, un niveau inédit depuis au moins 2015. Au moins 15 d'entre eux ont lancé ou annoncé des extensions de capacités de production.
+Au salon de défense terrestre DX Korea, Hanwha Aerospace a signé un protocole d'accord avec MBDA et Safran Electronics & Defense pour travailler à la compatibilité entre son lance-roquettes K239 Chunmoo et le Thundart français, retenu par la DGA pour remplacer le lance-roquettes unitaire (LRU) de l'armée de Terre. Le Thundart tire un missile de 150 km de portée ; 26 lanceurs doivent être commandés (16 livrés d'ici 2030), avec une cible de 52 en 2035, contre 288 Chunmoo commandés par la Pologne en 2022. L'accord vise notamment les marchés européens et l'interopérabilité des munitions.
 
-[Zone Militaire](https://www.opex360.com/2026/12/07/les-revenus-des-principaux-industriels-de-larmement-dans-le-monde-ont-atteint-un-niveau-record-en-2025/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/08/mbda-et-safran-sallient-avec-le-sud-coreen-hanwha-dans-le-domaine-des-systemes-terrestres-de-frappe-a-longue-portee/){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +138,13 @@ Selon le SIPRI, le chiffre d'affaires armement des 100 premières entreprises mo
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt
+    - Israël : Eisenkot négocie son gouvernement minoritaire
+    - Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse
+    - *et 7 autres…*
 
 - [**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -174,16 +181,9 @@ Selon le SIPRI, le chiffre d'affaires armement des 100 premières entreprises mo
     - Liban : le Hezbollah dans la rue contre une justice d'exception
     - *et 6 autres…*
 
-- [**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - L'Estonie ferme sa frontière terrestre avec la Russie
-    - Kim Jong-un en visite d'État en Chine
-    - Yémen : les houthistes proposent un cessez-le-feu à Riyad via Oman
-    - *et 6 autres…*
-
 </div>
 
-[Les 26 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 27 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

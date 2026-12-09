@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-26 veilles et 240 actus, de la plus récente à la plus ancienne.
+27 veilles et 250 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">10 actus</span>  
+Yémen : les houthistes frappent le cœur de Riyad · Afghanistan-Pakistan : frappes et représailles · Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide · Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949 · Iran : un jour férié pour faire face à la pénurie d'énergie · Détroit de Luçon : canons à eau entre garde-côtes chinois et… · Bab el-Mandeb : les hangars de l'île de Périm détruits · US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an · Guerre des mines : la Royal Navy prête à déployer le système… · Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha
 
 [**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">10 actus</span>  
 Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt · Israël : Eisenkot négocie son gouvernement minoritaire · Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse · Ukraine : Berlin va désigner des cibles militaires en Russie · Soudan : des mercenaires des FSR formés aux Émirats, selon HRW · Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025 · Royal Navy : un drone de combat Talon testé sur porte-avions en 2027 · Pacifique : la Marine nationale veut adapter le code CUES aux drones · US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique · Industrie : ventes d'armes record en 2025, l'Europe en tête de la…

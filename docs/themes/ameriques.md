@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-38 actus sur ce thème · [tous les thèmes](../tags.md)
+40 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide](../2026/12/2026-12-09.md#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide) <span class="carte-meta">9 déc.</span>
+- [US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an](../2026/12/2026-12-09.md#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an) <span class="carte-meta">9 déc.</span>
 - [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](../2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
 - [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](../2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>
 - [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](../2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>

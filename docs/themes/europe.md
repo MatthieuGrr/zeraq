@@ -8,12 +8,13 @@ search:
 
 # Europe
 
-31 actus sur ce thème · [tous les thèmes](../tags.md)
+32 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949](../2026/12/2026-12-09.md#allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949) <span class="carte-meta">9 déc.</span>
 - [Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt](../2026/12/2026-12-08.md#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt) <span class="carte-meta">8 déc.</span>
 - [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](../2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
 - [Chypre : législatives dans la partie turque, enjeu pour la réunification](../2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>

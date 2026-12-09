@@ -8,12 +8,13 @@ search:
 
 # industrie
 
-13 actus sur ce thème · [tous les thèmes](../tags.md)
+14 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha](../2026/12/2026-12-09.md#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha) <span class="carte-meta">9 déc.</span>
 - [Successeur du Leclerc : le char intermédiaire CAPINT en débat](../2026/12/2026-12-06.md#successeur-du-leclerc-le-char-intermediaire-capint-en-debat) <span class="carte-meta">6 déc.</span>
 
 ## Novembre 2026

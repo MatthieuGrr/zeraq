@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+31 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Afghanistan-Pakistan : frappes et représailles](../2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>
+- [Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins](../2026/12/2026-12-09.md#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins) <span class="carte-meta">9 déc.</span>
 - [Pakistan : attaque et prise d'otages sur le site minier de Reko Diq](../2026/12/2026-12-06.md#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq) <span class="carte-meta">6 déc.</span>
 - [Le mystérieux trimaran chinois est un navire arsenal sans équipage](../2026/12/2026-12-06.md#le-mysterieux-trimaran-chinois-est-un-navire-arsenal-sans-equipage) <span class="carte-meta">6 déc.</span>
 - [Corée du Nord : le premier sous-marin nucléaire en phase finale de construction](../2026/12/2026-12-05.md#coree-du-nord-le-premier-sous-marin-nucleaire-en-phase-finale-de-construction) <span class="carte-meta">5 déc.</span>

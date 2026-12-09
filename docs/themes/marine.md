@@ -8,12 +8,16 @@ search:
 
 # marine
 
-92 actus sur ce thème · [tous les thèmes](../tags.md)
+96 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins](../2026/12/2026-12-09.md#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins) <span class="carte-meta">9 déc.</span>
+- [Bab el-Mandeb : les hangars de l'île de Périm détruits](../2026/12/2026-12-09.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">9 déc.</span>
+- [US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an](../2026/12/2026-12-09.md#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an) <span class="carte-meta">9 déc.</span>
+- [Guerre des mines : la Royal Navy prête à déployer le système autonome « Mako »](../2026/12/2026-12-09.md#guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako) <span class="carte-meta">9 déc.</span>
 - [Royal Navy : un drone de combat Talon testé sur porte-avions en 2027](../2026/12/2026-12-08.md#royal-navy-un-drone-de-combat-talon-teste-sur-porte-avions-en-2027) <span class="carte-meta">8 déc.</span>
 - [Pacifique : la Marine nationale veut adapter le code CUES aux drones](../2026/12/2026-12-08.md#pacifique-la-marine-nationale-veut-adapter-le-code-cues-aux-drones) <span class="carte-meta">8 déc.</span>
 - [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](../2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>

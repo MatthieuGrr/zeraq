@@ -8,12 +8,14 @@ search:
 
 # défense
 
-101 actus sur ce thème · [tous les thèmes](../tags.md)
+103 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Guerre des mines : la Royal Navy prête à déployer le système autonome « Mako »](../2026/12/2026-12-09.md#guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako) <span class="carte-meta">9 déc.</span>
+- [Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha](../2026/12/2026-12-09.md#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha) <span class="carte-meta">9 déc.</span>
 - [Israël : Eisenkot négocie son gouvernement minoritaire](../2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
 - [Ukraine : Berlin va désigner des cibles militaires en Russie](../2026/12/2026-12-08.md#ukraine-berlin-va-designer-des-cibles-militaires-en-russie) <span class="carte-meta">8 déc.</span>
 - [Mer Rouge : le HMS Prince of Wales visé par un drone houthiste en 2025](../2026/12/2026-12-08.md#mer-rouge-le-hms-prince-of-wales-vise-par-un-drone-houthiste-en-2025) <span class="carte-meta">8 déc.</span>
