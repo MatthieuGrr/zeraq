@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-41 actus sur ce thème · [tous les thèmes](../tags.md)
+42 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : le gouvernement Eisenkot devant la Knesset](../2026/12/2026-12-10.md#israel-le-gouvernement-eisenkot-devant-la-knesset) <span class="carte-meta">10 déc.</span>
 - [Yémen : les houthistes frappent le cœur de Riyad](../2026/12/2026-12-09.md#yemen-les-houthistes-frappent-le-cur-de-riyad) <span class="carte-meta">9 déc.</span>
 - [Afghanistan-Pakistan : frappes et représailles](../2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>
 - [Iran : un jour férié pour faire face à la pénurie d'énergie](../2026/12/2026-12-09.md#iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie) <span class="carte-meta">9 déc.</span>

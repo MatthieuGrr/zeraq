@@ -8,12 +8,13 @@ search:
 
 # dissuasion
 
-6 actus sur ce thème · [tous les thèmes](../tags.md)
+7 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](../2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>
 - [Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite](../2026/12/2026-12-06.md#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite) <span class="carte-meta">6 déc.</span>
 - [Le missile balistique français de 2 500 km fait débat](../2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
 - [Dissuasion avancée : les Pays-Bas signent avec la France](../2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>

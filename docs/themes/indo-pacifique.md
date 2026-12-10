@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-31 actus sur ce thème · [tous les thèmes](../tags.md)
+32 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N](../2026/12/2026-12-10.md#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n) <span class="carte-meta">10 déc.</span>
 - [Afghanistan-Pakistan : frappes et représailles](../2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>
 - [Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins](../2026/12/2026-12-09.md#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins) <span class="carte-meta">9 déc.</span>
 - [Pakistan : attaque et prise d'otages sur le site minier de Reko Diq](../2026/12/2026-12-06.md#pakistan-attaque-et-prise-dotages-sur-le-site-minier-de-reko-diq) <span class="carte-meta">6 déc.</span>

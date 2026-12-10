@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-27 veilles et 250 actus, de la plus récente à la plus ancienne.
+28 veilles et 259 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">9 actus</span>  
+Sahel : l'UE divisée sur le dialogue avec les juntes · Israël : le gouvernement Eisenkot devant la Knesset · Kaliningrad, abcès de fixation entre Moscou et l'Europe · Colombie : le président dénonce un attentat au drone · Cameroun : des filières de recrutement pour l'armée russe démantelées · Missile balistique conventionnel de 2 500 km : la DGA lance… · Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N · Danemark : moins de chars, plus de drones et une flotte hybride · États-Unis : 60 milliards de dollars pour la construction navale en…
 
 [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">10 actus</span>  
 Yémen : les houthistes frappent le cœur de Riyad · Afghanistan-Pakistan : frappes et représailles · Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide · Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949 · Iran : un jour férié pour faire face à la pénurie d'énergie · Détroit de Luçon : canons à eau entre garde-côtes chinois et… · Bab el-Mandeb : les hangars de l'île de Périm détruits · US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an · Guerre des mines : la Royal Navy prête à déployer le système… · Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha

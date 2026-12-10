@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-09.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-10.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mercredi 9 décembre 2026](2026/12/2026-12-09.md) { .jour }
+## [Jeudi 10 décembre 2026](2026/12/2026-12-10.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Yémen : les houthistes frappent le cœur de Riyad { #yemen-les-houthistes-frappent-le-cur-de-riyad data-fav="2026/12/2026-12-09/#yemen-les-houthistes-frappent-le-cur-de-riyad" }
+### Sahel : l'UE divisée sur le dialogue avec les juntes { #sahel-lue-divisee-sur-le-dialogue-avec-les-juntes data-fav="2026/12/2026-12-10/#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes" }
 
-Le Kingdom Center, gratte-ciel emblématique de 99 étages au centre de la capitale saoudienne, a été touché tôt mercredi 9 décembre par une attaque revendiquée par les houthistes ; la protection civile saoudienne fait état de 13 blessés. Les rebelles yéménites soutenus par l'Iran présentent cette frappe comme une riposte à des bombardements attribués à l'Arabie saoudite, qui auraient fait six morts au Yémen. C'est une nouvelle escalade : quelques jours plus tôt, la tour Al Faisaliah et une centrale électrique avaient déjà été visées.
+Neuf États membres (Allemagne, Autriche, Belgique, Espagne, Italie, Irlande, Malte, Portugal, Slovénie) ont demandé fin novembre à la Commission de renouer avec le Burkina Faso, le Mali et le Niger, réunis dans l'Alliance des États du Sahel (AES). En visite en Côte d'Ivoire, la cheffe de la diplomatie européenne Kaja Kallas a défendu une approche « sur mesure » pour éviter que « le vide soit comblé par quelqu'un d'autre ». La France s'y oppose fermement, après le départ de ses forces de la région ; 195 millions d'euros de fonds européens pour le Sahel restent gelés.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/moyen-orient/20261206-arabie-saoudite-au-lendemain-d-une-alerte-des-houthis-l-iconique-tour-al-faisaliah-de-riyad-touch%C3%A9e-par-un-projectile){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261209-sahel-neuf-pays-europ%C3%A9ens-veulent-renouer-le-dialogue-avec-les-juntes-la-france-s-y-oppose){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Afghanistan-Pakistan : frappes et représailles { #afghanistan-pakistan-frappes-et-represailles data-fav="2026/12/2026-12-09/#afghanistan-pakistan-frappes-et-represailles" }
+### Israël : le gouvernement Eisenkot devant la Knesset { #israel-le-gouvernement-eisenkot-devant-la-knesset data-fav="2026/12/2026-12-10/#israel-le-gouvernement-eisenkot-devant-la-knesset" }
 
-Kaboul accuse le Pakistan d'avoir tué trois membres de ses forces de sécurité lors d'un bombardement aérien sur la province de Nimroz (sud-ouest) ; Islamabad affirme y avoir éliminé « plusieurs cibles de grande valeur » et plus de 30 personnes. Les talibans afghans disent avoir riposté par des frappes aériennes « meurtrières » sur le sol pakistanais. Les deux voisins s'affrontent depuis des mois, le Pakistan reprochant à Kaboul d'abriter des groupes armés qui l'attaquent.
+L'ancien chef d'état-major Gadi Eisenkot soumet ce jeudi après-midi son gouvernement au vote de confiance de la Knesset. Issue de la nouvelle coalition, son équipe renouvelle profondément les postes clés (défense, affaires étrangères, finances, éducation) et doit tourner la page Nétanyahou.
 
-[RFI](https://www.rfi.fr/fr/asie-pacifique/20261208-afghanistan-kaboul-accuse-le-pakistan-d-avoir-tu%C3%A9-trois-membres-de-ses-forces-de-s%C3%A9curit%C3%A9-dans-une-frappe){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide { #ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide data-fav="2026/12/2026-12-09/#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide" }
+### Kaliningrad, abcès de fixation entre Moscou et l'Europe { #kaliningrad-abces-de-fixation-entre-moscou-et-leurope data-fav="2026/12/2026-12-10/#kaliningrad-abces-de-fixation-entre-moscou-et-leurope" }
 
-Volodymyr Zelensky s'indigne de ne pas être invité au sommet du G20 organisé par les États-Unis à Miami et demande « qui est le patron ? Trump ou Poutine ? ». Dans le même temps, le secrétaire à la Défense Pete Hegseth a prévenu que l'aide américaine à l'Ukraine serait suspendue en cas de « shutdown » (paralysie budgétaire) du Congrès. Des représentants militaires américains, ukrainiens et européens doivent se réunir prochainement à Bruxelles, selon l'émissaire Jared Kushner.
+Le Kremlin entretient l'idée que les Européens et l'Ukraine voudraient annexer l'exclave russe, coincée entre la Pologne et la Lituanie et militairement stratégique sur la Baltique. Moscou multiplie les provocations autour de ce thème, jusqu'à diffuser un faux dialogue attribué à Emmanuel Macron. Le territoire est devenu un point central de la montée des tensions entre la Russie et l'Europe.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/etats-unis-pete-hegseth-promet-de-couper-l-aide-a-l-ukraine-en-cas-de-shutdown-du-congres_293880){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/10/le-territoire-de-kaliningrad-une-obsession-de-vladimir-poutine-au-c-ur-de-la-montee-des-tensions-entre-la-russie-et-l-europe_6820182_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949 { #allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949 data-fav="2026/12/2026-12-09/#allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949" }
+### Colombie : le président dénonce un attentat au drone { #colombie-le-president-denonce-un-attentat-au-drone data-fav="2026/12/2026-12-10/#colombie-le-president-denonce-un-attentat-au-drone" }
 
-Ulrich Siegmund (Alternative pour l'Allemagne) a été investi mardi 8 décembre ministre-président de Saxe-Anhalt, grâce aux voix de cinq élus d'autres partis, possiblement issus de la CDU du chancelier Friedrich Merz. C'est la première fois depuis la fondation de la RFA qu'un dirigeant d'extrême droite gouverne un Land, ce qui fragilise le « cordon sanitaire » des partis traditionnels. Son gouvernement régional, exclusivement masculin, compte des transfuges de la CDU et d'anciens membres d'une organisation néonazie.
+Une explosion a fait un mort à Pasto, dans le département de Nariño, près de la frontière équatorienne où sévissent plusieurs groupes armés. Le président Abelardo de la Espriella, en visite dans cette région du sud-ouest, affirme que le drone visait l'hélicoptère qui le transportait.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Iran : un jour férié pour faire face à la pénurie d'énergie { #iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie data-fav="2026/12/2026-12-09/#iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie" }
+### Cameroun : des filières de recrutement pour l'armée russe démantelées { #cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees data-fav="2026/12/2026-12-10/#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees" }
 
-Face à la multiplication des coupures d'électricité à l'entrée de l'hiver, les autorités iraniennes ont décrété le mercredi 9 décembre jour férié : écoles et administrations fermées, population invitée à ne pas travailler ou à télétravailler. La mesure, aux effets limités, illustre la fragilité énergétique d'un pays pourtant riche en hydrocarbures, sous sanctions et sous la menace d'une nouvelle guerre.
+La gendarmerie camerounaise annonce avoir démantelé des réseaux recrutant des hommes pour combattre en Ukraine, appuyés sur d'anciens étudiants en Russie, des agences de voyages, des personnels d'ambassades et des relais dans des aéroports. Les recruteurs sont devant la justice militaire. Les familles de jeunes enrôlés réclament des nouvelles et le rapatriement des corps, alors que le Kenya ou l'Afrique du Sud ont obtenu l'arrêt de ces recrutements.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261209-iran-face-%C3%A0-la-p%C3%A9nurie-d-%C3%A9nergie-les-autorit%C3%A9s-d%C3%A9cr%C3%A8tent-un-jour-f%C3%A9ri%C3%A9){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261210-cameroun-la-gendarmerie-annonce-le-d%C3%A9mant%C3%A8lement-de-plusieurs-r%C3%A9seaux-de-recrutements-russes){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins { #detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins data-fav="2026/12/2026-12-09/#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins" }
+### Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup { #missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup data-fav="2026/12/2026-12-10/#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup" }
 
-Le 5 décembre, un garde-côte chinois a utilisé ses canons à eau et des manœuvres agressives contre le BRP Teresa Magbanua, navire amiral des garde-côtes philippins, qui tentait d'éloigner le navire de recherche chinois Tan Suo Er Hao de la zone économique exclusive (ZEE) nord des Philippines. Manille affirme que Pékin n'a demandé aucune autorisation ; la Chine parle de « harcèlement » d'une mission scientifique. Le détroit de Luçon, entre Taïwan et les Philippines, est un passage clé entre la mer de Chine méridionale et le Pacifique.
+La DGA a notifié le 9 décembre à ArianeGroup une étude de levée de risques de deux ans (environ 15,6 M€ prévus) pour un missile balistique sol-sol conventionnel de frappe dans la profondeur, d'une portée de 2 500 km. Objectif : une première capacité opérationnelle avant 2035, avec une phase de réalisation prévue en 2028. Le projet, annoncé par Emmanuel Macron à l'Île-Longue en mars, reste national pour l'instant, une coopération avec l'Allemagne et le Royaume-Uni étant « étudiée » ; le Sénat jugeait plus urgent un missile de 1 000 km.
 
-[USNI News](https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/09/le-ministere-des-armees-confie-a-arianegroup-une-etude-sur-le-futur-missile-balistique-sol-sol-a-tres-longue-portee/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/economie/article/2026/12/09/la-france-commande-a-arianegroup-le-developpement-d-un-missile-conventionnel-de-frappe-dans-la-profondeur_6819842_3234.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Bab el-Mandeb : les hangars de l'île de Périm détruits { #bab-el-mandeb-les-hangars-de-lile-de-perim-detruits data-fav="2026/12/2026-12-09/#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits" }
+### Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N { #coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n data-fav="2026/12/2026-12-10/#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n" }
 
-Des images satellites Planet Labs publiées par The War Zone montrent que les hangars de l'aérodrome de Périm, île située au milieu du détroit de Bab el-Mandeb, ont été détruits entre fin octobre et début décembre, la piste restant intacte. Les houthistes tiennent l'île depuis septembre avec moins de 100 combattants ; la cause des destructions (frappe de la coalition saoudienne, raid ou sabotage) reste inconnue. À moins de 2 milles du Yémen, Périm commande l'entrée de la mer Rouge et pourrait servir à attaquer le trafic maritime avec des drones ou des embarcations-suicides.
+Séoul a approuvé la stratégie d'acquisition du Jangbogo-N (KSS-III Batch-III), sous-marin à propulsion nucléaire d'environ 8 000 tonnes, dispensé d'étude de faisabilité pour gagner jusqu'à deux ans. Le programme démarre en 2027 (appel d'offres en juillet, choix entre Hanwha Ocean et HD Hyundai fin 2027) pour une mise en service à la fin des années 2030. L'État fournira directement le petit réacteur (uranium enrichi à moins de 20 %, sous contrôle de l'AIEA) ; le but est de contrer la menace des sous-marins lanceurs de missiles nord-coréens.
 
-[The War Zone](https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an { #us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an data-fav="2026/12/2026-12-09/#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an" }
+### Danemark : moins de chars, plus de drones et une flotte hybride { #danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride data-fav="2026/12/2026-12-10/#danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride" }
 
-Le programme SSN(X), successeur des sous-marins nucléaires d'attaque de classe Virginia, a environ un an d'avance vers son jalon « Milestone A », qui ouvrira la phase de maturation des technologies et les premiers appels d'offres. L'US Navy veut une coque entièrement nouvelle : vitesse accrue, plus grande charge utile, meilleure discrétion et capacité à servir de « bateau-mère » pour des drones sous-marins. Elle vise la domination face à des adversaires de rang comparable vers le milieu du siècle.
+Copenhague réoriente ses achats non encore contractualisés : la 1re brigade (lourde) recevra drones d'attaque, robots terrestres et moyens anti-drones plutôt que des Leopard supplémentaires, au nom des leçons de la guerre en Ukraine. Côté marine, le Danemark commande des drones de surface ORCA de fabrication nationale, associés à une surveillance multicapteurs appuyée par l'IA dans les détroits danois : le premier pas vers une flotte mêlant navires armés et drones maritimes.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title/){ .src target="_blank" rel="noopener" } [Breaking Defense](https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Guerre des mines : la Royal Navy prête à déployer le système autonome « Mako » { #guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako data-fav="2026/12/2026-12-09/#guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako" }
+### États-Unis : 60 milliards de dollars pour la construction navale en 2027 { #etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027 data-fav="2026/12/2026-12-10/#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027" }
 
-La marine britannique annonce, le 8 décembre, que son premier système autonome de neutralisation des mines, le projet « Mako », est prêt à être déployé après seulement six mois de développement. Construit autour du robot sous-marin téléopéré Valor, il peut être embarqué sur n'importe quel navire adapté et projeté rapidement, y compris dans le Golfe. Il illustre le passage de la Royal Navy à une flotte « hybride » mêlant navires habités et drones.
+Chambre et Sénat s'accordent sur 59,9 milliards de dollars de construction navale dans la loi de programmation de défense (NDAA) 2027, pour 12 bâtiments : deux sous-marins Virginia, un Columbia, deux destroyers Arleigh Burke, une frégate FF(X), deux navires amphibies, deux pétroliers ravitailleurs et un ravitailleur de sous-marins. Le texte reporte le financement des drones navals, tandis que le projet de cuirassé BBG(X) voulu par Donald Trump divise les parlementaires.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha { #frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha data-fav="2026/12/2026-12-09/#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha" }
-
-Au salon de défense terrestre DX Korea, Hanwha Aerospace a signé un protocole d'accord avec MBDA et Safran Electronics & Defense pour travailler à la compatibilité entre son lance-roquettes K239 Chunmoo et le Thundart français, retenu par la DGA pour remplacer le lance-roquettes unitaire (LRU) de l'armée de Terre. Le Thundart tire un missile de 150 km de portée ; 26 lanceurs doivent être commandés (16 livrés d'ici 2030), avec une cible de 52 en 2035, contre 288 Chunmoo commandés par la Pologne en 2022. L'accord vise notamment les marchés européens et l'interopérabilité des munitions.
-
-[Zone Militaire](https://www.opex360.com/2026/12/08/mbda-et-safran-sallient-avec-le-sud-coreen-hanwha-dans-le-domaine-des-systemes-terrestres-de-frappe-a-longue-portee/){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [défense](themes/defense.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ Au salon de défense terrestre DX Korea, Hanwha Aerospace a signé un protocole 
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Yémen : les houthistes frappent le cœur de Riyad
+    - Afghanistan-Pakistan : frappes et représailles
+    - Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide
+    - *et 7 autres…*
 
 - [**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -174,16 +170,9 @@ Au salon de défense terrestre DX Korea, Hanwha Aerospace a signé un protocole 
     - Sénégal : une agence d'influence russe diffuse des documents militaires franco-sénégalais
     - *et 6 autres…*
 
-- [**Mercredi 2 décembre 2026**](2026/12/2026-12-02.md) <span class="carte-meta">9 actus · 3 min</span>
-
-    - Berlin et Rome mettent Kiev en garde contre l'extension de la guerre en mer
-    - Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou
-    - Liban : le Hezbollah dans la rue contre une justice d'exception
-    - *et 6 autres…*
-
 </div>
 
-[Les 27 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 28 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

@@ -8,12 +8,17 @@ search:
 
 # défense
 
-103 actus sur ce thème · [tous les thèmes](../tags.md)
+108 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : le gouvernement Eisenkot devant la Knesset](../2026/12/2026-12-10.md#israel-le-gouvernement-eisenkot-devant-la-knesset) <span class="carte-meta">10 déc.</span>
+- [Colombie : le président dénonce un attentat au drone](../2026/12/2026-12-10.md#colombie-le-president-denonce-un-attentat-au-drone) <span class="carte-meta">10 déc.</span>
+- [Cameroun : des filières de recrutement pour l'armée russe démantelées](../2026/12/2026-12-10.md#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees) <span class="carte-meta">10 déc.</span>
+- [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](../2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>
+- [Danemark : moins de chars, plus de drones et une flotte hybride](../2026/12/2026-12-10.md#danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride) <span class="carte-meta">10 déc.</span>
 - [Guerre des mines : la Royal Navy prête à déployer le système autonome « Mako »](../2026/12/2026-12-09.md#guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako) <span class="carte-meta">9 déc.</span>
 - [Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha](../2026/12/2026-12-09.md#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha) <span class="carte-meta">9 déc.</span>
 - [Israël : Eisenkot négocie son gouvernement minoritaire](../2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>

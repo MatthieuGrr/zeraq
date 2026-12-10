@@ -8,12 +8,15 @@ search:
 
 # marine
 
-96 actus sur ce thème · [tous les thèmes](../tags.md)
+99 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N](../2026/12/2026-12-10.md#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n) <span class="carte-meta">10 déc.</span>
+- [Danemark : moins de chars, plus de drones et une flotte hybride](../2026/12/2026-12-10.md#danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride) <span class="carte-meta">10 déc.</span>
+- [États-Unis : 60 milliards de dollars pour la construction navale en 2027](../2026/12/2026-12-10.md#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027) <span class="carte-meta">10 déc.</span>
 - [Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins](../2026/12/2026-12-09.md#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins) <span class="carte-meta">9 déc.</span>
 - [Bab el-Mandeb : les hangars de l'île de Périm détruits](../2026/12/2026-12-09.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">9 déc.</span>
 - [US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an](../2026/12/2026-12-09.md#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an) <span class="carte-meta">9 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # Amériques
 
-40 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [États-Unis : 60 milliards de dollars pour la construction navale en 2027](../2026/12/2026-12-10.md#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027) <span class="carte-meta">10 déc.</span>
 - [Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide](../2026/12/2026-12-09.md#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide) <span class="carte-meta">9 déc.</span>
 - [US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an](../2026/12/2026-12-09.md#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an) <span class="carte-meta">9 déc.</span>
 - [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](../2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>

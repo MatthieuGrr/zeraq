@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-38 actus sur ce thème · [tous les thèmes](../tags.md)
+39 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sahel : l'UE divisée sur le dialogue avec les juntes](../2026/12/2026-12-10.md#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes) <span class="carte-meta">10 déc.</span>
 - [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](../2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
 - [Gambie : une présidentielle test pour une jeune démocratie](../2026/12/2026-12-05.md#gambie-une-presidentielle-test-pour-une-jeune-democratie) <span class="carte-meta">5 déc.</span>
 - [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](../2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>

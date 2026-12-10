@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-32 actus sur ce thème · [tous les thèmes](../tags.md)
+34 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sahel : l'UE divisée sur le dialogue avec les juntes](../2026/12/2026-12-10.md#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes) <span class="carte-meta">10 déc.</span>
+- [Kaliningrad, abcès de fixation entre Moscou et l'Europe](../2026/12/2026-12-10.md#kaliningrad-abces-de-fixation-entre-moscou-et-leurope) <span class="carte-meta">10 déc.</span>
 - [Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949](../2026/12/2026-12-09.md#allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949) <span class="carte-meta">9 déc.</span>
 - [Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt](../2026/12/2026-12-08.md#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt) <span class="carte-meta">8 déc.</span>
 - [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](../2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
