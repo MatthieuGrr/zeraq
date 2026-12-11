@@ -11,41 +11,41 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>99</small>](#marine){ .tag } [défense <small>108</small>](#defense){ .tag } [dissuasion <small>7</small>](#dissuasion){ .tag } [industrie <small>14</small>](#industrie){ .tag } [Europe <small>34</small>](#europe){ .tag } [Russie-Ukraine <small>59</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>42</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>32</small>](#indo-pacifique){ .tag } [Afrique <small>39</small>](#afrique){ .tag } [Amériques <small>41</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
+[marine <small>102</small>](#marine){ .tag } [défense <small>111</small>](#defense){ .tag } [dissuasion <small>9</small>](#dissuasion){ .tag } [industrie <small>14</small>](#industrie){ .tag } [Europe <small>38</small>](#europe){ .tag } [Russie-Ukraine <small>60</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>44</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>32</small>](#indo-pacifique){ .tag } [Afrique <small>41</small>](#afrique){ .tag } [Amériques <small>43</small>](#ameriques){ .tag } [cyber <small>2</small>](#cyber){ .tag } [géopolitique <small>2</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
+- [Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite](2026/12/2026-12-11.md#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite) <span class="carte-meta">11 déc.</span>
+- [Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs sous-marins](2026/12/2026-12-11.md#grece-hanwha-lockheed-martin-et-onex-sallient-pour-les-futurs-sous-marins) <span class="carte-meta">11 déc.</span>
 - [Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N](2026/12/2026-12-10.md#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n) <span class="carte-meta">10 déc.</span>
 - [Danemark : moins de chars, plus de drones et une flotte hybride](2026/12/2026-12-10.md#danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride) <span class="carte-meta">10 déc.</span>
 - [États-Unis : 60 milliards de dollars pour la construction navale en 2027](2026/12/2026-12-10.md#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027) <span class="carte-meta">10 déc.</span>
-- [Détroit de Luçon : canons à eau entre garde-côtes chinois et philippins](2026/12/2026-12-09.md#detroit-de-lucon-canons-a-eau-entre-garde-cotes-chinois-et-philippins) <span class="carte-meta">9 déc.</span>
-- [Bab el-Mandeb : les hangars de l'île de Périm détruits](2026/12/2026-12-09.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">9 déc.</span>
-- [US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an](2026/12/2026-12-09.md#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an) <span class="carte-meta">9 déc.</span>
 
-[Les 99 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 102 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
+- [France : Macron appelle à un « effort existentiel » de transformation des armées](2026/12/2026-12-11.md#france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees) <span class="carte-meta">11 déc.</span>
+- [Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite](2026/12/2026-12-11.md#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite) <span class="carte-meta">11 déc.</span>
+- [UE : accord provisoire sur un « Schengen militaire »](2026/12/2026-12-11.md#ue-accord-provisoire-sur-un-schengen-militaire) <span class="carte-meta">11 déc.</span>
 - [Israël : le gouvernement Eisenkot devant la Knesset](2026/12/2026-12-10.md#israel-le-gouvernement-eisenkot-devant-la-knesset) <span class="carte-meta">10 déc.</span>
 - [Colombie : le président dénonce un attentat au drone](2026/12/2026-12-10.md#colombie-le-president-denonce-un-attentat-au-drone) <span class="carte-meta">10 déc.</span>
 - [Cameroun : des filières de recrutement pour l'armée russe démantelées](2026/12/2026-12-10.md#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees) <span class="carte-meta">10 déc.</span>
-- [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>
-- [Danemark : moins de chars, plus de drones et une flotte hybride](2026/12/2026-12-10.md#danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride) <span class="carte-meta">10 déc.</span>
-- [Guerre des mines : la Royal Navy prête à déployer le système autonome « Mako »](2026/12/2026-12-09.md#guerre-des-mines-la-royal-navy-prete-a-deployer-le-systeme-autonome-mako) <span class="carte-meta">9 déc.</span>
 
-[Les 108 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 111 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
+- [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
+- [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
 - [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>
 - [Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite](2026/12/2026-12-06.md#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite) <span class="carte-meta">6 déc.</span>
 - [Le missile balistique français de 2 500 km fait débat](2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
 - [Dissuasion avancée : les Pays-Bas signent avec la France](2026/12/2026-12-04.md#dissuasion-avancee-les-pays-bas-signent-avec-la-france) <span class="carte-meta">4 déc.</span>
-- [Excalibur : premier exercice de « dissuasion avancée » franco-suédois](2026/11/2026-11-20.md#excalibur-premier-exercice-de-dissuasion-avancee-franco-suedois) <span class="carte-meta">20 nov.</span>
-- [Dissuasion : patrouille record de 217 jours pour un SNLE britannique](2026/11/2026-11-17.md#dissuasion-patrouille-record-de-217-jours-pour-un-snle-britannique) <span class="carte-meta">17 nov.</span>
 
-[Les 7 actus « dissuasion » →](themes/dissuasion.md){ .lien-suite }
+[Les 9 actus « dissuasion » →](themes/dissuasion.md){ .lien-suite }
 
 ## industrie { #industrie }
 
@@ -60,36 +60,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Europe { #europe }
 
+- [Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad](2026/12/2026-12-11.md#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad) <span class="carte-meta">11 déc.</span>
+- [France : Macron appelle à un « effort existentiel » de transformation des armées](2026/12/2026-12-11.md#france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees) <span class="carte-meta">11 déc.</span>
+- [UE : accord provisoire sur un « Schengen militaire »](2026/12/2026-12-11.md#ue-accord-provisoire-sur-un-schengen-militaire) <span class="carte-meta">11 déc.</span>
+- [Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs sous-marins](2026/12/2026-12-11.md#grece-hanwha-lockheed-martin-et-onex-sallient-pour-les-futurs-sous-marins) <span class="carte-meta">11 déc.</span>
 - [Sahel : l'UE divisée sur le dialogue avec les juntes](2026/12/2026-12-10.md#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes) <span class="carte-meta">10 déc.</span>
 - [Kaliningrad, abcès de fixation entre Moscou et l'Europe](2026/12/2026-12-10.md#kaliningrad-abces-de-fixation-entre-moscou-et-leurope) <span class="carte-meta">10 déc.</span>
-- [Allemagne : l'AfD prend la tête d'un Land, une première depuis 1949](2026/12/2026-12-09.md#allemagne-lafd-prend-la-tete-dun-land-une-premiere-depuis-1949) <span class="carte-meta">9 déc.</span>
-- [Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt](2026/12/2026-12-08.md#allemagne-lafd-aux-portes-du-pouvoir-en-saxe-anhalt) <span class="carte-meta">8 déc.</span>
-- [Industrie : ventes d'armes record en 2025, l'Europe en tête de la hausse](2026/12/2026-12-08.md#industrie-ventes-darmes-record-en-2025-leurope-en-tete-de-la-hausse) <span class="carte-meta">8 déc.</span>
-- [Chypre : législatives dans la partie turque, enjeu pour la réunification](2026/12/2026-12-06.md#chypre-legislatives-dans-la-partie-turque-enjeu-pour-la-reunification) <span class="carte-meta">6 déc.</span>
 
-[Les 34 actus « Europe » →](themes/europe.md){ .lien-suite }
+[Les 38 actus « Europe » →](themes/europe.md){ .lien-suite }
 
 ## Russie-Ukraine { #russie-ukraine }
 
+- [Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad](2026/12/2026-12-11.md#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad) <span class="carte-meta">11 déc.</span>
 - [Kaliningrad, abcès de fixation entre Moscou et l'Europe](2026/12/2026-12-10.md#kaliningrad-abces-de-fixation-entre-moscou-et-leurope) <span class="carte-meta">10 déc.</span>
 - [Cameroun : des filières de recrutement pour l'armée russe démantelées](2026/12/2026-12-10.md#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees) <span class="carte-meta">10 déc.</span>
 - [Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide](2026/12/2026-12-09.md#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide) <span class="carte-meta">9 déc.</span>
 - [Ukraine : Berlin va désigner des cibles militaires en Russie](2026/12/2026-12-08.md#ukraine-berlin-va-designer-des-cibles-militaires-en-russie) <span class="carte-meta">8 déc.</span>
 - [La Russie étend ses bases face à la Finlande](2026/12/2026-12-06.md#la-russie-etend-ses-bases-face-a-la-finlande) <span class="carte-meta">6 déc.</span>
-- [Un faux appel Macron-Burnham au service de la propagande russe](2026/12/2026-12-05.md#un-faux-appel-macron-burnham-au-service-de-la-propagande-russe) <span class="carte-meta">5 déc.</span>
 
-[Les 59 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
+[Les 60 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
 
 ## Moyen-Orient { #moyen-orient }
 
+- [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
+- [Somalie : la Turquie accusée de frapper les opposants de Mogadiscio](2026/12/2026-12-11.md#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio) <span class="carte-meta">11 déc.</span>
 - [Israël : le gouvernement Eisenkot devant la Knesset](2026/12/2026-12-10.md#israel-le-gouvernement-eisenkot-devant-la-knesset) <span class="carte-meta">10 déc.</span>
 - [Yémen : les houthistes frappent le cœur de Riyad](2026/12/2026-12-09.md#yemen-les-houthistes-frappent-le-cur-de-riyad) <span class="carte-meta">9 déc.</span>
 - [Afghanistan-Pakistan : frappes et représailles](2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>
 - [Iran : un jour férié pour faire face à la pénurie d'énergie](2026/12/2026-12-09.md#iran-un-jour-ferie-pour-faire-face-a-la-penurie-denergie) <span class="carte-meta">9 déc.</span>
-- [Bab el-Mandeb : les hangars de l'île de Périm détruits](2026/12/2026-12-09.md#bab-el-mandeb-les-hangars-de-lile-de-perim-detruits) <span class="carte-meta">9 déc.</span>
-- [Israël : Eisenkot négocie son gouvernement minoritaire](2026/12/2026-12-08.md#israel-eisenkot-negocie-son-gouvernement-minoritaire) <span class="carte-meta">8 déc.</span>
 
-[Les 42 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 44 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
@@ -104,25 +104,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Afrique { #afrique }
 
+- [Somalie : la Turquie accusée de frapper les opposants de Mogadiscio](2026/12/2026-12-11.md#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio) <span class="carte-meta">11 déc.</span>
+- [Soudan : Washington pousse pour une trêve de 90 jours](2026/12/2026-12-11.md#soudan-washington-pousse-pour-une-treve-de-90-jours) <span class="carte-meta">11 déc.</span>
 - [Sahel : l'UE divisée sur le dialogue avec les juntes](2026/12/2026-12-10.md#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes) <span class="carte-meta">10 déc.</span>
 - [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
 - [Gambie : une présidentielle test pour une jeune démocratie](2026/12/2026-12-05.md#gambie-une-presidentielle-test-pour-une-jeune-democratie) <span class="carte-meta">5 déc.</span>
 - [Mali : Tonka sous blocus jihadiste, des civils pris entre deux feux](2026/12/2026-12-05.md#mali-tonka-sous-blocus-jihadiste-des-civils-pris-entre-deux-feux) <span class="carte-meta">5 déc.</span>
-- [Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président](2026/12/2026-12-04.md#ethiopie-abiy-ahmed-va-cumuler-les-postes-de-premier-ministre-et-de-president) <span class="carte-meta">4 déc.</span>
-- [Recrutements russes en Afrique : le Burundi et le Zimbabwe en première ligne](2026/12/2026-12-04.md#recrutements-russes-en-afrique-le-burundi-et-le-zimbabwe-en-premiere-ligne) <span class="carte-meta">4 déc.</span>
 
-[Les 39 actus « Afrique » →](themes/afrique.md){ .lien-suite }
+[Les 41 actus « Afrique » →](themes/afrique.md){ .lien-suite }
 
 ## Amériques { #ameriques }
 
+- [Soudan : Washington pousse pour une trêve de 90 jours](2026/12/2026-12-11.md#soudan-washington-pousse-pour-une-treve-de-90-jours) <span class="carte-meta">11 déc.</span>
+- [Canada : une nouvelle doctrine de politique étrangère centrée sur ses intérêts](2026/12/2026-12-11.md#canada-une-nouvelle-doctrine-de-politique-etrangere-centree-sur-ses-interets) <span class="carte-meta">11 déc.</span>
 - [États-Unis : 60 milliards de dollars pour la construction navale en 2027](2026/12/2026-12-10.md#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027) <span class="carte-meta">10 déc.</span>
 - [Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide](2026/12/2026-12-09.md#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide) <span class="carte-meta">9 déc.</span>
 - [US Navy : le futur sous-marin d'attaque SSN(X) en avance d'un an](2026/12/2026-12-09.md#us-navy-le-futur-sous-marin-dattaque-ssnx-en-avance-dun-an) <span class="carte-meta">9 déc.</span>
 - [Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse](2026/12/2026-12-08.md#iran-etats-unis-au-forum-de-doha-une-mediation-dans-limpasse) <span class="carte-meta">8 déc.</span>
-- [US Navy : l'USS Zumwalt reprend la mer, armé pour l'hypersonique](2026/12/2026-12-08.md#us-navy-luss-zumwalt-reprend-la-mer-arme-pour-lhypersonique) <span class="carte-meta">8 déc.</span>
-- [Détroit d'Ormuz : un F-16 américain abattu, le pilote récupéré par un drone de surface](2026/12/2026-12-06.md#detroit-dormuz-un-f-16-americain-abattu-le-pilote-recupere-par-un-drone-de-surface) <span class="carte-meta">6 déc.</span>
 
-[Les 41 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 43 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-39 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Somalie : la Turquie accusée de frapper les opposants de Mogadiscio](../2026/12/2026-12-11.md#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio) <span class="carte-meta">11 déc.</span>
+- [Soudan : Washington pousse pour une trêve de 90 jours](../2026/12/2026-12-11.md#soudan-washington-pousse-pour-une-treve-de-90-jours) <span class="carte-meta">11 déc.</span>
 - [Sahel : l'UE divisée sur le dialogue avec les juntes](../2026/12/2026-12-10.md#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes) <span class="carte-meta">10 déc.</span>
 - [Soudan : des mercenaires des FSR formés aux Émirats, selon HRW](../2026/12/2026-12-08.md#soudan-des-mercenaires-des-fsr-formes-aux-emirats-selon-hrw) <span class="carte-meta">8 déc.</span>
 - [Gambie : une présidentielle test pour une jeune démocratie](../2026/12/2026-12-05.md#gambie-une-presidentielle-test-pour-une-jeune-democratie) <span class="carte-meta">5 déc.</span>

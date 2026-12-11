@@ -8,12 +8,15 @@ search:
 
 # marine
 
-99 actus sur ce thème · [tous les thèmes](../tags.md)
+102 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](../2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
+- [Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite](../2026/12/2026-12-11.md#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite) <span class="carte-meta">11 déc.</span>
+- [Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs sous-marins](../2026/12/2026-12-11.md#grece-hanwha-lockheed-martin-et-onex-sallient-pour-les-futurs-sous-marins) <span class="carte-meta">11 déc.</span>
 - [Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N](../2026/12/2026-12-10.md#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n) <span class="carte-meta">10 déc.</span>
 - [Danemark : moins de chars, plus de drones et une flotte hybride](../2026/12/2026-12-10.md#danemark-moins-de-chars-plus-de-drones-et-une-flotte-hybride) <span class="carte-meta">10 déc.</span>
 - [États-Unis : 60 milliards de dollars pour la construction navale en 2027](../2026/12/2026-12-10.md#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027) <span class="carte-meta">10 déc.</span>

@@ -8,12 +8,15 @@ search:
 
 # défense
 
-108 actus sur ce thème · [tous les thèmes](../tags.md)
+111 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [France : Macron appelle à un « effort existentiel » de transformation des armées](../2026/12/2026-12-11.md#france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees) <span class="carte-meta">11 déc.</span>
+- [Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite](../2026/12/2026-12-11.md#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite) <span class="carte-meta">11 déc.</span>
+- [UE : accord provisoire sur un « Schengen militaire »](../2026/12/2026-12-11.md#ue-accord-provisoire-sur-un-schengen-militaire) <span class="carte-meta">11 déc.</span>
 - [Israël : le gouvernement Eisenkot devant la Knesset](../2026/12/2026-12-10.md#israel-le-gouvernement-eisenkot-devant-la-knesset) <span class="carte-meta">10 déc.</span>
 - [Colombie : le président dénonce un attentat au drone](../2026/12/2026-12-10.md#colombie-le-president-denonce-un-attentat-au-drone) <span class="carte-meta">10 déc.</span>
 - [Cameroun : des filières de recrutement pour l'armée russe démantelées](../2026/12/2026-12-10.md#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees) <span class="carte-meta">10 déc.</span>

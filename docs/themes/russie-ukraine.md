@@ -8,12 +8,13 @@ search:
 
 # Russie-Ukraine
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad](../2026/12/2026-12-11.md#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad) <span class="carte-meta">11 déc.</span>
 - [Kaliningrad, abcès de fixation entre Moscou et l'Europe](../2026/12/2026-12-10.md#kaliningrad-abces-de-fixation-entre-moscou-et-leurope) <span class="carte-meta">10 déc.</span>
 - [Cameroun : des filières de recrutement pour l'armée russe démantelées](../2026/12/2026-12-10.md#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees) <span class="carte-meta">10 déc.</span>
 - [Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide](../2026/12/2026-12-09.md#ukraine-zelensky-ecarte-du-g20-de-miami-washington-menace-laide) <span class="carte-meta">9 déc.</span>

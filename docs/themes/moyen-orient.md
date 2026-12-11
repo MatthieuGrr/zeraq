@@ -8,12 +8,14 @@ search:
 
 # Moyen-Orient
 
-42 actus sur ce thème · [tous les thèmes](../tags.md)
+44 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](../2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
+- [Somalie : la Turquie accusée de frapper les opposants de Mogadiscio](../2026/12/2026-12-11.md#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio) <span class="carte-meta">11 déc.</span>
 - [Israël : le gouvernement Eisenkot devant la Knesset](../2026/12/2026-12-10.md#israel-le-gouvernement-eisenkot-devant-la-knesset) <span class="carte-meta">10 déc.</span>
 - [Yémen : les houthistes frappent le cœur de Riyad](../2026/12/2026-12-09.md#yemen-les-houthistes-frappent-le-cur-de-riyad) <span class="carte-meta">9 déc.</span>
 - [Afghanistan-Pakistan : frappes et représailles](../2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>

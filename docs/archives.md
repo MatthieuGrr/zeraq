@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-28 veilles et 259 actus, de la plus récente à la plus ancienne.
+29 veilles et 269 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">10 actus</span>  
+Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère… · Russie : Poutine maintient ses objectifs en Ukraine et cible… · Somalie : la Turquie accusée de frapper les opposants de Mogadiscio · Soudan : Washington pousse pour une trêve de 90 jours · Canada : une nouvelle doctrine de politique étrangère centrée sur… · US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire · France : Macron appelle à un « effort existentiel » de… · Marine nationale : des Mistral antidrones pour les chasseurs de… · UE : accord provisoire sur un « Schengen militaire » · Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs…
 
 [**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">9 actus</span>  
 Sahel : l'UE divisée sur le dialogue avec les juntes · Israël : le gouvernement Eisenkot devant la Knesset · Kaliningrad, abcès de fixation entre Moscou et l'Europe · Colombie : le président dénonce un attentat au drone · Cameroun : des filières de recrutement pour l'armée russe démantelées · Missile balistique conventionnel de 2 500 km : la DGA lance… · Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N · Danemark : moins de chars, plus de drones et une flotte hybride · États-Unis : 60 milliards de dollars pour la construction navale en…

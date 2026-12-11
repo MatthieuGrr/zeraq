@@ -8,12 +8,14 @@ search:
 
 # dissuasion
 
-7 actus sur ce thème · [tous les thèmes](../tags.md)
+9 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](../2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
+- [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](../2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
 - [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](../2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>
 - [Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite](../2026/12/2026-12-06.md#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite) <span class="carte-meta">6 déc.</span>
 - [Le missile balistique français de 2 500 km fait débat](../2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
