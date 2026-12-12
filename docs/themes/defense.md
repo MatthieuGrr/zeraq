@@ -8,12 +8,16 @@ search:
 
 # défense
 
-111 actus sur ce thème · [tous les thèmes](../tags.md)
+115 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi](../2026/12/2026-12-12.md#est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi) <span class="carte-meta">12 déc.</span>
+- [La DGA lance le missile de croisière naval MdCN Mk2](../2026/12/2026-12-12.md#la-dga-lance-le-missile-de-croisiere-naval-mdcn-mk2) <span class="carte-meta">12 déc.</span>
+- [Zhuhai : la Chine affiche ses missiles antinavires balistiques et hypersoniques](../2026/12/2026-12-12.md#zhuhai-la-chine-affiche-ses-missiles-antinavires-balistiques-et-hypersoniques) <span class="carte-meta">12 déc.</span>
+- [Ukraine : le Mirage 2000-5 jugé plus efficace que le F-16 contre les drones](../2026/12/2026-12-12.md#ukraine-le-mirage-2000-5-juge-plus-efficace-que-le-f-16-contre-les-drones) <span class="carte-meta">12 déc.</span>
 - [France : Macron appelle à un « effort existentiel » de transformation des armées](../2026/12/2026-12-11.md#france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees) <span class="carte-meta">11 déc.</span>
 - [Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite](../2026/12/2026-12-11.md#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite) <span class="carte-meta">11 déc.</span>
 - [UE : accord provisoire sur un « Schengen militaire »](../2026/12/2026-12-11.md#ue-accord-provisoire-sur-un-schengen-militaire) <span class="carte-meta">11 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # industrie
 
-14 actus sur ce thème · [tous les thèmes](../tags.md)
+15 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Naval Group propose une FDI à la Belgique pour 2030](../2026/12/2026-12-12.md#naval-group-propose-une-fdi-a-la-belgique-pour-2030) <span class="carte-meta">12 déc.</span>
 - [Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha](../2026/12/2026-12-09.md#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha) <span class="carte-meta">9 déc.</span>
 - [Successeur du Leclerc : le char intermédiaire CAPINT en débat](../2026/12/2026-12-06.md#successeur-du-leclerc-le-char-intermediaire-capint-en-debat) <span class="carte-meta">6 déc.</span>
 

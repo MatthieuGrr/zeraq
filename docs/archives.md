@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-29 veilles et 269 actus, de la plus récente à la plus ancienne.
+30 veilles et 278 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">9 actus</span>  
+Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au… · États-Unis : le shutdown évité de justesse, l'aide à l'Ukraine et à… · Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi · Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU · La DGA lance le missile de croisière naval MdCN Mk2 · Naval Group propose une FDI à la Belgique pour 2030 · Golfe de Guinée : le Nigeria confirme la présence de navires de… · Zhuhai : la Chine affiche ses missiles antinavires balistiques et… · Ukraine : le Mirage 2000-5 jugé plus efficace que le F-16 contre les…
 
 [**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">10 actus</span>  
 Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère… · Russie : Poutine maintient ses objectifs en Ukraine et cible… · Somalie : la Turquie accusée de frapper les opposants de Mogadiscio · Soudan : Washington pousse pour une trêve de 90 jours · Canada : une nouvelle doctrine de politique étrangère centrée sur… · US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire · France : Macron appelle à un « effort existentiel » de… · Marine nationale : des Mistral antidrones pour les chasseurs de… · UE : accord provisoire sur un « Schengen militaire » · Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs…

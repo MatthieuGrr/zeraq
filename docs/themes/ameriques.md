@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-43 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au lendemain d'un attentat à Kiev](../2026/12/2026-12-12.md#ukraine-moscou-accepte-deux-courtes-treves-pour-les-fetes-au-lendemain-dun-attentat-a-kiev) <span class="carte-meta">12 déc.</span>
+- [États-Unis : le shutdown évité de justesse, l'aide à l'Ukraine et à l'Europe préservée](../2026/12/2026-12-12.md#etats-unis-le-shutdown-evite-de-justesse-laide-a-lukraine-et-a-leurope-preservee) <span class="carte-meta">12 déc.</span>
 - [Soudan : Washington pousse pour une trêve de 90 jours](../2026/12/2026-12-11.md#soudan-washington-pousse-pour-une-treve-de-90-jours) <span class="carte-meta">11 déc.</span>
 - [Canada : une nouvelle doctrine de politique étrangère centrée sur ses intérêts](../2026/12/2026-12-11.md#canada-une-nouvelle-doctrine-de-politique-etrangere-centree-sur-ses-interets) <span class="carte-meta">11 déc.</span>
 - [États-Unis : 60 milliards de dollars pour la construction navale en 2027](../2026/12/2026-12-10.md#etats-unis-60-milliards-de-dollars-pour-la-construction-navale-en-2027) <span class="carte-meta">10 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Russie-Ukraine
 
-60 actus sur ce thème · [tous les thèmes](../tags.md)
+62 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au lendemain d'un attentat à Kiev](../2026/12/2026-12-12.md#ukraine-moscou-accepte-deux-courtes-treves-pour-les-fetes-au-lendemain-dun-attentat-a-kiev) <span class="carte-meta">12 déc.</span>
+- [Ukraine : le Mirage 2000-5 jugé plus efficace que le F-16 contre les drones](../2026/12/2026-12-12.md#ukraine-le-mirage-2000-5-juge-plus-efficace-que-le-f-16-contre-les-drones) <span class="carte-meta">12 déc.</span>
 - [Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad](../2026/12/2026-12-11.md#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad) <span class="carte-meta">11 déc.</span>
 - [Kaliningrad, abcès de fixation entre Moscou et l'Europe](../2026/12/2026-12-10.md#kaliningrad-abces-de-fixation-entre-moscou-et-leurope) <span class="carte-meta">10 déc.</span>
 - [Cameroun : des filières de recrutement pour l'armée russe démantelées](../2026/12/2026-12-10.md#cameroun-des-filieres-de-recrutement-pour-larmee-russe-demantelees) <span class="carte-meta">10 déc.</span>

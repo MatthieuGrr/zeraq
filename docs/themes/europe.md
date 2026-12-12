@@ -8,12 +8,13 @@ search:
 
 # Europe
 
-38 actus sur ce thème · [tous les thèmes](../tags.md)
+39 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [États-Unis : le shutdown évité de justesse, l'aide à l'Ukraine et à l'Europe préservée](../2026/12/2026-12-12.md#etats-unis-le-shutdown-evite-de-justesse-laide-a-lukraine-et-a-leurope-preservee) <span class="carte-meta">12 déc.</span>
 - [Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad](../2026/12/2026-12-11.md#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad) <span class="carte-meta">11 déc.</span>
 - [France : Macron appelle à un « effort existentiel » de transformation des armées](../2026/12/2026-12-11.md#france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees) <span class="carte-meta">11 déc.</span>
 - [UE : accord provisoire sur un « Schengen militaire »](../2026/12/2026-12-11.md#ue-accord-provisoire-sur-un-schengen-militaire) <span class="carte-meta">11 déc.</span>

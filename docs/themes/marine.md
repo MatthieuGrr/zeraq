@@ -8,12 +8,16 @@ search:
 
 # marine
 
-102 actus sur ce thème · [tous les thèmes](../tags.md)
+106 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [La DGA lance le missile de croisière naval MdCN Mk2](../2026/12/2026-12-12.md#la-dga-lance-le-missile-de-croisiere-naval-mdcn-mk2) <span class="carte-meta">12 déc.</span>
+- [Naval Group propose une FDI à la Belgique pour 2030](../2026/12/2026-12-12.md#naval-group-propose-une-fdi-a-la-belgique-pour-2030) <span class="carte-meta">12 déc.</span>
+- [Golfe de Guinée : le Nigeria confirme la présence de navires de guerre occidentaux](../2026/12/2026-12-12.md#golfe-de-guinee-le-nigeria-confirme-la-presence-de-navires-de-guerre-occidentaux) <span class="carte-meta">12 déc.</span>
+- [Zhuhai : la Chine affiche ses missiles antinavires balistiques et hypersoniques](../2026/12/2026-12-12.md#zhuhai-la-chine-affiche-ses-missiles-antinavires-balistiques-et-hypersoniques) <span class="carte-meta">12 déc.</span>
 - [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](../2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
 - [Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite](../2026/12/2026-12-11.md#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite) <span class="carte-meta">11 déc.</span>
 - [Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs sous-marins](../2026/12/2026-12-11.md#grece-hanwha-lockheed-martin-et-onex-sallient-pour-les-futurs-sous-marins) <span class="carte-meta">11 déc.</span>

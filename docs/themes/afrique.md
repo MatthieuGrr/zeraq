@@ -8,12 +8,15 @@ search:
 
 # Afrique
 
-41 actus sur ce thème · [tous les thèmes](../tags.md)
+44 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi](../2026/12/2026-12-12.md#est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi) <span class="carte-meta">12 déc.</span>
+- [Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU](../2026/12/2026-12-12.md#soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu) <span class="carte-meta">12 déc.</span>
+- [Golfe de Guinée : le Nigeria confirme la présence de navires de guerre occidentaux](../2026/12/2026-12-12.md#golfe-de-guinee-le-nigeria-confirme-la-presence-de-navires-de-guerre-occidentaux) <span class="carte-meta">12 déc.</span>
 - [Somalie : la Turquie accusée de frapper les opposants de Mogadiscio](../2026/12/2026-12-11.md#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio) <span class="carte-meta">11 déc.</span>
 - [Soudan : Washington pousse pour une trêve de 90 jours](../2026/12/2026-12-11.md#soudan-washington-pousse-pour-une-treve-de-90-jours) <span class="carte-meta">11 déc.</span>
 - [Sahel : l'UE divisée sur le dialogue avec les juntes](../2026/12/2026-12-10.md#sahel-lue-divisee-sur-le-dialogue-avec-les-juntes) <span class="carte-meta">10 déc.</span>

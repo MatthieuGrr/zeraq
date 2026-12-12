@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-11.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-12.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 11 décembre 2026](2026/12/2026-12-11.md) { .jour }
+## [Samedi 12 décembre 2026](2026/12/2026-12-12.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu { #israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu data-fav="2026/12/2026-12-11/#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu" }
+### Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au lendemain d'un attentat à Kiev { #ukraine-moscou-accepte-deux-courtes-treves-pour-les-fetes-au-lendemain-dun-attentat-a-kiev data-fav="2026/12/2026-12-12/#ukraine-moscou-accepte-deux-courtes-treves-pour-les-fetes-au-lendemain-dun-attentat-a-kiev" }
 
-L'ancien chef d'état-major Gadi Eisenkot, 66 ans, a obtenu jeudi la confiance de la Knesset (58 voix pour, 50 contre, 12 abstentions ou absences) et prend la tête du 38e gouvernement israélien, mettant fin à 19 ans de pouvoir de Benyamin Netanyahu. Sa coalition minoritaire va de la gauche à la droite nationaliste. Il promet une nouvelle stratégie de sécurité d'ici cinq mois pour empêcher l'Iran d'accéder à l'arme nucléaire et démanteler le Hamas, mais aussi de restaurer l'État de droit, de privilégier la diplomatie et de mettre fin à la politique d'annexion de la Cisjordanie.
+Après un appel de 45 minutes avec Vladimir Poutine le 11 décembre, Donald Trump a annoncé deux cessez-le-feu sur l'ensemble du front : du 31 décembre au 2 janvier, puis du 6 au 8 janvier autour du Noël orthodoxe ; une troisième trêve les 24-26 décembre, demandée par Washington, est « à l'étude ». Les deux présidents ont aussi finalisé un échange de 3 404 prisonniers (1 702 de chaque côté). L'annonce suit une nuit de frappes russes (au moins 20 morts dans un bus à Zaporijjia) et un attentat à la voiture piégée qui a tué quatre militaires, dont un général de brigade, en plein centre de Kiev ; le SBU l'attribue à la Russie. Les négociations sous égide américaine restent au point mort, l'émissaire Jared Kushner évoquant un travail encore « considérable ».
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
+[RFI](https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad { #russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad data-fav="2026/12/2026-12-11/#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad" }
+### États-Unis : le shutdown évité de justesse, l'aide à l'Ukraine et à l'Europe préservée { #etats-unis-le-shutdown-evite-de-justesse-laide-a-lukraine-et-a-leurope-preservee data-fav="2026/12/2026-12-12/#etats-unis-le-shutdown-evite-de-justesse-laide-a-lukraine-et-a-leurope-preservee" }
 
-Lors de sa conférence de presse annuelle, Vladimir Poutine n'a donné aucune perspective de fin de guerre et affirmé que la conquête de la région de Donetsk n'était « qu'une question de temps », le rythme de l'offensive « s'accélérant ». Il a annoncé un renforcement militaire à Kaliningrad pour contrer un prétendu « plan d'annexion » attribué à Emmanuel Macron et au Premier ministre britannique, sur la base d'une conversation que Paris et Londres disent inventée. Le message adressé aux Russes : l'Europe serait l'obstacle à la paix.
+Le Sénat a adopté le 11 décembre, par 82 voix contre 14, un budget provisoire (continuing resolution) qui finance l'État fédéral jusqu'au 19 mars, avec des crédits supplémentaires pour l'IA du Pentagone et la construction navale ; le texte doit encore être promulgué par Donald Trump. Le président avait menacé, en cas de shutdown, de retirer les troupes américaines d'Europe et de stopper presque tout soutien à l'Ukraine. Le texte n'inclut ni le cuirassé de la classe Trump ni le bouclier Golden Dome ; les démocrates promettent de revenir en janvier sur le financement des opérations offensives contre l'Iran.
 
-[RFI](https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/10/vladimir-poutine-feint-de-repliquer-a-l-europe-il-ne-faut-pas-nous-traiter-comme-des-citoyens-de-seconde-zone_6820381_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Breaking Defense](https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Somalie : la Turquie accusée de frapper les opposants de Mogadiscio { #somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio data-fav="2026/12/2026-12-11/#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio" }
+### Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi { #est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi data-fav="2026/12/2026-12-12/#est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi" }
 
-Dans le Sud-Ouest somalien, les forces de l'opposant Abdiaziz Laftagareen ont repris mardi la ville de Baidoa. Elles accusent la Turquie, alliée militaire du gouvernement fédéral, de mener des frappes de drones et de F-16 contre elles, et pas seulement contre les shebabs ; Mogadiscio dément et invoque la présence de jihadistes dans leurs rangs. On compte une quarantaine de morts et une centaine de blessés, un bilan probablement sous-estimé.
+Selon un rapport de l'Ocha (ONU) publié le 10 décembre, au moins 156 000 personnes ont fui depuis le 20 novembre les combats au Sud-Kivu, le long de la route nationale 5 entre Bukavu et Uvira, marqués par l'usage « d'artillerie lourde et de vecteurs aériens ». Une partie des déplacés a gagné le Burundi voisin. Aucune aide humanitaire n'avait encore pu atteindre ces populations au 10 décembre en raison de l'insécurité.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261211-somalie-la-turquie-accus%C3%A9e-de-mener-des-frappes-contre-les-opposants-politiques-du-gouvernement){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : Washington pousse pour une trêve de 90 jours { #soudan-washington-pousse-pour-une-treve-de-90-jours data-fav="2026/12/2026-12-11/#soudan-washington-pousse-pour-une-treve-de-90-jours" }
+### Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU { #soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu data-fav="2026/12/2026-12-12/#soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu" }
 
-Le secrétaire d'État Marco Rubio veut un cessez-le-feu de 90 jours pour acheminer l'aide humanitaire, après plus de 43 mois de guerre entre l'armée et les Forces de soutien rapide (FSR). Il qualifie le conflit de « guerre par procuration » et appelle les puissances régionales, y compris celles qui y sont impliquées, à participer à une solution. La tension monte à la frontière éthiopienne, où Khartoum et Le Caire soupçonnent Addis-Abeba de laisser les FSR utiliser son territoire.
+Des documents révélés par le Guardian montrent que la mission émiratie à l'ONU a fait pression fin 2024 pour faire retirer d'un rapport des informations sur des vols suspects d'Abou Dhabi vers le Tchad, soupçonnés de livrer des armes au Soudan. Le panel d'experts avait jugé ces éléments « crédibles ». L'affaire fragilise la candidature de la diplomate émiratie Lana Nusseibeh au poste de secrétaire général de l'ONU ; Abou Dhabi n'a pas commenté.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261210-soudan-les-%C3%A9tats-unis-accentuent-la-pression-sur-les-bellig%C3%A9rants){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261211-les-%C3%A9mirats-arabes-unis-ont-tent%C3%A9-d-intimider-un-enqu%C3%AAteur-de-l-onu-qui-travaillait-sur-le-soudan-r%C3%A9v%C3%A8le-le-guardian){ .src target="_blank" rel="noopener" } [theguardian.com](https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Canada : une nouvelle doctrine de politique étrangère centrée sur ses intérêts { #canada-une-nouvelle-doctrine-de-politique-etrangere-centree-sur-ses-interets data-fav="2026/12/2026-12-11/#canada-une-nouvelle-doctrine-de-politique-etrangere-centree-sur-ses-interets" }
+### La DGA lance le missile de croisière naval MdCN Mk2 { #la-dga-lance-le-missile-de-croisiere-naval-mdcn-mk2 data-fav="2026/12/2026-12-12/#la-dga-lance-le-missile-de-croisiere-naval-mdcn-mk2" }
 
-Pour la première fois en vingt ans, Ottawa a mis à jour sa doctrine de politique étrangère. Le texte, qui porte la marque du Premier ministre Mark Carney selon la presse canadienne, assume une prise de distance avec les États-Unis et la priorité donnée aux intérêts nationaux : « l'ère de l'altruisme est terminée ».
+La DGA et MBDA ont signé le contrat de développement, d'industrialisation et de production du MdCN Mk2, successeur du missile de croisière naval qui équipe les FREMM et les sous-marins nucléaires d'attaque de classe Suffren ; les livraisons débuteront en 2030. Le Mk2 apporte une signature radar réduite, une navigation durcie contre le brouillage GNSS, une nouvelle charge militaire et une portée de plus de 1 000 km. Une version terrestre sur camion (LCM Mk2) est prévue dès 2029, et Paris a ouvert la porte à une exportation vers la Suède pour ses futures FDI.
 
-[Courrier international](https://www.courrierinternational.com/article/diplomatie-le-canada-devoile-sa-nouvelle-politique-etrangere-l-ere-de-l-altruisme-est-terminee_294469){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire { #us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire data-fav="2026/12/2026-12-11/#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire" }
+### Naval Group propose une FDI à la Belgique pour 2030 { #naval-group-propose-une-fdi-a-la-belgique-pour-2030 data-fav="2026/12/2026-12-12/#naval-group-propose-une-fdi-a-la-belgique-pour-2030" }
 
-Le chef des opérations navales, l'amiral Daryl Caudle, a annoncé la création de la 9e flotte, basée à Norfolk. Elle remplace la Task Force 114 et commande les sous-marins nucléaires lanceurs d'engins (SSBN), les avions de transmission E-6B Mercury et les stations de communications stratégiques, soit plus de 6 000 marins. Les SSBN portent plus de 70 % de la dissuasion nucléaire américaine déployée.
+Face aux retards du programme belgo-néerlandais de frégates ASM (ASWF), repoussé de 2029-2031 à 2033 ou plus tard, Bruxelles étudie trois options pour remplacer ses deux frégates de classe Karel Doorman : rester dans l'ASWF, la FDI française ou la FREMM EVO de Fincantieri. Naval Group garantit une livraison en 2030 grâce à un chantier de Lorient qui sort désormais deux frégates par an : 13 FDI commandées (5 France, 4 Grèce, 4 Suède), dont 3 livrées et 6 en construction. Une coque prévue pour la Marine nationale pourrait être réaffectée à l'export pour tenir ce délai.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/){ .src target="_blank" rel="noopener" } [USNI News](https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
+[Naval News](https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### France : Macron appelle à un « effort existentiel » de transformation des armées { #france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees data-fav="2026/12/2026-12-11/#france-macron-appelle-a-un-effort-existentiel-de-transformation-des-armees" }
+### Golfe de Guinée : le Nigeria confirme la présence de navires de guerre occidentaux { #golfe-de-guinee-le-nigeria-confirme-la-presence-de-navires-de-guerre-occidentaux data-fav="2026/12/2026-12-12/#golfe-de-guinee-le-nigeria-confirme-la-presence-de-navires-de-guerre-occidentaux" }
 
-Dans un discours à l'École militaire, Emmanuel Macron a décrit l'IA comme ouvrant un « cinquième âge de la guerre » et appelé à maîtriser métaux critiques, semi-conducteurs et un modèle d'IA souverain, citant Mistral AI. Il a rappelé que la dissuasion nucléaire reste la « clé de voûte » de la défense française et plaidé pour une défense européenne renforcée. Parmi les projets cités : une unité robotique de combat en 2027 (Pendragon), une flottille de drones de déminage à Brest et l'accompagnement des chasseurs par des drones (Hypairion).
+La marine nigériane a confirmé le 10 décembre la présence, ces dernières semaines, de bâtiments américains et européens dans ses eaux, assurant qu'ils opèrent avec son autorisation, dans le cadre d'accords de lutte contre la piraterie et la criminalité maritime. L'Africom avait signalé un destroyer lance-missiles américain en coopération avec la Guinée équatoriale le 4 décembre, puis en exercice près de Lagos. Le sujet est sensible : fin décembre 2025, des missiles avaient été tirés sur des cibles jihadistes du nord du Nigeria depuis une plateforme américaine au large du Ghana.
 
-[RFI](https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/10/emmanuel-macron-dresse-le-bilan-de-son-action-en-matiere-de-defense-et-appelle-a-un-effort-de-transformation-existentiel-de-nos-armees_6820339_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261212-le-nigeria-confirme-la-pr%C3%A9sence-de-navires-europ%C3%A9ens-et-am%C3%A9ricains-dans-le-golfe-de-guin%C3%A9e){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Marine nationale : des Mistral antidrones pour les chasseurs de mines Tripartite { #marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite data-fav="2026/12/2026-12-11/#marine-nationale-des-mistral-antidrones-pour-les-chasseurs-de-mines-tripartite" }
+### Zhuhai : la Chine affiche ses missiles antinavires balistiques et hypersoniques { #zhuhai-la-chine-affiche-ses-missiles-antinavires-balistiques-et-hypersoniques data-fav="2026/12/2026-12-12/#zhuhai-la-chine-affiche-ses-missiles-antinavires-balistiques-et-hypersoniques" }
 
-Le chasseur de mines Capricorne (Toulon) a abattu un drone-cible avec DESIR, une version du missile Mistral adaptée par MBDA à la menace des drones. Les CMT, armés jusqu'ici d'un canon de 20 mm et de mitrailleuses, dépendaient d'une frégate La Fayette pour leur défense aérienne. Il n'en reste que sept depuis le retrait de l'Andromède le 19 novembre, et seulement deux en 2030 en attendant les bâtiments du programme SLAM-F.
+Au salon aéronautique de Zhuhai, l'armée chinoise montre sa capacité à tirer des missiles balistiques antinavires depuis des destroyers, des bombardiers H-6K (KD-21), et désormais des chasseurs J-10 et des drones CH-9 (YJ-21E/S miniaturisé). Le YJ-20, capable de frapper à plus de 1 000 milles nautiques, était exposé à côté du nouveau destroyer Type 055 Zhuhai. Ces vitrines illustrent la montée en puissance des moyens chinois de frappe contre des groupes aéronavals dans le Pacifique occidental.
 
-[Zone Militaire](https://www.opex360.com/2026/12/10/la-marine-nationale-renforce-la-protection-de-ses-derniers-chasseurs-de-mines-tripartite-contre-les-drones/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### UE : accord provisoire sur un « Schengen militaire » { #ue-accord-provisoire-sur-un-schengen-militaire data-fav="2026/12/2026-12-11/#ue-accord-provisoire-sur-un-schengen-militaire" }
+### Ukraine : le Mirage 2000-5 jugé plus efficace que le F-16 contre les drones { #ukraine-le-mirage-2000-5-juge-plus-efficace-que-le-f-16-contre-les-drones data-fav="2026/12/2026-12-12/#ukraine-le-mirage-2000-5-juge-plus-efficace-que-le-f-16-contre-les-drones" }
 
-Le Conseil et le Parlement européen ont conclu un accord provisoire pour faciliter la circulation des forces armées entre États membres en cas de crise. Mesure phare : certaines autorisations de transport militaire transfrontalier devront être accordées en cinq jours, contre jusqu'à 45 jours de préavis aujourd'hui. Le texte doit encore être formellement adopté.
+La France a livré deux Mirage 2000-5F supplémentaires à l'Ukraine, qui en aligne désormais cinq. Selon le chef d'état-major des armées, le général Fabien Mandon, auditionné au Sénat, l'appareil obtient des « résultats admirables » (onze cibles abattues en deux vols), supérieurs à ceux des F-16. Son canon de 30 mm permet d'abattre les drones à réaction russes Geran 4/5 sans tirer des missiles à plus d'un million d'euros pièce.
 
-[Breaking Defense](https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Grèce : Hanwha, Lockheed Martin et ONEX s'allient pour les futurs sous-marins { #grece-hanwha-lockheed-martin-et-onex-sallient-pour-les-futurs-sous-marins data-fav="2026/12/2026-12-11/#grece-hanwha-lockheed-martin-et-onex-sallient-pour-les-futurs-sous-marins" }
-
-Le sud-coréen Hanwha Ocean, l'américain Lockheed Martin et le chantier grec ONEX ont signé le 9 décembre l'accord « Project Trident » pour répondre aux futurs besoins sous-marins de la marine grecque. Il associe le design du KSS-III, les systèmes de combat de Lockheed et les infrastructures d'ONEX, avec l'ambition de créer un pôle de maintenance navale en Méditerranée.
-
-[Naval News](https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/11/selon-le-general-mandon-le-mirage-2000-5-surclasse-le-f-16-pour-chasser-les-drones-dattaque-russes/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ Le sud-coréen Hanwha Ocean, l'américain Lockheed Martin et le chantier grec ON
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu
+    - Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad
+    - Somalie : la Turquie accusée de frapper les opposants de Mogadiscio
+    - *et 7 autres…*
 
 - [**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">9 actus · 3 min</span>
 
@@ -174,16 +170,9 @@ Le sud-coréen Hanwha Ocean, l'américain Lockheed Martin et le chantier grec ON
     - Gambie : une présidentielle test pour une jeune démocratie
     - *et 5 autres…*
 
-- [**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Kaliningrad : Moscou accuse, Paris dénonce un « faux grossier »
-    - Affaire Nvidia : Jensen Huang reconnaît une contrebande de puces
-    - Éthiopie : Abiy Ahmed va cumuler les postes de Premier ministre et de président
-    - *et 7 autres…*
-
 </div>
 
-[Les 29 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 30 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).
