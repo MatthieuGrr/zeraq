@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-30 veilles et 278 actus, de la plus récente à la plus ancienne.
+31 veilles et 288 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">10 actus</span>  
+Belgique : le gouvernement De Wever tombe sur le budget · Kaliningrad, nouveau point de fixation entre Moscou et les Européens · Ingérences russes : la présidentielle française visée · Transnistrie : une présidentielle « fantôme » mais révélatrice · Sommet de la Cédéao à Abuja · Marine nationale : création de la Flottille 41F, dédiée aux drones… · Japon : fin des essais du missile antinavire Type 12 lancé depuis un… · Le porte-avions USS George Washington rentre au Japon après sept… · Guerre sous la mer : un sous-marin américain déploie un ROV par tube… · Le Tigre rénové a volé, mais pas en service avant 2034
 
 [**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">9 actus</span>  
 Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au… · États-Unis : le shutdown évité de justesse, l'aide à l'Ukraine et à… · Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi · Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU · La DGA lance le missile de croisière naval MdCN Mk2 · Naval Group propose une FDI à la Belgique pour 2030 · Golfe de Guinée : le Nigeria confirme la présence de navires de… · Zhuhai : la Chine affiche ses missiles antinavires balistiques et… · Ukraine : le Mirage 2000-5 jugé plus efficace que le F-16 contre les…

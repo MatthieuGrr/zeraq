@@ -8,12 +8,15 @@ search:
 
 # Russie-Ukraine
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+65 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Kaliningrad, nouveau point de fixation entre Moscou et les Européens](../2026/12/2026-12-13.md#kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens) <span class="carte-meta">13 déc.</span>
+- [Ingérences russes : la présidentielle française visée](../2026/12/2026-12-13.md#ingerences-russes-la-presidentielle-francaise-visee) <span class="carte-meta">13 déc.</span>
+- [Transnistrie : une présidentielle « fantôme » mais révélatrice](../2026/12/2026-12-13.md#transnistrie-une-presidentielle-fantome-mais-revelatrice) <span class="carte-meta">13 déc.</span>
 - [Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au lendemain d'un attentat à Kiev](../2026/12/2026-12-12.md#ukraine-moscou-accepte-deux-courtes-treves-pour-les-fetes-au-lendemain-dun-attentat-a-kiev) <span class="carte-meta">12 déc.</span>
 - [Ukraine : le Mirage 2000-5 jugé plus efficace que le F-16 contre les drones](../2026/12/2026-12-12.md#ukraine-le-mirage-2000-5-juge-plus-efficace-que-le-f-16-contre-les-drones) <span class="carte-meta">12 déc.</span>
 - [Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad](../2026/12/2026-12-11.md#russie-poutine-maintient-ses-objectifs-en-ukraine-et-cible-kaliningrad) <span class="carte-meta">11 déc.</span>

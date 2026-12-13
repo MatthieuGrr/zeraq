@@ -8,12 +8,15 @@ search:
 
 # défense
 
-115 actus sur ce thème · [tous les thèmes](../tags.md)
+118 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Marine nationale : création de la Flottille 41F, dédiée aux drones aériens](../2026/12/2026-12-13.md#marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens) <span class="carte-meta">13 déc.</span>
+- [Japon : fin des essais du missile antinavire Type 12 lancé depuis un navire](../2026/12/2026-12-13.md#japon-fin-des-essais-du-missile-antinavire-type-12-lance-depuis-un-navire) <span class="carte-meta">13 déc.</span>
+- [Le Tigre rénové a volé, mais pas en service avant 2034](../2026/12/2026-12-13.md#le-tigre-renove-a-vole-mais-pas-en-service-avant-2034) <span class="carte-meta">13 déc.</span>
 - [Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi](../2026/12/2026-12-12.md#est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi) <span class="carte-meta">12 déc.</span>
 - [La DGA lance le missile de croisière naval MdCN Mk2](../2026/12/2026-12-12.md#la-dga-lance-le-missile-de-croisiere-naval-mdcn-mk2) <span class="carte-meta">12 déc.</span>
 - [Zhuhai : la Chine affiche ses missiles antinavires balistiques et hypersoniques](../2026/12/2026-12-12.md#zhuhai-la-chine-affiche-ses-missiles-antinavires-balistiques-et-hypersoniques) <span class="carte-meta">12 déc.</span>

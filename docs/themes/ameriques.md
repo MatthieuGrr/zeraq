@@ -8,12 +8,15 @@ search:
 
 # Amériques
 
-45 actus sur ce thème · [tous les thèmes](../tags.md)
+48 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sommet de la Cédéao à Abuja](../2026/12/2026-12-13.md#sommet-de-la-cedeao-a-abuja) <span class="carte-meta">13 déc.</span>
+- [Le porte-avions USS George Washington rentre au Japon après sept mois de mer](../2026/12/2026-12-13.md#le-porte-avions-uss-george-washington-rentre-au-japon-apres-sept-mois-de-mer) <span class="carte-meta">13 déc.</span>
+- [Guerre sous la mer : un sous-marin américain déploie un ROV par tube lance-torpilles](../2026/12/2026-12-13.md#guerre-sous-la-mer-un-sous-marin-americain-deploie-un-rov-par-tube-lance-torpilles) <span class="carte-meta">13 déc.</span>
 - [Ukraine : Moscou accepte deux courtes trêves pour les fêtes, au lendemain d'un attentat à Kiev](../2026/12/2026-12-12.md#ukraine-moscou-accepte-deux-courtes-treves-pour-les-fetes-au-lendemain-dun-attentat-a-kiev) <span class="carte-meta">12 déc.</span>
 - [États-Unis : le shutdown évité de justesse, l'aide à l'Ukraine et à l'Europe préservée](../2026/12/2026-12-12.md#etats-unis-le-shutdown-evite-de-justesse-laide-a-lukraine-et-a-leurope-preservee) <span class="carte-meta">12 déc.</span>
 - [Soudan : Washington pousse pour une trêve de 90 jours](../2026/12/2026-12-11.md#soudan-washington-pousse-pour-une-treve-de-90-jours) <span class="carte-meta">11 déc.</span>

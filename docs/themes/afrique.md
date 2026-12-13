@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-44 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sommet de la Cédéao à Abuja](../2026/12/2026-12-13.md#sommet-de-la-cedeao-a-abuja) <span class="carte-meta">13 déc.</span>
 - [Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi](../2026/12/2026-12-12.md#est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi) <span class="carte-meta">12 déc.</span>
 - [Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU](../2026/12/2026-12-12.md#soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu) <span class="carte-meta">12 déc.</span>
 - [Golfe de Guinée : le Nigeria confirme la présence de navires de guerre occidentaux](../2026/12/2026-12-12.md#golfe-de-guinee-le-nigeria-confirme-la-presence-de-navires-de-guerre-occidentaux) <span class="carte-meta">12 déc.</span>

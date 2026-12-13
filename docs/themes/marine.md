@@ -8,12 +8,16 @@ search:
 
 # marine
 
-106 actus sur ce thème · [tous les thèmes](../tags.md)
+110 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Marine nationale : création de la Flottille 41F, dédiée aux drones aériens](../2026/12/2026-12-13.md#marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens) <span class="carte-meta">13 déc.</span>
+- [Japon : fin des essais du missile antinavire Type 12 lancé depuis un navire](../2026/12/2026-12-13.md#japon-fin-des-essais-du-missile-antinavire-type-12-lance-depuis-un-navire) <span class="carte-meta">13 déc.</span>
+- [Le porte-avions USS George Washington rentre au Japon après sept mois de mer](../2026/12/2026-12-13.md#le-porte-avions-uss-george-washington-rentre-au-japon-apres-sept-mois-de-mer) <span class="carte-meta">13 déc.</span>
+- [Guerre sous la mer : un sous-marin américain déploie un ROV par tube lance-torpilles](../2026/12/2026-12-13.md#guerre-sous-la-mer-un-sous-marin-americain-deploie-un-rov-par-tube-lance-torpilles) <span class="carte-meta">13 déc.</span>
 - [La DGA lance le missile de croisière naval MdCN Mk2](../2026/12/2026-12-12.md#la-dga-lance-le-missile-de-croisiere-naval-mdcn-mk2) <span class="carte-meta">12 déc.</span>
 - [Naval Group propose une FDI à la Belgique pour 2030](../2026/12/2026-12-12.md#naval-group-propose-une-fdi-a-la-belgique-pour-2030) <span class="carte-meta">12 déc.</span>
 - [Golfe de Guinée : le Nigeria confirme la présence de navires de guerre occidentaux](../2026/12/2026-12-12.md#golfe-de-guinee-le-nigeria-confirme-la-presence-de-navires-de-guerre-occidentaux) <span class="carte-meta">12 déc.</span>
