@@ -8,12 +8,17 @@ search:
 
 # défense
 
-118 actus sur ce thème · [tous les thèmes](../tags.md)
+123 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Colombie : six militaires tués par des drones piégés](../2026/12/2026-12-14.md#colombie-six-militaires-tues-par-des-drones-pieges) <span class="carte-meta">14 déc.</span>
+- [Norvège : plusieurs chantiers en lice pour la future flotte standardisée](../2026/12/2026-12-14.md#norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee) <span class="carte-meta">14 déc.</span>
+- [DGA : des piles thermiques pour les drones intercepteurs](../2026/12/2026-12-14.md#dga-des-piles-thermiques-pour-les-drones-intercepteurs) <span class="carte-meta">14 déc.</span>
+- [Ukraine : la défense aérienne distancée par l'innovation russe](../2026/12/2026-12-14.md#ukraine-la-defense-aerienne-distancee-par-linnovation-russe) <span class="carte-meta">14 déc.</span>
+- [Obus d'artillerie : l'Arabie saoudite assèche le marché](../2026/12/2026-12-14.md#obus-dartillerie-larabie-saoudite-asseche-le-marche) <span class="carte-meta">14 déc.</span>
 - [Marine nationale : création de la Flottille 41F, dédiée aux drones aériens](../2026/12/2026-12-13.md#marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens) <span class="carte-meta">13 déc.</span>
 - [Japon : fin des essais du missile antinavire Type 12 lancé depuis un navire](../2026/12/2026-12-13.md#japon-fin-des-essais-du-missile-antinavire-type-12-lance-depuis-un-navire) <span class="carte-meta">13 déc.</span>
 - [Le Tigre rénové a volé, mais pas en service avant 2034](../2026/12/2026-12-13.md#le-tigre-renove-a-vole-mais-pas-en-service-avant-2034) <span class="carte-meta">13 déc.</span>

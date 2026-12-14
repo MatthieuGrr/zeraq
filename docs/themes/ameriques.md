@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-48 actus sur ce thème · [tous les thèmes](../tags.md)
+50 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [G20 de Miami : les Européens en spectateurs](../2026/12/2026-12-14.md#g20-de-miami-les-europeens-en-spectateurs) <span class="carte-meta">14 déc.</span>
+- [Canada-Inde : un accord de libre-échange pour solder la brouille](../2026/12/2026-12-14.md#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille) <span class="carte-meta">14 déc.</span>
 - [Sommet de la Cédéao à Abuja](../2026/12/2026-12-13.md#sommet-de-la-cedeao-a-abuja) <span class="carte-meta">13 déc.</span>
 - [Le porte-avions USS George Washington rentre au Japon après sept mois de mer](../2026/12/2026-12-13.md#le-porte-avions-uss-george-washington-rentre-au-japon-apres-sept-mois-de-mer) <span class="carte-meta">13 déc.</span>
 - [Guerre sous la mer : un sous-marin américain déploie un ROV par tube lance-torpilles](../2026/12/2026-12-13.md#guerre-sous-la-mer-un-sous-marin-americain-deploie-un-rov-par-tube-lance-torpilles) <span class="carte-meta">13 déc.</span>

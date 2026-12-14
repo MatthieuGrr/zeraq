@@ -8,12 +8,14 @@ search:
 
 # marine
 
-110 actus sur ce thème · [tous les thèmes](../tags.md)
+112 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Marine nationale : un navire de mesures acoustiques en location](../2026/12/2026-12-14.md#marine-nationale-un-navire-de-mesures-acoustiques-en-location) <span class="carte-meta">14 déc.</span>
+- [Norvège : plusieurs chantiers en lice pour la future flotte standardisée](../2026/12/2026-12-14.md#norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee) <span class="carte-meta">14 déc.</span>
 - [Marine nationale : création de la Flottille 41F, dédiée aux drones aériens](../2026/12/2026-12-13.md#marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens) <span class="carte-meta">13 déc.</span>
 - [Japon : fin des essais du missile antinavire Type 12 lancé depuis un navire](../2026/12/2026-12-13.md#japon-fin-des-essais-du-missile-antinavire-type-12-lance-depuis-un-navire) <span class="carte-meta">13 déc.</span>
 - [Le porte-avions USS George Washington rentre au Japon après sept mois de mer](../2026/12/2026-12-13.md#le-porte-avions-uss-george-washington-rentre-au-japon-apres-sept-mois-de-mer) <span class="carte-meta">13 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-43 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe](../2026/12/2026-12-14.md#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope) <span class="carte-meta">14 déc.</span>
+- [G20 de Miami : les Européens en spectateurs](../2026/12/2026-12-14.md#g20-de-miami-les-europeens-en-spectateurs) <span class="carte-meta">14 déc.</span>
 - [Belgique : le gouvernement De Wever tombe sur le budget](../2026/12/2026-12-13.md#belgique-le-gouvernement-de-wever-tombe-sur-le-budget) <span class="carte-meta">13 déc.</span>
 - [Kaliningrad, nouveau point de fixation entre Moscou et les Européens](../2026/12/2026-12-13.md#kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens) <span class="carte-meta">13 déc.</span>
 - [Ingérences russes : la présidentielle française visée](../2026/12/2026-12-13.md#ingerences-russes-la-presidentielle-francaise-visee) <span class="carte-meta">13 déc.</span>

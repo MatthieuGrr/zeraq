@@ -8,12 +8,13 @@ search:
 
 # Russie-Ukraine
 
-65 actus sur ce thème · [tous les thèmes](../tags.md)
+66 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : la défense aérienne distancée par l'innovation russe](../2026/12/2026-12-14.md#ukraine-la-defense-aerienne-distancee-par-linnovation-russe) <span class="carte-meta">14 déc.</span>
 - [Kaliningrad, nouveau point de fixation entre Moscou et les Européens](../2026/12/2026-12-13.md#kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens) <span class="carte-meta">13 déc.</span>
 - [Ingérences russes : la présidentielle française visée](../2026/12/2026-12-13.md#ingerences-russes-la-presidentielle-francaise-visee) <span class="carte-meta">13 déc.</span>
 - [Transnistrie : une présidentielle « fantôme » mais révélatrice](../2026/12/2026-12-13.md#transnistrie-une-presidentielle-fantome-mais-revelatrice) <span class="carte-meta">13 déc.</span>

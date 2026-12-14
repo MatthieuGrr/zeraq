@@ -15,122 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-13.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-14.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 13 décembre 2026](2026/12/2026-12-13.md) { .jour }
+## [Lundi 14 décembre 2026](2026/12/2026-12-14.md) { .jour }
 
 **10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Belgique : le gouvernement De Wever tombe sur le budget { #belgique-le-gouvernement-de-wever-tombe-sur-le-budget data-fav="2026/12/2026-12-13/#belgique-le-gouvernement-de-wever-tombe-sur-le-budget" }
+### Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe { #israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope data-fav="2026/12/2026-12-14/#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope" }
 
-Le Premier ministre belge Bart De Wever a remis samedi 12 décembre la démission de sa coalition de cinq partis (N-VA, CD&V, Vooruit, MR, Les Engagés), cette fois acceptée par le roi Philippe, qui l'avait refusée début novembre. En cause : l'échec des négociations sur un effort budgétaire de 10 milliards d'euros d'ici 2029, alors que le déficit belge dépasse 5 % du PIB, l'un des pires de la zone euro. Le gouvernement, en place depuis février 2025, expédie désormais les affaires courantes.
+Nouveau ministre des Affaires étrangères, Yaïr Lapid a annoncé dimanche 13 décembre la fin de la « politique de boycott » : retour de l'ambassadeur israélien à Madrid et demande de réouverture de l'ambassade à Dublin, fermées en 2024 après la reconnaissance de l'État palestinien par ces pays. Il a qualifié de « tragédie humaine » la situation de 1,4 million de Gazaouis vivant sous des tentes et traité de criminels les colons extrémistes de Cisjordanie, tout en excluant un État palestinien à court terme. Ursula von der Leyen s'est dite « prête à relancer » les relations UE-Israël.
 
-[RFI](https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/politique-le-gouvernement-belge-de-bart-de-wever-tombe-faute-d-accord-sur-le-budget_295056){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Kaliningrad, nouveau point de fixation entre Moscou et les Européens { #kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens data-fav="2026/12/2026-12-13/#kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens" }
+### G20 de Miami : les Européens en spectateurs { #g20-de-miami-les-europeens-en-spectateurs data-fav="2026/12/2026-12-14/#g20-de-miami-les-europeens-en-spectateurs" }
 
-Lors de sa conférence de presse annuelle du 10 décembre, Vladimir Poutine a promis de « renforcer le dispositif militaire » de l'exclave russe coincée entre la Pologne, la Lituanie et la Baltique. Le 3 décembre, Moscou accusait Paris et Londres de préparer un blocus, voire une annexion du territoire, en s'appuyant sur un prétendu échange Macron-Burnham dénoncé comme un faux. Pour les chercheurs interrogés, ce discours mêle inquiétude réelle sur la vulnérabilité de ce bastion surmilitarisé et intimidation, et nourrit le récit d'une Russie qui ne ferait que se défendre.
+Le sommet du G20 s'ouvre ce 14 décembre à Miami, sur le golf privé de Donald Trump, pour deux jours. Vladimir Poutine doit y participer par visioconférence, alors que Volodymyr Zelensky n'est pas invité et appelle à « ne pas oublier » qui est l'agresseur. Après la défaite républicaine aux élections de mi-mandat, les Européens, incertains des intentions de Washington pour la fin du mandat, prennent contact avec les futurs élus démocrates sans défier ouvertement la Maison-Blanche.
 
-[RFI](https://www.rfi.fr/fr/europe/20261213-pourquoi-kaliningrad-cristallise-%C3%A0-nouveau-les-tensions-entre-la-russie-et-les-europ%C3%A9ens){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ingérences russes : la présidentielle française visée { #ingerences-russes-la-presidentielle-francaise-visee data-fav="2026/12/2026-12-13/#ingerences-russes-la-presidentielle-francaise-visee" }
+### Cédéao : une brigade antiterroriste d'ici mi-2027 { #cedeao-une-brigade-antiterroriste-dici-mi-2027 data-fav="2026/12/2026-12-14/#cedeao-une-brigade-antiterroriste-dici-mi-2027" }
 
-Le Grand Continent a recensé 12 actions hostiles contre l'Europe du 5 au 11 décembre, dont 10 attribuées ou imputées à la Russie : incidents aériens, espionnage, sabotages, ingérences. Selon NewsGuard, 230 fausses informations ont visé en cinq mois Édouard Philippe, Gabriel Attal et Raphaël Glucksmann, à 93 % issues de l'opération russe Matriochka, qui usurpe l'identité de médias français. Au-dessus de la Baltique, des chasseurs polonais ont intercepté deux avions de reconnaissance russes Il-20 les 4 et 6 décembre, dont un sans transpondeur.
+Réunis à Abuja pour leur 70e sommet, les chefs d'État ouest-africains ont annoncé le 13 décembre la création d'une brigade antiterroriste dont le siège sera au Nigeria et qui doit être opérationnelle d'ici juillet 2027 ; d'ici là, renseignement partagé et patrouilles frontalières conjointes doivent être renforcés. Le sommet a aussi validé une feuille de route 2027-2030 pour la monnaie unique « eco » et plaidé pour un « nouveau cadre de relations » avec le Mali, le Burkina Faso et le Niger, sortis de l'organisation pour former l'Alliance des États du Sahel.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Transnistrie : une présidentielle « fantôme » mais révélatrice { #transnistrie-une-presidentielle-fantome-mais-revelatrice data-fav="2026/12/2026-12-13/#transnistrie-une-presidentielle-fantome-mais-revelatrice" }
+### Colombie : six militaires tués par des drones piégés { #colombie-six-militaires-tues-par-des-drones-pieges data-fav="2026/12/2026-12-14/#colombie-six-militaires-tues-par-des-drones-pieges" }
 
-La région séparatiste prorusse de Transnistrie, entre la Moldavie et l'Ukraine, élit son président ce dimanche 13 décembre. Le scrutin n'est reconnu par personne, ni par Chisinau, ni par les Européens, ni même par la Russie, qui y maintient pourtant des soldats. Il intervient alors que ce territoire de moins d'un demi-million d'habitants subit une crise économique aggravée depuis l'arrêt du gaz russe en janvier 2025.
+Six soldats colombiens ont été tués dans une nouvelle attaque de drones chargés d'explosifs, un mode opératoire de plus en plus employé par les groupes armés. Le président Abelardo de la Espriella y voit « l'un des plus grands défis pour la sécurité nationale » et promet d'équiper l'État de « toute la technologie nécessaire » pour les contrer. L'attaque survient quelques jours après un attentat visant son hélicoptère.
 
-[RFI](https://www.rfi.fr/fr/europe/20261213-transnistrie-le-paradoxe-d-une-%C3%A9lection-pr%C3%A9sidentielle-%C3%A0-la-fois-importante-et-non-reconnue){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Sommet de la Cédéao à Abuja { #sommet-de-la-cedeao-a-abuja data-fav="2026/12/2026-12-13/#sommet-de-la-cedeao-a-abuja" }
+### Canada-Inde : un accord de libre-échange pour solder la brouille { #canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille data-fav="2026/12/2026-12-14/#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille" }
 
-Les chefs d'État ouest-africains tiennent ce dimanche à Abuja la 70e session ordinaire de la Cédéao, marquée par la prestation de serment du général sénégalais Birame Diop à la présidence de la Commission. La Guinée-Bissau, suspendue depuis le coup d'État de novembre 2025, sera absente mais au menu, avec la monnaie unique et la Force d'attente opérationnelle régionale. Le président nigérian Bola Tinubu sera lui aussi absent, parti aux États-Unis pour le G20 de Miami.
+Ottawa et New Delhi ont signé un accord de libre-échange qualifié d'« historique », censé plus que doubler leurs échanges commerciaux. Il marque la normalisation de relations diplomatiques gravement abîmées en 2023 par l'affaire de l'assassinat d'un militant sikh au Canada, et s'inscrit dans la recherche par le Canada de débouchés alternatifs aux États-Unis.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261213-nigeriant){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Marine nationale : création de la Flottille 41F, dédiée aux drones aériens { #marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens data-fav="2026/12/2026-12-13/#marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens" }
+### Marine nationale : un navire de mesures acoustiques en location { #marine-nationale-un-navire-de-mesures-acoustiques-en-location data-fav="2026/12/2026-12-14/#marine-nationale-un-navire-de-mesures-acoustiques-en-location" }
 
-Le chef d'état-major de la Marine, l'amiral Christophe Cluzel, présidera le 15 décembre à Hyères la création de la Flottille 41F, première unité de l'aéronautique navale exclusivement consacrée aux drones aériens. Elle mettra en œuvre une flotte hétérogène de drones tactiques pour la surveillance maritime, le renseignement et, à court terme, des actions offensives. Jusqu'ici, les Camcopter S-100F étaient opérés par la Flottille 36F, aussi dotée d'hélicoptères Panther ; les S-100F équiperont les FREMM, le VSR700 les bâtiments ravitailleurs de forces.
+Le Service de soutien de la Flotte (SSF) a lancé une demande d'informations pour affréter à temps plein, avec option d'achat, un « navire océanographique silencieux » chargé de mesurer la signature acoustique des bâtiments de la Marine. Cahier des charges : 80 m de long au plus, 12 nœuds sur 5 000 nautiques, 30 jours d'autonomie, 180 jours de mer par an, 20 personnels de l'État à bord et un équipage civil français habilité « Très Secret ». La discrétion acoustique conditionne la survie face aux sous-marins et aux torpilles ainsi que l'efficacité des sonars ; réponses attendues avant le 1er février 2027, procédure possible au premier semestre 2027.
 
-[Zone Militaire](https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Japon : fin des essais du missile antinavire Type 12 lancé depuis un navire { #japon-fin-des-essais-du-missile-antinavire-type-12-lance-depuis-un-navire data-fav="2026/12/2026-12-13/#japon-fin-des-essais-du-missile-antinavire-type-12-lance-depuis-un-navire" }
+### Norvège : plusieurs chantiers en lice pour la future flotte standardisée { #norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee data-fav="2026/12/2026-12-14/#norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee" }
 
-Le ministère japonais de la Défense a annoncé le 11 décembre l'achèvement des tirs d'essai, près d'Iwo Jima, de la version navale du Type 12 amélioré, depuis le bâtiment expérimental JS Asuka. Développé par Mitsubishi Heavy Industries, ce missile voit sa portée passer d'environ 200 à 1 000 km, pilier de la nouvelle capacité de frappe à distance de sécurité de Tokyo. Un premier déploiement est prévu en 2027 sur le destroyer JS Teruzuki, basé à Yokosuka.
+L'agence norvégienne du matériel de défense a reçu plusieurs candidatures, à la clôture du 9 décembre, pour la préqualification du programme de navires océaniques standardisés destinés à la marine et aux garde-côtes. Les dossiers de consultation seront envoyés début 2027. Le programme doit renouveler la structure de la flotte norvégienne, au cœur de la surveillance de l'Atlantique Nord et de l'Arctique face à la Russie.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le porte-avions USS George Washington rentre au Japon après sept mois de mer { #le-porte-avions-uss-george-washington-rentre-au-japon-apres-sept-mois-de-mer data-fav="2026/12/2026-12-13/#le-porte-avions-uss-george-washington-rentre-au-japon-apres-sept-mois-de-mer" }
+### DGA : des piles thermiques pour les drones intercepteurs { #dga-des-piles-thermiques-pour-les-drones-intercepteurs data-fav="2026/12/2026-12-14/#dga-des-piles-thermiques-pour-les-drones-intercepteurs" }
 
-Le porte-avions américain, basé à Yokosuka, a achevé une patrouille de près de sept mois, inédite pour un porte-avions déployé à l'avant qui fait d'ordinaire deux patrouilles de 90 jours par an. Il a passé trois mois au Moyen-Orient, en soutien à l'offensive américaine contre l'Iran et au blocus naval, avec près de 9 000 sorties aériennes et plus de 30 ravitaillements à la mer. Les groupes aéronavals Theodore Roosevelt et George H.W. Bush restent sur zone.
+La DGA a fait voler à Bourges POWER, un démonstrateur de drone conçu en trois mois par le centre expert drones tactiques et alimenté par des piles thermiques d'ASB (Aérospatiale Batteries). Activée par la chaleur, cette source d'énergie à usage unique se stocke une quinzaine d'années sans se décharger, résiste au grand froid et évite les contraintes de transport aérien des batteries lithium-ion. La DGA la juge « prometteuse » pour les drones d'interception, qui exigent une forte puissance spécifique.
 
-[USNI News](https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Guerre sous la mer : un sous-marin américain déploie un ROV par tube lance-torpilles { #guerre-sous-la-mer-un-sous-marin-americain-deploie-un-rov-par-tube-lance-torpilles data-fav="2026/12/2026-12-13/#guerre-sous-la-mer-un-sous-marin-americain-deploie-un-rov-par-tube-lance-torpilles" }
+### Ukraine : la défense aérienne distancée par l'innovation russe { #ukraine-la-defense-aerienne-distancee-par-linnovation-russe data-fav="2026/12/2026-12-14/#ukraine-la-defense-aerienne-distancee-par-linnovation-russe" }
 
-Le sous-marin nucléaire d'attaque USS Montana (classe Virginia) a lancé et récupéré en plongée le véhicule téléopéré TETRA lors de son premier déploiement dans le Pacifique occidental, achevé fin août, a dévoilé l'US Navy. Ce drone piloté en temps réel est présenté comme une capacité clé de la guerre des fonds marins, pour la connaissance du milieu sous-marin et l'action sur les fonds.
+Missiles balistiques en salves, drones à réaction, intégration de l'intelligence artificielle : dans les airs, la Russie fait évoluer ses moyens d'attaque bien plus vite que sur le front terrestre, et la défense antiaérienne ukrainienne peine à suivre ce cycle d'adaptation très court entre le glaive et le bouclier.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le Tigre rénové a volé, mais pas en service avant 2034 { #le-tigre-renove-a-vole-mais-pas-en-service-avant-2034 data-fav="2026/12/2026-12-13/#le-tigre-renove-a-vole-mais-pas-en-service-avant-2034" }
+### Obus d'artillerie : l'Arabie saoudite assèche le marché { #obus-dartillerie-larabie-saoudite-asseche-le-marche data-fav="2026/12/2026-12-14/#obus-dartillerie-larabie-saoudite-asseche-le-marche" }
 
-Le premier des trois prototypes du Tigre au standard 3 (rénovation à mi-vie) a entamé ses essais en vol à Marignane le 3 décembre, ont annoncé le ministère des Armées, l'OCCAr et Airbus Helicopters. Après le retrait allemand, seuls 42 des 67 Tigre de l'ALAT seront modernisés : connectivité et coopération hélicoptère-drone (MUM-T), viseur Euroflir 510, missiles Akeron LP. Prévue initialement en 2029, la mise en service opérationnelle n'interviendra pas avant 2034.
+Selon le patron de l'industriel Ukrainian Armor, l'Arabie saoudite, engagée avec ses alliés yéménites contre les Houthis, achète massivement des munitions d'artillerie aux normes soviétiques comme OTAN, au détriment de l'Ukraine. Les acheteurs du Golfe, sans contrainte budgétaire, orientent aussi la production (obus de portée standard plutôt que longue portée). Kiev est d'autant plus exposé que l'administration Trump n'a pas prolongé les livraisons de millions d'obus de l'ère Biden.
 
-[Zone Militaire](https://www.opex360.com/2026/12/12/venant-deffectuer-son-premier-vol-lhelicoptere-tigre-renove-ne-sera-pas-operationnel-au-sein-de-lalat-avant-2034/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +138,13 @@ Le premier des trois prototypes du Tigre au standard 3 (rénovation à mi-vie) a
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Belgique : le gouvernement De Wever tombe sur le budget
+    - Kaliningrad, nouveau point de fixation entre Moscou et les Européens
+    - Ingérences russes : la présidentielle française visée
+    - *et 7 autres…*
 
 - [**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -174,16 +181,9 @@ Le premier des trois prototypes du Tigre au standard 3 (rénovation à mi-vie) a
     - Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse
     - *et 7 autres…*
 
-- [**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - Pakistan : attaque et prise d'otages sur le site minier de Reko Diq
-    - Liban : le Hezbollah fait du refus du désarmement un « combat pour l'existence »
-    - La Russie étend ses bases face à la Finlande
-    - *et 6 autres…*
-
 </div>
 
-[Les 31 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 32 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

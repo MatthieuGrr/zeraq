@@ -8,12 +8,14 @@ search:
 
 # Moyen-Orient
 
-45 actus sur ce thème · [tous les thèmes](../tags.md)
+47 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe](../2026/12/2026-12-14.md#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope) <span class="carte-meta">14 déc.</span>
+- [Obus d'artillerie : l'Arabie saoudite assèche le marché](../2026/12/2026-12-14.md#obus-dartillerie-larabie-saoudite-asseche-le-marche) <span class="carte-meta">14 déc.</span>
 - [Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU](../2026/12/2026-12-12.md#soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu) <span class="carte-meta">12 déc.</span>
 - [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](../2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
 - [Somalie : la Turquie accusée de frapper les opposants de Mogadiscio](../2026/12/2026-12-11.md#somalie-la-turquie-accusee-de-frapper-les-opposants-de-mogadiscio) <span class="carte-meta">11 déc.</span>
