@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-14.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-15.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Lundi 14 décembre 2026](2026/12/2026-12-14.md) { .jour }
+## [Mardi 15 décembre 2026](2026/12/2026-12-15.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe { #israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope data-fav="2026/12/2026-12-14/#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope" }
+### G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine { #g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine data-fav="2026/12/2026-12-15/#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine" }
 
-Nouveau ministre des Affaires étrangères, Yaïr Lapid a annoncé dimanche 13 décembre la fin de la « politique de boycott » : retour de l'ambassadeur israélien à Madrid et demande de réouverture de l'ambassade à Dublin, fermées en 2024 après la reconnaissance de l'État palestinien par ces pays. Il a qualifié de « tragédie humaine » la situation de 1,4 million de Gazaouis vivant sous des tentes et traité de criminels les colons extrémistes de Cisjordanie, tout en excluant un État palestinien à court terme. Ursula von der Leyen s'est dite « prête à relancer » les relations UE-Israël.
+Le sommet du G20 se tient les 14 et 15 décembre au Doral, le golf de Donald Trump à Miami, avec un agenda recentré sur la croissance, la dérégulation et l'énergie ; l'Afrique du Sud en a été désinvitée. Les Européens y ont pointé à l'unisson la responsabilité de Vladimir Poutine dans la guerre, tandis que le président américain a appelé Volodymyr Zelensky à « en faire plus » pour la paix. Invitée pour la première fois, la Pologne fait campagne pour un siège permanent, soutenue par Washington mais bloquée par Moscou, l'adhésion exigeant l'unanimité. Le Royaume-Uni prendra la présidence du G20 le 1er janvier 2027.
 
-[RFI](https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/diplomatie-au-g20-des-festivites-trumpiennes-et-un-donald-trump-a-contre-courant-sur-l-ukraine_295485){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/europe/20261214-sommet-g20-pologne-siege-permanent){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### G20 de Miami : les Européens en spectateurs { #g20-de-miami-les-europeens-en-spectateurs data-fav="2026/12/2026-12-14/#g20-de-miami-les-europeens-en-spectateurs" }
+### Londres attribue au FSB une cyberattaque contre son secteur énergétique { #londres-attribue-au-fsb-une-cyberattaque-contre-son-secteur-energetique data-fav="2026/12/2026-12-15/#londres-attribue-au-fsb-une-cyberattaque-contre-son-secteur-energetique" }
 
-Le sommet du G20 s'ouvre ce 14 décembre à Miami, sur le golf privé de Donald Trump, pour deux jours. Vladimir Poutine doit y participer par visioconférence, alors que Volodymyr Zelensky n'est pas invité et appelle à « ne pas oublier » qui est l'agresseur. Après la défaite républicaine aux élections de mi-mandat, les Européens, incertains des intentions de Washington pour la fin du mandat, prennent contact avec les futurs élus démocrates sans défier ouvertement la Maison-Blanche.
+Le Royaume-Uni accuse le « Centre 16 » du FSB d'avoir mené en juin une cyberattaque contre son secteur énergétique, la première de ce type connue menée par l'État russe contre le pays, et annonce des sanctions contre cette unité. L'impact a été « limité », sans menace sur l'approvisionnement. Londres attribue aussi à cette unité l'attaque de décembre 2025 contre le réseau électrique polonais, qui aurait pu priver 500 000 personnes d'électricité. Le Kremlin dénonce des accusations « infondées ».
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin){ .src target="_blank" rel="noopener" } [cyber](themes/cyber.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cédéao : une brigade antiterroriste d'ici mi-2027 { #cedeao-une-brigade-antiterroriste-dici-mi-2027 data-fav="2026/12/2026-12-14/#cedeao-une-brigade-antiterroriste-dici-mi-2027" }
+### Liban : l'État face à la contestation du Hezbollah { #liban-letat-face-a-la-contestation-du-hezbollah data-fav="2026/12/2026-12-15/#liban-letat-face-a-la-contestation-du-hezbollah" }
 
-Réunis à Abuja pour leur 70e sommet, les chefs d'État ouest-africains ont annoncé le 13 décembre la création d'une brigade antiterroriste dont le siège sera au Nigeria et qui doit être opérationnelle d'ici juillet 2027 ; d'ici là, renseignement partagé et patrouilles frontalières conjointes doivent être renforcés. Le sommet a aussi validé une feuille de route 2027-2030 pour la monnaie unique « eco » et plaidé pour un « nouveau cadre de relations » avec le Mali, le Burkina Faso et le Niger, sortis de l'organisation pour former l'Alliance des États du Sahel.
+Le mouvement de protestation lancé par le Hezbollah s'est poursuivi le 14 décembre avec des routes bloquées à Beyrouth, dans l'est et le sud du pays, et des heurts avec les forces de l'ordre ; 150 membres des forces de sécurité ont été blessés depuis le 1er décembre selon le Premier ministre Nawaf Salam. Le pouvoir renvoie devant la Cour de justice le dossier de 500 kg d'explosifs destinés au Hezbollah saisis en octobre. Mais ses forces manquent d'effectifs, et un recours à la force risquerait de faire éclater l'armée.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261215-liban-face-aux-manifestations-du-hezbollah-les-autorit%C3%A9s-affichent-leur-fermet%C3%A9-mais-disposent-de-moyens-limit%C3%A9s){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Colombie : six militaires tués par des drones piégés { #colombie-six-militaires-tues-par-des-drones-pieges data-fav="2026/12/2026-12-14/#colombie-six-militaires-tues-par-des-drones-pieges" }
+### Le Maroc nomme sa première ambassadrice en Israël { #le-maroc-nomme-sa-premiere-ambassadrice-en-israel data-fav="2026/12/2026-12-15/#le-maroc-nomme-sa-premiere-ambassadrice-en-israel" }
 
-Six soldats colombiens ont été tués dans une nouvelle attaque de drones chargés d'explosifs, un mode opératoire de plus en plus employé par les groupes armés. Le président Abelardo de la Espriella y voit « l'un des plus grands défis pour la sécurité nationale » et promet d'équiper l'État de « toute la technologie nécessaire » pour les contrer. L'attaque survient quelques jours après un attentat visant son hélicoptère.
+Rabat a nommé le 14 décembre Zineb Bentahila, jusque-là numéro deux de l'ambassade marocaine à Washington, ambassadrice auprès d'Israël, une première. La décision applique l'accord de septembre transformant les bureaux de liaison en ambassades, dans le prolongement de la normalisation de 2020 sous égide américaine, qui s'est étendue à la coopération militaire. Une partie de l'opinion marocaine reste mobilisée contre ce rapprochement.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Canada-Inde : un accord de libre-échange pour solder la brouille { #canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille data-fav="2026/12/2026-12-14/#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille" }
+### Un avion espion américain fait demi-tour au large de l'Île-Longue { #un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue data-fav="2026/12/2026-12-15/#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue" }
 
-Ottawa et New Delhi ont signé un accord de libre-échange qualifié d'« historique », censé plus que doubler leurs échanges commerciaux. Il marque la normalisation de relations diplomatiques gravement abîmées en 2023 par l'affaire de l'assassinat d'un militant sikh au Canada, et s'inscrit dans la recherche par le Canada de débouchés alternatifs aux États-Unis.
+Le 12 décembre, un RC-135W Rivet Joint de l'US Air Force, en route vers la base de La Sude (Crète), a fait demi-tour au niveau de l'île de Sein, au large de la presqu'île de Crozon où sont basés les quatre SNLE de la Force océanique stratégique. Après une boucle d'attente à environ 150 km du Finistère, il a contourné la France par le Royaume-Uni et les Pays-Bas pour se poser à Ramstein. Le scénario est cohérent avec un refus de survol faute de clairance diplomatique, sans confirmation officielle.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/14/en-route-vers-la-grece-un-avion-espion-americain-a-du-faire-demi-tour-alors-quil-approchait-la-base-navale-de-lile-longue/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Marine nationale : un navire de mesures acoustiques en location { #marine-nationale-un-navire-de-mesures-acoustiques-en-location data-fav="2026/12/2026-12-14/#marine-nationale-un-navire-de-mesures-acoustiques-en-location" }
+### Drones intercepteurs : huit industriels en compétition pour la DGA { #drones-intercepteurs-huit-industriels-en-competition-pour-la-dga data-fav="2026/12/2026-12-15/#drones-intercepteurs-huit-industriels-en-competition-pour-la-dga" }
 
-Le Service de soutien de la Flotte (SSF) a lancé une demande d'informations pour affréter à temps plein, avec option d'achat, un « navire océanographique silencieux » chargé de mesurer la signature acoustique des bâtiments de la Marine. Cahier des charges : 80 m de long au plus, 12 nœuds sur 5 000 nautiques, 30 jours d'autonomie, 180 jours de mer par an, 20 personnels de l'État à bord et un équipage civil français habilité « Très Secret ». La discrétion acoustique conditionne la survie face aux sous-marins et aux torpilles ainsi que l'efficacité des sonars ; réponses attendues avant le 1er février 2027, procédure possible au premier semestre 2027.
+La DGA a sélectionné huit candidats français et européens (dont Asterodyn, Delair, Drone Volt et CS Group) pour le partenariat d'innovation ELISA, doté de 18,7 millions d'euros, qui vise un drone intercepteur contre les drones d'attaque de type Shahed. Le ministère constate que les moyens antidrones actuels ne répondent que partiellement à la menace, en quantité comme en coût. Les solutions seront départagées par étapes avant une éventuelle commande.
 
-[Zone Militaire](https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Norvège : plusieurs chantiers en lice pour la future flotte standardisée { #norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee data-fav="2026/12/2026-12-14/#norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee" }
+### Saab livre la première vedette CB90 CX, que la France pourrait acheter { #saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter data-fav="2026/12/2026-12-15/#saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter" }
 
-L'agence norvégienne du matériel de défense a reçu plusieurs candidatures, à la clôture du 9 décembre, pour la préqualification du programme de navires océaniques standardisés destinés à la marine et aux garde-côtes. Les dossiers de consultation seront envoyés début 2027. Le programme doit renouveler la structure de la flotte norvégienne, au cœur de la surveillance de l'Atlantique Nord et de l'Arctique face à la Russie.
+Saab a remis le 11 décembre à la Suède la première des 36 vedettes CB90 CX, version agrandie (18 m) et optionnellement dronisée de la célèbre vedette d'assaut, déclinable en surveillance, lutte antisurface ou défense aérienne. Elle équipera le bataillon amphibie suédois après essais. Selon des documents budgétaires suédois, la France pourrait acquérir jusqu'à vingt CB90 pour la Marine nationale, par une procédure de gré à gré via l'agence d'armement suédoise.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### DGA : des piles thermiques pour les drones intercepteurs { #dga-des-piles-thermiques-pour-les-drones-intercepteurs data-fav="2026/12/2026-12-14/#dga-des-piles-thermiques-pour-les-drones-intercepteurs" }
+### L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe dans le Pacifique { #luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique data-fav="2026/12/2026-12-15/#luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique" }
 
-La DGA a fait voler à Bourges POWER, un démonstrateur de drone conçu en trois mois par le centre expert drones tactiques et alimenté par des piles thermiques d'ASB (Aérospatiale Batteries). Activée par la chaleur, cette source d'énergie à usage unique se stocke une quinzaine d'années sans se décharger, résiste au grand froid et évite les contraintes de transport aérien des batteries lithium-ion. La DGA la juge « prometteuse » pour les drones d'interception, qui exigent une forte puissance spécifique.
+Le destroyer furtif USS Zumwalt (16 000 t) a franchi le canal de Panama après trois ans de modernisation à Ingalls. Ses canons de 155 mm AGS, jugés trop coûteux à l'usage, ont été remplacés par de gros tubes de lancement pour le missile hypersonique Conventional Prompt Strike, faisant de lui le premier navire de surface américain doté de cette arme. Les trois Zumwalt devraient être basés à Hawaï.
 
-[Zone Militaire](https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ukraine : la défense aérienne distancée par l'innovation russe { #ukraine-la-defense-aerienne-distancee-par-linnovation-russe data-fav="2026/12/2026-12-14/#ukraine-la-defense-aerienne-distancee-par-linnovation-russe" }
+### Le HMS Queen Elizabeth se prépare à reprendre la tête du groupe aéronaval britannique { #le-hms-queen-elizabeth-se-prepare-a-reprendre-la-tete-du-groupe-aeronaval-britannique data-fav="2026/12/2026-12-15/#le-hms-queen-elizabeth-se-prepare-a-reprendre-la-tete-du-groupe-aeronaval-britannique" }
 
-Missiles balistiques en salves, drones à réaction, intégration de l'intelligence artificielle : dans les airs, la Russie fait évoluer ses moyens d'attaque bien plus vite que sur le front terrestre, et la défense antiaérienne ukrainienne peine à suivre ce cycle d'adaptation très court entre le glaive et le bouclier.
+Le porte-avions britannique est rentré à Portsmouth après trois mois d'entraînement, sa première sortie prolongée depuis un arrêt technique entamé fin 2024. Il doit succéder fin 2027 au HMS Prince of Wales comme navire amiral du groupe aéronaval, la Royal Navy alternant ses deux porte-avions entre disponibilité et maintenance.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Obus d'artillerie : l'Arabie saoudite assèche le marché { #obus-dartillerie-larabie-saoudite-asseche-le-marche data-fav="2026/12/2026-12-14/#obus-dartillerie-larabie-saoudite-asseche-le-marche" }
-
-Selon le patron de l'industriel Ukrainian Armor, l'Arabie saoudite, engagée avec ses alliés yéménites contre les Houthis, achète massivement des munitions d'artillerie aux normes soviétiques comme OTAN, au détriment de l'Ukraine. Les acheteurs du Golfe, sans contrainte budgétaire, orientent aussi la production (obus de portée standard plutôt que longue portée). Kiev est d'autant plus exposé que l'administration Trump n'a pas prolongé les livraisons de millions d'obus de l'ère Biden.
-
-[The War Zone](https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ Selon le patron de l'industriel Ukrainian Armor, l'Arabie saoudite, engagée ave
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe
+    - G20 de Miami : les Européens en spectateurs
+    - Cédéao : une brigade antiterroriste d'ici mi-2027
+    - *et 7 autres…*
 
 - [**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -174,16 +170,9 @@ Selon le patron de l'industriel Ukrainian Armor, l'Arabie saoudite, engagée ave
     - Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide
     - *et 7 autres…*
 
-- [**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Allemagne : l'AfD aux portes du pouvoir en Saxe-Anhalt
-    - Israël : Eisenkot négocie son gouvernement minoritaire
-    - Iran / États-Unis : au Forum de Doha, une médiation dans l'impasse
-    - *et 7 autres…*
-
 </div>
 
-[Les 32 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 33 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

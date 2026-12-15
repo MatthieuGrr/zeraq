@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-50 actus sur ce thème · [tous les thèmes](../tags.md)
+52 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine](../2026/12/2026-12-15.md#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine) <span class="carte-meta">15 déc.</span>
+- [Un avion espion américain fait demi-tour au large de l'Île-Longue](../2026/12/2026-12-15.md#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue) <span class="carte-meta">15 déc.</span>
 - [G20 de Miami : les Européens en spectateurs](../2026/12/2026-12-14.md#g20-de-miami-les-europeens-en-spectateurs) <span class="carte-meta">14 déc.</span>
 - [Canada-Inde : un accord de libre-échange pour solder la brouille](../2026/12/2026-12-14.md#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille) <span class="carte-meta">14 déc.</span>
 - [Sommet de la Cédéao à Abuja](../2026/12/2026-12-13.md#sommet-de-la-cedeao-a-abuja) <span class="carte-meta">13 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Moyen-Orient
 
-47 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : l'État face à la contestation du Hezbollah](../2026/12/2026-12-15.md#liban-letat-face-a-la-contestation-du-hezbollah) <span class="carte-meta">15 déc.</span>
+- [Le Maroc nomme sa première ambassadrice en Israël](../2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>
 - [Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe](../2026/12/2026-12-14.md#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope) <span class="carte-meta">14 déc.</span>
 - [Obus d'artillerie : l'Arabie saoudite assèche le marché](../2026/12/2026-12-14.md#obus-dartillerie-larabie-saoudite-asseche-le-marche) <span class="carte-meta">14 déc.</span>
 - [Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU](../2026/12/2026-12-12.md#soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu) <span class="carte-meta">12 déc.</span>

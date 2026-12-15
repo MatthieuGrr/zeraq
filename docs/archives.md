@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-32 veilles et 298 actus, de la plus récente à la plus ancienne.
+33 veilles et 307 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">9 actus</span>  
+G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine · Londres attribue au FSB une cyberattaque contre son secteur… · Liban : l'État face à la contestation du Hezbollah · Le Maroc nomme sa première ambassadrice en Israël · Un avion espion américain fait demi-tour au large de l'Île-Longue · Drones intercepteurs : huit industriels en compétition pour la DGA · Saab livre la première vedette CB90 CX, que la France pourrait acheter · L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe… · Le HMS Queen Elizabeth se prépare à reprendre la tête du groupe…
 
 [**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">10 actus</span>  
 Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue… · G20 de Miami : les Européens en spectateurs · Cédéao : une brigade antiterroriste d'ici mi-2027 · Colombie : six militaires tués par des drones piégés · Canada-Inde : un accord de libre-échange pour solder la brouille · Marine nationale : un navire de mesures acoustiques en location · Norvège : plusieurs chantiers en lice pour la future flotte… · DGA : des piles thermiques pour les drones intercepteurs · Ukraine : la défense aérienne distancée par l'innovation russe · Obus d'artillerie : l'Arabie saoudite assèche le marché

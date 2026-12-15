@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-46 actus sur ce thème · [tous les thèmes](../tags.md)
+47 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Le Maroc nomme sa première ambassadrice en Israël](../2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>
 - [Cédéao : une brigade antiterroriste d'ici mi-2027](../2026/12/2026-12-14.md#cedeao-une-brigade-antiterroriste-dici-mi-2027) <span class="carte-meta">14 déc.</span>
 - [Sommet de la Cédéao à Abuja](../2026/12/2026-12-13.md#sommet-de-la-cedeao-a-abuja) <span class="carte-meta">13 déc.</span>
 - [Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi](../2026/12/2026-12-12.md#est-de-la-rdc-156-000-deplaces-dans-la-plaine-de-la-ruzizi) <span class="carte-meta">12 déc.</span>

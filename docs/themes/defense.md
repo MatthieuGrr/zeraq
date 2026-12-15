@@ -8,12 +8,16 @@ search:
 
 # défense
 
-123 actus sur ce thème · [tous les thèmes](../tags.md)
+127 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : l'État face à la contestation du Hezbollah](../2026/12/2026-12-15.md#liban-letat-face-a-la-contestation-du-hezbollah) <span class="carte-meta">15 déc.</span>
+- [Drones intercepteurs : huit industriels en compétition pour la DGA](../2026/12/2026-12-15.md#drones-intercepteurs-huit-industriels-en-competition-pour-la-dga) <span class="carte-meta">15 déc.</span>
+- [Saab livre la première vedette CB90 CX, que la France pourrait acheter](../2026/12/2026-12-15.md#saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter) <span class="carte-meta">15 déc.</span>
+- [L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe dans le Pacifique](../2026/12/2026-12-15.md#luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique) <span class="carte-meta">15 déc.</span>
 - [Colombie : six militaires tués par des drones piégés](../2026/12/2026-12-14.md#colombie-six-militaires-tues-par-des-drones-pieges) <span class="carte-meta">14 déc.</span>
 - [Norvège : plusieurs chantiers en lice pour la future flotte standardisée](../2026/12/2026-12-14.md#norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee) <span class="carte-meta">14 déc.</span>
 - [DGA : des piles thermiques pour les drones intercepteurs](../2026/12/2026-12-14.md#dga-des-piles-thermiques-pour-les-drones-intercepteurs) <span class="carte-meta">14 déc.</span>

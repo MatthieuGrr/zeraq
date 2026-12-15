@@ -8,12 +8,16 @@ search:
 
 # marine
 
-112 actus sur ce thème · [tous les thèmes](../tags.md)
+116 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un avion espion américain fait demi-tour au large de l'Île-Longue](../2026/12/2026-12-15.md#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue) <span class="carte-meta">15 déc.</span>
+- [Saab livre la première vedette CB90 CX, que la France pourrait acheter](../2026/12/2026-12-15.md#saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter) <span class="carte-meta">15 déc.</span>
+- [L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe dans le Pacifique](../2026/12/2026-12-15.md#luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique) <span class="carte-meta">15 déc.</span>
+- [Le HMS Queen Elizabeth se prépare à reprendre la tête du groupe aéronaval britannique](../2026/12/2026-12-15.md#le-hms-queen-elizabeth-se-prepare-a-reprendre-la-tete-du-groupe-aeronaval-britannique) <span class="carte-meta">15 déc.</span>
 - [Marine nationale : un navire de mesures acoustiques en location](../2026/12/2026-12-14.md#marine-nationale-un-navire-de-mesures-acoustiques-en-location) <span class="carte-meta">14 déc.</span>
 - [Norvège : plusieurs chantiers en lice pour la future flotte standardisée](../2026/12/2026-12-14.md#norvege-plusieurs-chantiers-en-lice-pour-la-future-flotte-standardisee) <span class="carte-meta">14 déc.</span>
 - [Marine nationale : création de la Flottille 41F, dédiée aux drones aériens](../2026/12/2026-12-13.md#marine-nationale-creation-de-la-flottille-41f-dediee-aux-drones-aeriens) <span class="carte-meta">13 déc.</span>
