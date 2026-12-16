@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-33 actus sur ce thème · [tous les thèmes](../tags.md)
+34 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain](../2026/12/2026-12-16.md#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain) <span class="carte-meta">16 déc.</span>
 - [Canada-Inde : un accord de libre-échange pour solder la brouille](../2026/12/2026-12-14.md#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille) <span class="carte-meta">14 déc.</span>
 - [Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N](../2026/12/2026-12-10.md#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n) <span class="carte-meta">10 déc.</span>
 - [Afghanistan-Pakistan : frappes et représailles](../2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>

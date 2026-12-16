@@ -8,12 +8,17 @@ search:
 
 # défense
 
-127 actus sur ce thème · [tous les thèmes](../tags.md)
+132 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès](../2026/12/2026-12-16.md#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres) <span class="carte-meta">16 déc.</span>
+- [Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions](../2026/12/2026-12-16.md#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions) <span class="carte-meta">16 déc.</span>
+- [AUKUS : Rolls-Royce investit 600 millions de livres dans ses réacteurs de sous-marins](../2026/12/2026-12-16.md#aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins) <span class="carte-meta">16 déc.</span>
+- [L'Espagne finance seule le missile de croisière sous-marin NSM-SL de Kongsberg](../2026/12/2026-12-16.md#lespagne-finance-seule-le-missile-de-croisiere-sous-marin-nsm-sl-de-kongsberg) <span class="carte-meta">16 déc.</span>
+- [Défense aérienne : nouvelle commande groupée de missiles Patriot GEM-T via l'OTAN](../2026/12/2026-12-16.md#defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan) <span class="carte-meta">16 déc.</span>
 - [Liban : l'État face à la contestation du Hezbollah](../2026/12/2026-12-15.md#liban-letat-face-a-la-contestation-du-hezbollah) <span class="carte-meta">15 déc.</span>
 - [Drones intercepteurs : huit industriels en compétition pour la DGA](../2026/12/2026-12-15.md#drones-intercepteurs-huit-industriels-en-competition-pour-la-dga) <span class="carte-meta">15 déc.</span>
 - [Saab livre la première vedette CB90 CX, que la France pourrait acheter](../2026/12/2026-12-15.md#saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter) <span class="carte-meta">15 déc.</span>

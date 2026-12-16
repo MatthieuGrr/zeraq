@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-52 actus sur ce thème · [tous les thèmes](../tags.md)
+54 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](../2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>
+- [Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès](../2026/12/2026-12-16.md#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres) <span class="carte-meta">16 déc.</span>
 - [G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine](../2026/12/2026-12-15.md#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine) <span class="carte-meta">15 déc.</span>
 - [Un avion espion américain fait demi-tour au large de l'Île-Longue](../2026/12/2026-12-15.md#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue) <span class="carte-meta">15 déc.</span>
 - [G20 de Miami : les Européens en spectateurs](../2026/12/2026-12-14.md#g20-de-miami-les-europeens-en-spectateurs) <span class="carte-meta">14 déc.</span>

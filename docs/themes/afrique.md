@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-47 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria](../2026/12/2026-12-16.md#niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria) <span class="carte-meta">16 déc.</span>
+- [RDC : des médiations discrètes pour préparer un dialogue national](../2026/12/2026-12-16.md#rdc-des-mediations-discretes-pour-preparer-un-dialogue-national) <span class="carte-meta">16 déc.</span>
 - [Le Maroc nomme sa première ambassadrice en Israël](../2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>
 - [Cédéao : une brigade antiterroriste d'ici mi-2027](../2026/12/2026-12-14.md#cedeao-une-brigade-antiterroriste-dici-mi-2027) <span class="carte-meta">14 déc.</span>
 - [Sommet de la Cédéao à Abuja](../2026/12/2026-12-13.md#sommet-de-la-cedeao-a-abuja) <span class="carte-meta">13 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # industrie
 
-16 actus sur ce thème · [tous les thèmes](../tags.md)
+17 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Défense aérienne : nouvelle commande groupée de missiles Patriot GEM-T via l'OTAN](../2026/12/2026-12-16.md#defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan) <span class="carte-meta">16 déc.</span>
 - [Drones intercepteurs : huit industriels en compétition pour la DGA](../2026/12/2026-12-15.md#drones-intercepteurs-huit-industriels-en-competition-pour-la-dga) <span class="carte-meta">15 déc.</span>
 - [Naval Group propose une FDI à la Belgique pour 2030](../2026/12/2026-12-12.md#naval-group-propose-une-fdi-a-la-belgique-pour-2030) <span class="carte-meta">12 déc.</span>
 - [Frappe longue portée : MBDA et Safran s'allient au coréen Hanwha](../2026/12/2026-12-09.md#frappe-longue-portee-mbda-et-safran-sallient-au-coreen-hanwha) <span class="carte-meta">9 déc.</span>

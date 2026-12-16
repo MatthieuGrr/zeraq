@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-33 veilles et 307 actus, de la plus récente à la plus ancienne.
+34 veilles et 316 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">9 actus</span>  
+G20 de Miami : les Européens répliquent à Poutine, Trump engrange… · Cuba : Washington pourrait tenter une opération avant l'arrivée du… · Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés… · RDC : des médiations discrètes pour préparer un dialogue national · Royaume-Uni : un rapport parlementaire dresse un constat sévère des… · Mer de Chine méridionale : exercice Sama Sama sans navire de combat… · AUKUS : Rolls-Royce investit 600 millions de livres dans ses… · L'Espagne finance seule le missile de croisière sous-marin NSM-SL de… · Défense aérienne : nouvelle commande groupée de missiles Patriot…
 
 [**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">9 actus</span>  
 G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine · Londres attribue au FSB une cyberattaque contre son secteur… · Liban : l'État face à la contestation du Hezbollah · Le Maroc nomme sa première ambassadrice en Israël · Un avion espion américain fait demi-tour au large de l'Île-Longue · Drones intercepteurs : huit industriels en compétition pour la DGA · Saab livre la première vedette CB90 CX, que la France pourrait acheter · L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe… · Le HMS Queen Elizabeth se prépare à reprendre la tête du groupe…

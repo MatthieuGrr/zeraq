@@ -8,12 +8,16 @@ search:
 
 # marine
 
-116 actus sur ce thème · [tous les thèmes](../tags.md)
+120 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions](../2026/12/2026-12-16.md#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions) <span class="carte-meta">16 déc.</span>
+- [Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain](../2026/12/2026-12-16.md#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain) <span class="carte-meta">16 déc.</span>
+- [AUKUS : Rolls-Royce investit 600 millions de livres dans ses réacteurs de sous-marins](../2026/12/2026-12-16.md#aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins) <span class="carte-meta">16 déc.</span>
+- [L'Espagne finance seule le missile de croisière sous-marin NSM-SL de Kongsberg](../2026/12/2026-12-16.md#lespagne-finance-seule-le-missile-de-croisiere-sous-marin-nsm-sl-de-kongsberg) <span class="carte-meta">16 déc.</span>
 - [Un avion espion américain fait demi-tour au large de l'Île-Longue](../2026/12/2026-12-15.md#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue) <span class="carte-meta">15 déc.</span>
 - [Saab livre la première vedette CB90 CX, que la France pourrait acheter](../2026/12/2026-12-15.md#saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter) <span class="carte-meta">15 déc.</span>
 - [L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe dans le Pacifique](../2026/12/2026-12-15.md#luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique) <span class="carte-meta">15 déc.</span>

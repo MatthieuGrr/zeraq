@@ -15,111 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-15.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-16.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 15 décembre 2026](2026/12/2026-12-15.md) { .jour }
+## [Mercredi 16 décembre 2026](2026/12/2026-12-16.md) { .jour }
 
-**9 actus** · 4 min de lecture
+**9 actus** · 5 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine { #g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine data-fav="2026/12/2026-12-15/#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine" }
+### G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux { #g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux data-fav="2026/12/2026-12-16/#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux" }
 
-Le sommet du G20 se tient les 14 et 15 décembre au Doral, le golf de Donald Trump à Miami, avec un agenda recentré sur la croissance, la dérégulation et l'énergie ; l'Afrique du Sud en a été désinvitée. Les Européens y ont pointé à l'unisson la responsabilité de Vladimir Poutine dans la guerre, tandis que le président américain a appelé Volodymyr Zelensky à « en faire plus » pour la paix. Invitée pour la première fois, la Pologne fait campagne pour un siège permanent, soutenue par Washington mais bloquée par Moscou, l'adhésion exigeant l'unanimité. Le Royaume-Uni prendra la présidence du G20 le 1er janvier 2027.
+Invité par Donald Trump, Vladimir Poutine s'est exprimé le 14 décembre en visioconférence devant le G20, pour la première fois depuis deux ans, récusant le terme d'invasion illégale de l'Ukraine et contestant la légitimité de Volodymyr Zelensky, non convié. Plutôt que de quitter la salle, les dirigeants européens lui ont répondu point par point, à commencer par Giorgia Meloni qui l'a invité à « se présenter enfin à la table des négociations ». Donald Trump a mis en avant trois trêves temporaires (Noël, Nouvel An, Noël orthodoxe) acceptées par Moscou et Kiev, ainsi qu'un accord avec l'Inde (500 milliards de dollars d'achats américains sur cinq ans) et une déclaration commerciale avec le Vietnam. Xi Jinping s'est posé en défenseur du libre-échange et a mis en garde l'UE contre toute « dé-sinisation » de son économie, alors que la trêve commerciale sino-américaine expire le mois prochain.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/){ .src target="_blank" rel="noopener" } [Courrier international](https://www.courrierinternational.com/article/diplomatie-au-g20-des-festivites-trumpiennes-et-un-donald-trump-a-contre-courant-sur-l-ukraine_295485){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/europe/20261214-sommet-g20-pologne-siege-permanent){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Londres attribue au FSB une cyberattaque contre son secteur énergétique { #londres-attribue-au-fsb-une-cyberattaque-contre-son-secteur-energetique data-fav="2026/12/2026-12-15/#londres-attribue-au-fsb-une-cyberattaque-contre-son-secteur-energetique" }
+### Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès { #cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres data-fav="2026/12/2026-12-16/#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres" }
 
-Le Royaume-Uni accuse le « Centre 16 » du FSB d'avoir mené en juin une cyberattaque contre son secteur énergétique, la première de ce type connue menée par l'État russe contre le pays, et annonce des sanctions contre cette unité. L'impact a été « limité », sans menace sur l'approvisionnement. Londres attribue aussi à cette unité l'attaque de décembre 2025 contre le réseau électrique polonais, qui aurait pu priver 500 000 personnes d'électricité. Le Kremlin dénonce des accusations « infondées ».
+Selon plusieurs sources citées par Le Grand Continent, Donald Trump pourrait donner d'ici la fin de l'année son feu vert à une opération militaire visant un changement de régime à Cuba, avant l'entrée en fonction le 3 janvier d'un Congrès à majorité démocrate susceptible de restreindre l'usage de la force. La capture de Nicolás Maduro, le 3 janvier 2026, devait provoquer un effet domino à La Havane ; un an plus tard, malgré l'arrêt des livraisons de pétrole vénézuélien, les négociations sont au point mort depuis l'inculpation de Raúl Castro en mai. Les dirigeants cubains jugent la menace peu crédible, Washington étant enlisé depuis plus de neuf mois dans la guerre avec l'Iran ; Donald Trump a lui-même minimisé l'hypothèse le 12 décembre.
 
-[RFI](https://www.rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin){ .src target="_blank" rel="noopener" } [cyber](themes/cyber.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban : l'État face à la contestation du Hezbollah { #liban-letat-face-a-la-contestation-du-hezbollah data-fav="2026/12/2026-12-15/#liban-letat-face-a-la-contestation-du-hezbollah" }
+### Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria { #niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria data-fav="2026/12/2026-12-16/#niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria" }
 
-Le mouvement de protestation lancé par le Hezbollah s'est poursuivi le 14 décembre avec des routes bloquées à Beyrouth, dans l'est et le sud du pays, et des heurts avec les forces de l'ordre ; 150 membres des forces de sécurité ont été blessés depuis le 1er décembre selon le Premier ministre Nawaf Salam. Le pouvoir renvoie devant la Cour de justice le dossier de 500 kg d'explosifs destinés au Hezbollah saisis en octobre. Mais ses forces manquent d'effectifs, et un recours à la force risquerait de faire éclater l'armée.
+Les autorités de Niamey ont confisqué les papiers d'identité de la communauté arabe Mahamid, éleveurs de chameaux installés depuis les années 1970 dans la région de Diffa, et leur ont ordonné de quitter le pays avant le 31 décembre. Le régime les accuse de fournir armes, carburant et soutien logistique aux groupes jihadistes, notamment Boko Haram, ce que la communauté conteste. Plus de 13 000 Mahamid ont trouvé refuge dans l'État de Yobe, au Nigeria, et un millier au Tchad ; la Commission africaine des droits de l'homme alerte sur un risque d'apatridie.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261215-liban-face-aux-manifestations-du-hezbollah-les-autorit%C3%A9s-affichent-leur-fermet%C3%A9-mais-disposent-de-moyens-limit%C3%A9s){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261215-au-niger-la-communaut%C3%A9-mahamid-dans-le-collimateur-de-niamey-cherche-l-exil-dans-les-pays-voisins){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le Maroc nomme sa première ambassadrice en Israël { #le-maroc-nomme-sa-premiere-ambassadrice-en-israel data-fav="2026/12/2026-12-15/#le-maroc-nomme-sa-premiere-ambassadrice-en-israel" }
+### RDC : des médiations discrètes pour préparer un dialogue national { #rdc-des-mediations-discretes-pour-preparer-un-dialogue-national data-fav="2026/12/2026-12-16/#rdc-des-mediations-discretes-pour-preparer-un-dialogue-national" }
 
-Rabat a nommé le 14 décembre Zineb Bentahila, jusque-là numéro deux de l'ambassade marocaine à Washington, ambassadrice auprès d'Israël, une première. La décision applique l'accord de septembre transformant les bureaux de liaison en ambassades, dans le prolongement de la normalisation de 2020 sous égide américaine, qui s'est étendue à la coopération militaire. Une partie de l'opinion marocaine reste mobilisée contre ce rapprochement.
+Dans son discours à la nation du 14 décembre, Félix Tshisekedi a réaffirmé sa volonté d'organiser un dialogue national tout en excluant tout partage du pouvoir, un format contesté par une partie de l'opposition. Après une rencontre entre majorité, opposition et société civile organisée à Saly (Sénégal) par l'institut congolais Ebuteli et Chatham House, une autre initiative est prévue cette semaine en Afrique du Sud, avec l'idée de rapprocher les camps de Félix Tshisekedi et de Joseph Kabila. Ces démarches interviennent alors que l'est du pays reste en guerre.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261216-du-s%C3%A9n%C3%A9gal-%C3%A0-l-afrique-du-sud-les-d%C3%A9marches-se-multiplient-pour-tenter-de-faciliter-le-dialogue-politique-en-rdc){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Un avion espion américain fait demi-tour au large de l'Île-Longue { #un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue data-fav="2026/12/2026-12-15/#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue" }
+### Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions { #royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions data-fav="2026/12/2026-12-16/#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions" }
 
-Le 12 décembre, un RC-135W Rivet Joint de l'US Air Force, en route vers la base de La Sude (Crète), a fait demi-tour au niveau de l'île de Sein, au large de la presqu'île de Crozon où sont basés les quatre SNLE de la Force océanique stratégique. Après une boucle d'attente à environ 150 km du Finistère, il a contourné la France par le Royaume-Uni et les Pays-Bas pour se poser à Ramstein. Le scénario est cohérent avec un refus de survol faute de clairance diplomatique, sans confirmation officielle.
+Un rapport parlementaire transpartisan publié le 14 décembre estime que les forces britanniques ne peuvent pas soutenir un engagement majeur : la Royal Navy ne compte plus que onze navires de premier rang (une quarantaine dans les années 1980), la Royal Fleet Auxiliary six bâtiments de soutien, et l'indisponibilité des sous-marins oblige à recourir aux Américains pour pister les sous-marins russes dans l'Atlantique. Environ 250 pétroliers de la « flotte fantôme » russe auraient franchi la Manche sans être inquiétés, et la RAF ne tiendrait que quelques semaines la supériorité aérienne au-dessus de la mer du Nord faute de missiles. Faute d'escortes suffisantes, le rapport demande de vérifier si le rôle des deux porte-avions de classe Queen Elizabeth reste compatible avec les autres engagements, et d'y renoncer sinon.
 
-[Zone Militaire](https://www.opex360.com/2026/12/14/en-route-vers-la-grece-un-avion-espion-americain-a-du-faire-demi-tour-alors-quil-approchait-la-base-navale-de-lile-longue/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/15/un-rapport-parlementaire-sinterroge-sur-lutilite-des-deux-porte-avions-de-la-royal-navy/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Drones intercepteurs : huit industriels en compétition pour la DGA { #drones-intercepteurs-huit-industriels-en-competition-pour-la-dga data-fav="2026/12/2026-12-15/#drones-intercepteurs-huit-industriels-en-competition-pour-la-dga" }
+### Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain { #mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain data-fav="2026/12/2026-12-16/#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain" }
 
-La DGA a sélectionné huit candidats français et européens (dont Asterodyn, Delair, Drone Volt et CS Group) pour le partenariat d'innovation ELISA, doté de 18,7 millions d'euros, qui vise un drone intercepteur contre les drones d'attaque de type Shahed. Le ministère constate que les moyens antidrones actuels ne répondent que partiellement à la menace, en quantité comme en coût. Les solutions seront départagées par étapes avant une éventuelle commande.
+L'exercice naval Sama Sama, organisé du 30 novembre au 11 décembre à Subic Bay et au large de Luçon, a réuni les Philippines, les États-Unis, le Japon, le Canada, le Royaume-Uni et la France. Fait notable, la marine américaine n'y a engagé aucun bâtiment de surface de combat, seulement un chasseur de mines basé au Japon, deux garde-côtes et un P-8A Poseidon ; le bâtiment le plus puissant était le destroyer japonais JS Takanami. Le programme, centré sur la sûreté maritime et la logistique, contraste avec les exercices de haute intensité (défense aérienne, lutte anti-sous-marine) menés près des Spratleys les deux années précédentes, tandis que Manille mettait en avant sa première frégate moderne, la BRP Jose Rizal.
 
-[Zone Militaire](https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Saab livre la première vedette CB90 CX, que la France pourrait acheter { #saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter data-fav="2026/12/2026-12-15/#saab-livre-la-premiere-vedette-cb90-cx-que-la-france-pourrait-acheter" }
+### AUKUS : Rolls-Royce investit 600 millions de livres dans ses réacteurs de sous-marins { #aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins data-fav="2026/12/2026-12-16/#aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins" }
 
-Saab a remis le 11 décembre à la Suède la première des 36 vedettes CB90 CX, version agrandie (18 m) et optionnellement dronisée de la célèbre vedette d'assaut, déclinable en surveillance, lutte antisurface ou défense aérienne. Elle équipera le bataillon amphibie suédois après essais. Selon des documents budgétaires suédois, la France pourrait acquérir jusqu'à vingt CB90 pour la Marine nationale, par une procédure de gré à gré via l'agence d'armement suédoise.
+Rolls-Royce Submarines a signé un contrat de 600 millions de livres avec le ministère britannique de la Défense pour poursuivre l'agrandissement de son site de Raynesway, à Derby, où sont conçus et fabriqués les réacteurs de tous les sous-marins de la Royal Navy. Cette tranche porte sur la zone de production des cœurs nucléaires, dans le cadre d'un projet visant à doubler la taille du site. Les nouveaux cœurs équiperont les sous-marins Dreadnought et les futurs SSN-AUKUS britanniques et australiens, faisant de l'usine un maillon central du partenariat AUKUS.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'USS Zumwalt, premier navire armé de missiles hypersoniques, passe dans le Pacifique { #luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique data-fav="2026/12/2026-12-15/#luss-zumwalt-premier-navire-arme-de-missiles-hypersoniques-passe-dans-le-pacifique" }
+### L'Espagne finance seule le missile de croisière sous-marin NSM-SL de Kongsberg { #lespagne-finance-seule-le-missile-de-croisiere-sous-marin-nsm-sl-de-kongsberg data-fav="2026/12/2026-12-16/#lespagne-finance-seule-le-missile-de-croisiere-sous-marin-nsm-sl-de-kongsberg" }
 
-Le destroyer furtif USS Zumwalt (16 000 t) a franchi le canal de Panama après trois ans de modernisation à Ingalls. Ses canons de 155 mm AGS, jugés trop coûteux à l'usage, ont été remplacés par de gros tubes de lancement pour le missile hypersonique Conventional Prompt Strike, faisant de lui le premier navire de surface américain doté de cette arme. Les trois Zumwalt devraient être basés à Hawaï.
+Selon une lettre du ministère néerlandais de la Défense au Parlement, Madrid a renoncé à la coopération multinationale prévue et financera seule le développement du missile de croisière lancé par sous-marin NSM-SL (ex-JSM-SL), dérivé des missiles NSM et JSM de Kongsberg et capable de frapper des cibles terrestres comme des navires. L'Espagne invoque la maîtrise des risques pour une mise en service en 2031 sur ses sous-marins S-80 ; Northrop Grumman est chargé du conteneur de lancement sous-marin. Les Pays-Bas comptent toujours l'intégrer à leurs futurs sous-marins de classe Orka, et l'Allemagne l'étudie pour doter ses sous-marins d'une capacité de frappe.
 
-[USNI News](https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le HMS Queen Elizabeth se prépare à reprendre la tête du groupe aéronaval britannique { #le-hms-queen-elizabeth-se-prepare-a-reprendre-la-tete-du-groupe-aeronaval-britannique data-fav="2026/12/2026-12-15/#le-hms-queen-elizabeth-se-prepare-a-reprendre-la-tete-du-groupe-aeronaval-britannique" }
+### Défense aérienne : nouvelle commande groupée de missiles Patriot GEM-T via l'OTAN { #defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan data-fav="2026/12/2026-12-16/#defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan" }
 
-Le porte-avions britannique est rentré à Portsmouth après trois mois d'entraînement, sa première sortie prolongée depuis un arrêt technique entamé fin 2024. Il doit succéder fin 2027 au HMS Prince of Wales comme navire amiral du groupe aéronaval, la Royal Navy alternant ses deux porte-avions entre disponibilité et maintenance.
+L'agence de soutien et d'acquisition de l'OTAN (NSPA) a notifié à COMLOG, coentreprise de MBDA Deutschland et de l'américain RTX, une commande de 2,42 milliards d'euros de missiles intercepteurs GEM-T (environ 400 exemplaires) pour l'Allemagne, les Pays-Bas, l'Espagne et la Suède. Elle fait suite à une première commande groupée de janvier 2024, portant sur jusqu'à 1 000 missiles pour 5 milliards d'euros, avec une production localisée à Schrobenhausen, en Bavière. Pour Opex360, ce choix rend peu probable une coproduction franco-allemande du SAMP/T NG proposée par Emmanuel Macron.
 
-[USNI News](https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +127,13 @@ Le porte-avions britannique est rentré à Portsmouth après trois mois d'entra�
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine
+    - Londres attribue au FSB une cyberattaque contre son secteur énergétique
+    - Liban : l'État face à la contestation du Hezbollah
+    - *et 6 autres…*
 
 - [**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -163,16 +170,9 @@ Le porte-avions britannique est rentré à Portsmouth après trois mois d'entra�
     - Kaliningrad, abcès de fixation entre Moscou et l'Europe
     - *et 6 autres…*
 
-- [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Yémen : les houthistes frappent le cœur de Riyad
-    - Afghanistan-Pakistan : frappes et représailles
-    - Ukraine : Zelensky écarté du G20 de Miami, Washington menace l'aide
-    - *et 7 autres…*
-
 </div>
 
-[Les 33 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 34 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).
