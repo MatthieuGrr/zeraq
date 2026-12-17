@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-49 actus sur ce thème · [tous les thèmes](../tags.md)
+51 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](../2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>
+- [Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer](../2026/12/2026-12-17.md#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer) <span class="carte-meta">17 déc.</span>
 - [Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria](../2026/12/2026-12-16.md#niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria) <span class="carte-meta">16 déc.</span>
 - [RDC : des médiations discrètes pour préparer un dialogue national](../2026/12/2026-12-16.md#rdc-des-mediations-discretes-pour-preparer-un-dialogue-national) <span class="carte-meta">16 déc.</span>
 - [Le Maroc nomme sa première ambassadrice en Israël](../2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>

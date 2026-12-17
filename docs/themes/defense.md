@@ -8,12 +8,13 @@ search:
 
 # défense
 
-132 actus sur ce thème · [tous les thèmes](../tags.md)
+133 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [États-Unis : premier tir du missile antinavire PrSM Increment 4](../2026/12/2026-12-17.md#etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4) <span class="carte-meta">17 déc.</span>
 - [Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès](../2026/12/2026-12-16.md#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres) <span class="carte-meta">16 déc.</span>
 - [Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions](../2026/12/2026-12-16.md#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions) <span class="carte-meta">16 déc.</span>
 - [AUKUS : Rolls-Royce investit 600 millions de livres dans ses réacteurs de sous-marins](../2026/12/2026-12-16.md#aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins) <span class="carte-meta">16 déc.</span>

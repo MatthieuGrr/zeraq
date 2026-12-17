@@ -8,9 +8,13 @@ search:
 
 # géopolitique
 
-2 actus sur ce thème · [tous les thèmes](../tags.md)
+3 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [ONU : toujours pas de successeur à António Guterres](../2026/12/2026-12-17.md#onu-toujours-pas-de-successeur-a-antonio-guterres) <span class="carte-meta">17 déc.</span>
 
 ## Novembre 2026
 

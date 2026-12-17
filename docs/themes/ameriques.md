@@ -8,12 +8,13 @@ search:
 
 # Amériques
 
-54 actus sur ce thème · [tous les thèmes](../tags.md)
+55 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Le Brésil arme l'ex-HMS Bulwark](../2026/12/2026-12-17.md#le-bresil-arme-lex-hms-bulwark) <span class="carte-meta">17 déc.</span>
 - [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](../2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>
 - [Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès](../2026/12/2026-12-16.md#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres) <span class="carte-meta">16 déc.</span>
 - [G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine](../2026/12/2026-12-15.md#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine) <span class="carte-meta">15 déc.</span>

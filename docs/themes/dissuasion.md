@@ -8,12 +8,13 @@ search:
 
 # dissuasion
 
-9 actus sur ce thème · [tous les thèmes](../tags.md)
+10 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker](../2026/12/2026-12-17.md#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker) <span class="carte-meta">17 déc.</span>
 - [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](../2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
 - [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](../2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
 - [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](../2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>

@@ -15,111 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-16.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-17.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mercredi 16 décembre 2026](2026/12/2026-12-16.md) { .jour }
+## [Jeudi 17 décembre 2026](2026/12/2026-12-17.md) { .jour }
 
-**9 actus** · 5 min de lecture
+**10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux { #g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux data-fav="2026/12/2026-12-16/#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux" }
+### Ukraine : les Européens font bloc, nouvel échange de prisonniers { #ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers data-fav="2026/12/2026-12-17/#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers" }
 
-Invité par Donald Trump, Vladimir Poutine s'est exprimé le 14 décembre en visioconférence devant le G20, pour la première fois depuis deux ans, récusant le terme d'invasion illégale de l'Ukraine et contestant la légitimité de Volodymyr Zelensky, non convié. Plutôt que de quitter la salle, les dirigeants européens lui ont répondu point par point, à commencer par Giorgia Meloni qui l'a invité à « se présenter enfin à la table des négociations ». Donald Trump a mis en avant trois trêves temporaires (Noël, Nouvel An, Noël orthodoxe) acceptées par Moscou et Kiev, ainsi qu'un accord avec l'Inde (500 milliards de dollars d'achats américains sur cinq ans) et une déclaration commerciale avec le Vietnam. Xi Jinping s'est posé en défenseur du libre-échange et a mis en garde l'UE contre toute « dé-sinisation » de son économie, alors que la trêve commerciale sino-américaine expire le mois prochain.
+Réunis en sommet express à Bruxelles le 16 décembre, au lendemain d'un G20 de Miami marqué par la complaisance de Donald Trump envers Moscou, les Vingt-Sept ont réaffirmé leur soutien à Kiev et décidé de permettre à l'Ukraine d'avancer dans ses négociations d'adhésion. Le même jour, Kiev et Moscou ont échangé 502 prisonniers de chaque camp en Biélorussie, en présence des émissaires américains Steve Witkoff et Jared Kushner ; c'est le seul résultat tangible des pourparlers de novembre (3 404 prisonniers au total). À Paris, Emmanuel Macron a appelé « tous ceux qui peuvent » à livrer des intercepteurs antibalistiques à l'Ukraine, en attendant le projet européen « Freyja » visé pour 2027.
 
-[RFI](https://www.rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/europe/20261216-les-%C3%A9missaires-de-trump-au-b%C3%A9larus-pour-un-%C3%A9change-de-prisonniers-russes-et-ukrainiens){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès { #cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres data-fav="2026/12/2026-12-16/#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres" }
+### L'UE et l'Inde signent leur accord de libre-échange { #lue-et-linde-signent-leur-accord-de-libre-echange data-fav="2026/12/2026-12-17/#lue-et-linde-signent-leur-accord-de-libre-echange" }
 
-Selon plusieurs sources citées par Le Grand Continent, Donald Trump pourrait donner d'ici la fin de l'année son feu vert à une opération militaire visant un changement de régime à Cuba, avant l'entrée en fonction le 3 janvier d'un Congrès à majorité démocrate susceptible de restreindre l'usage de la force. La capture de Nicolás Maduro, le 3 janvier 2026, devait provoquer un effet domino à La Havane ; un an plus tard, malgré l'arrêt des livraisons de pétrole vénézuélien, les négociations sont au point mort depuis l'inculpation de Raúl Castro en mai. Les dirigeants cubains jugent la menace peu crédible, Washington étant enlisé depuis plus de neuf mois dans la guerre avec l'Iran ; Donald Trump a lui-même minimisé l'hypothèse le 12 décembre.
+Après près de vingt ans de négociations, Ursula von der Leyen, Antonio Costa et Narendra Modi ont signé à Bruxelles le 16 décembre un accord créant une zone de libre-échange de deux milliards de personnes. Les échanges bilatéraux atteignent près de 200 milliards d'euros (déficit européen d'environ 29 milliards) et New Delhi promet leur doublement en cinq ans. Pour l'UE, il s'agit de diversifier ses partenaires face à la concurrence chinoise et aux droits de douane américains.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261216-les-dessous-de-l-accord-commercial-historique-sign%C3%A9-entre-l-union-europ%C3%A9enne-et-l-inde){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria { #niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria data-fav="2026/12/2026-12-16/#niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria" }
+### Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad { #sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad data-fav="2026/12/2026-12-17/#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad" }
 
-Les autorités de Niamey ont confisqué les papiers d'identité de la communauté arabe Mahamid, éleveurs de chameaux installés depuis les années 1970 dans la région de Diffa, et leur ont ordonné de quitter le pays avant le 31 décembre. Le régime les accuse de fournir armes, carburant et soutien logistique aux groupes jihadistes, notamment Boko Haram, ce que la communauté conteste. Plus de 13 000 Mahamid ont trouvé refuge dans l'État de Yobe, au Nigeria, et un millier au Tchad ; la Commission africaine des droits de l'homme alerte sur un risque d'apatridie.
+L'Union européenne a publié au Journal officiel la décision créant une « initiative de sécurité et de défense » pour le Sahel, d'abord déployée en Mauritanie et au Tchad, à leur invitation. Après une phase de planification de six mois (1,5 M€), la mission durera deux ans : formation et équipement des forces nationales, conseil stratégique, lutte contre les groupes jihadistes, les trafics et l'immigration irrégulière. Elle contourne les pays de l'AES (Mali, Burkina Faso, Niger), où l'UE a stoppé la quasi-totalité de ses programmes.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261215-au-niger-la-communaut%C3%A9-mahamid-dans-le-collimateur-de-niamey-cherche-l-exil-dans-les-pays-voisins){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261217-l-ue-approuve-une-mission-de-s%C3%A9curit%C3%A9-au-sahel-avec-un-d%C3%A9ploiement-initial-en-mauritanie-et-au-tchad){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RDC : des médiations discrètes pour préparer un dialogue national { #rdc-des-mediations-discretes-pour-preparer-un-dialogue-national data-fav="2026/12/2026-12-16/#rdc-des-mediations-discretes-pour-preparer-un-dialogue-national" }
+### Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer { #chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer data-fav="2026/12/2026-12-17/#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer" }
 
-Dans son discours à la nation du 14 décembre, Félix Tshisekedi a réaffirmé sa volonté d'organiser un dialogue national tout en excluant tout partage du pouvoir, un format contesté par une partie de l'opposition. Après une rencontre entre majorité, opposition et société civile organisée à Saly (Sénégal) par l'institut congolais Ebuteli et Chatham House, une autre initiative est prévue cette semaine en Afrique du Sud, avec l'idée de rapprocher les camps de Félix Tshisekedi et de Joseph Kabila. Ces démarches interviennent alors que l'est du pays reste en guerre.
+Port-Louis envisage de saisir un tribunal arbitral prévu par la convention des Nations unies sur le droit de la mer (CNUDM) pour pousser le Royaume-Uni à appliquer l'accord de mai 2025 rétrocédant l'archipel à Maurice. Cet accord, qui garantit pour 99 ans la base américano-britannique de Diego Garcia, est bloqué depuis que Donald Trump l'a rejeté et a demandé une renégociation ; Washington et Londres doivent reprendre leurs échanges début 2027. La CIJ avait jugé illégale la séparation des Chagos dès 2019.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261216-du-s%C3%A9n%C3%A9gal-%C3%A0-l-afrique-du-sud-les-d%C3%A9marches-se-multiplient-pour-tenter-de-faciliter-le-dialogue-politique-en-rdc){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261216-%C3%AEle-chagos-maurice-hausse-le-ton-contre-le-royaume-uni-face-au-blocage-de-la-r%C3%A9trocession){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions { #royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions data-fav="2026/12/2026-12-16/#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions" }
+### ONU : toujours pas de successeur à António Guterres { #onu-toujours-pas-de-successeur-a-antonio-guterres data-fav="2026/12/2026-12-17/#onu-toujours-pas-de-successeur-a-antonio-guterres" }
 
-Un rapport parlementaire transpartisan publié le 14 décembre estime que les forces britanniques ne peuvent pas soutenir un engagement majeur : la Royal Navy ne compte plus que onze navires de premier rang (une quarantaine dans les années 1980), la Royal Fleet Auxiliary six bâtiments de soutien, et l'indisponibilité des sous-marins oblige à recourir aux Américains pour pister les sous-marins russes dans l'Atlantique. Environ 250 pétroliers de la « flotte fantôme » russe auraient franchi la Manche sans être inquiétés, et la RAF ne tiendrait que quelques semaines la supériorité aérienne au-dessus de la mer du Nord faute de missiles. Faute d'escortes suffisantes, le rapport demande de vérifier si le rôle des deux porte-avions de classe Queen Elizabeth reste compatible avec les autres engagements, et d'y renoncer sinon.
+Pour la onzième fois depuis juillet, les membres du Conseil de sécurité ne sont pas parvenus à s'accorder sur le nom du prochain secrétaire général, alors que le mandat d'António Guterres s'achève le 31 décembre. Une situation sans précédent pour l'organisation.
 
-[Zone Militaire](https://www.opex360.com/2026/12/15/un-rapport-parlementaire-sinterroge-sur-lutilite-des-deux-porte-avions-de-la-royal-navy/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain { #mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain data-fav="2026/12/2026-12-16/#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain" }
+### Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker { #dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker data-fav="2026/12/2026-12-17/#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker" }
 
-L'exercice naval Sama Sama, organisé du 30 novembre au 11 décembre à Subic Bay et au large de Luçon, a réuni les Philippines, les États-Unis, le Japon, le Canada, le Royaume-Uni et la France. Fait notable, la marine américaine n'y a engagé aucun bâtiment de surface de combat, seulement un chasseur de mines basé au Japon, deux garde-côtes et un P-8A Poseidon ; le bâtiment le plus puissant était le destroyer japonais JS Takanami. Le programme, centré sur la sûreté maritime et la logistique, contraste avec les exercices de haute intensité (défense aérienne, lutte anti-sous-marine) menés près des Spratleys les deux années précédentes, tandis que Manille mettait en avant sa première frégate moderne, la BRP Jose Rizal.
+Une délégation allemande a assisté pour la première fois, à bord d'un A330 MRTT, à l'exercice Poker 26-4, raid nucléaire simulé que les Forces aériennes stratégiques mènent quatre fois par an et qui associait cette fois la Force aéronavale nucléaire de la Marine. La ministre des Armées y voit une « nouvelle étape » de la dissuasion avancée proposée par Emmanuel Macron à l'Île-Longue en mars, à laquelle Berlin a adhéré parmi les premiers. Une délégation britannique avait assisté à Poker 25-4 en décembre 2025.
 
-[USNI News](https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/){ .src target="_blank" rel="noopener" } [dissuasion](themes/dissuasion.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### AUKUS : Rolls-Royce investit 600 millions de livres dans ses réacteurs de sous-marins { #aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins data-fav="2026/12/2026-12-16/#aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins" }
+### Le Danemark reporte l'achat de nouvelles frégates { #le-danemark-reporte-lachat-de-nouvelles-fregates data-fav="2026/12/2026-12-17/#le-danemark-reporte-lachat-de-nouvelles-fregates" }
 
-Rolls-Royce Submarines a signé un contrat de 600 millions de livres avec le ministère britannique de la Défense pour poursuivre l'agrandissement de son site de Raynesway, à Derby, où sont conçus et fabriqués les réacteurs de tous les sous-marins de la Royal Navy. Cette tranche porte sur la zone de production des cœurs nucléaires, dans le cadre d'un projet visant à doubler la taille du site. Les nouveaux cœurs équiperont les sous-marins Dreadnought et les futurs SSN-AUKUS britanniques et australiens, faisant de l'usine un maillon central du partenariat AUKUS.
+Le coût des cinq futurs navires d'inspection arctiques, qui doivent remplacer les Thetis d'ici 2030, a plus que doublé, de 15 à 36 milliards de couronnes (environ 4,8 Md€). Copenhague reporte donc le remplacement de ses trois frégates Iver Huitfeldt et prolonge, avec des modernisations ciblées, ses cinq frégates en service (dont les deux Absalon). Un revers pour la France, qui poussait la FDI de Naval Group après son succès en Suède.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'Espagne finance seule le missile de croisière sous-marin NSM-SL de Kongsberg { #lespagne-finance-seule-le-missile-de-croisiere-sous-marin-nsm-sl-de-kongsberg data-fav="2026/12/2026-12-16/#lespagne-finance-seule-le-missile-de-croisiere-sous-marin-nsm-sl-de-kongsberg" }
+### Espagne : la livraison du sous-marin S-82 suspendue { #espagne-la-livraison-du-sous-marin-s-82-suspendue data-fav="2026/12/2026-12-17/#espagne-la-livraison-du-sous-marin-s-82-suspendue" }
 
-Selon une lettre du ministère néerlandais de la Défense au Parlement, Madrid a renoncé à la coopération multinationale prévue et financera seule le développement du missile de croisière lancé par sous-marin NSM-SL (ex-JSM-SL), dérivé des missiles NSM et JSM de Kongsberg et capable de frapper des cibles terrestres comme des navires. L'Espagne invoque la maîtrise des risques pour une mise en service en 2031 sur ses sous-marins S-80 ; Northrop Grumman est chargé du conteneur de lancement sous-marin. Les Pays-Bas comptent toujours l'intégrer à leurs futurs sous-marins de classe Orka, et l'Allemagne l'étudie pour doter ses sous-marins d'une capacité de frappe.
+La cérémonie de remise à l'Armada du S-82 Narciso Monturiol, deuxième sous-marin du programme S-80, prévue le 10 décembre à Carthagène, a été annulée au dernier moment sans explication ; la presse espagnole évoque des « exigences techniques » posées à Navantia. Le programme a pris huit ans de retard après une erreur de conception corrigée en 2013, et Madrid a annoncé 2,4 Md€ pour moderniser les quatre bâtiments, qui présentent déjà « quatorze problèmes d'obsolescence ».
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/16/la-marine-espagnole-refuse-la-livraison-du-sous-marin-s-82-narciso-monturiol-sans-aucune-explication/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Défense aérienne : nouvelle commande groupée de missiles Patriot GEM-T via l'OTAN { #defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan data-fav="2026/12/2026-12-16/#defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan" }
+### Le Brésil arme l'ex-HMS Bulwark { #le-bresil-arme-lex-hms-bulwark data-fav="2026/12/2026-12-17/#le-bresil-arme-lex-hms-bulwark" }
 
-L'agence de soutien et d'acquisition de l'OTAN (NSPA) a notifié à COMLOG, coentreprise de MBDA Deutschland et de l'américain RTX, une commande de 2,42 milliards d'euros de missiles intercepteurs GEM-T (environ 400 exemplaires) pour l'Allemagne, les Pays-Bas, l'Espagne et la Suède. Elle fait suite à une première commande groupée de janvier 2024, portant sur jusqu'à 1 000 missiles pour 5 milliards d'euros, avec une production localisée à Schrobenhausen, en Bavière. Pour Opex360, ce choix rend peu probable une coproduction franco-allemande du SAMP/T NG proposée par Emmanuel Macron.
+La marine brésilienne a mis en service le 15 décembre à Plymouth l'ancien transport de chalands de débarquement britannique HMS Bulwark (classe Albion), rebaptisé NDM Oiapoque, acheté 20 M£ en 2025. Long de 176 m, il deviendra le deuxième plus grand bâtiment de la flotte brésilienne après le porte-hélicoptères Atlântico et doit rejoindre le Brésil début 2027. Désarmé par la Royal Navy depuis 2017, il illustre la revente de capacités amphibies britanniques.
 
-[Zone Militaire](https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### États-Unis : premier tir du missile antinavire PrSM Increment 4 { #etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4 data-fav="2026/12/2026-12-17/#etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4" }
+
+Lockheed Martin a tiré pour la première fois depuis un lance-roquettes HIMARS, le 15 décembre en Californie, son missile PrSM Increment 4 à statoréacteur, conçu pour frapper des navires en mouvement à au moins 1 000 km, soit le double du PrSM de base. L'US Army veut disperser ces lanceurs dans les archipels de la première chaîne d'îles pour menacer les flottes adverses près des détroits du Pacifique occidental. L'Australie et le Canada prévoient aussi des versions antinavires.
+
+[Naval News](https://www.navalnews.com/naval-news/2026/12/lockheed-martin-himars-flight-test-prsm-increment-4/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +138,13 @@ L'agence de soutien et d'acquisition de l'OTAN (NSPA) a notifié à COMLOG, coen
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">9 actus · 5 min</span>
+
+    - G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux
+    - Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès
+    - Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria
+    - *et 6 autres…*
 
 - [**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -163,16 +181,9 @@ L'agence de soutien et d'acquisition de l'OTAN (NSPA) a notifié à COMLOG, coen
     - Somalie : la Turquie accusée de frapper les opposants de Mogadiscio
     - *et 7 autres…*
 
-- [**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">9 actus · 3 min</span>
-
-    - Sahel : l'UE divisée sur le dialogue avec les juntes
-    - Israël : le gouvernement Eisenkot devant la Knesset
-    - Kaliningrad, abcès de fixation entre Moscou et l'Europe
-    - *et 6 autres…*
-
 </div>
 
-[Les 34 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 35 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

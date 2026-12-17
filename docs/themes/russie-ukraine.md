@@ -8,12 +8,13 @@ search:
 
 # Russie-Ukraine
 
-67 actus sur ce thème · [tous les thèmes](../tags.md)
+68 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : les Européens font bloc, nouvel échange de prisonniers](../2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>
 - [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](../2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>
 - [Ukraine : la défense aérienne distancée par l'innovation russe](../2026/12/2026-12-14.md#ukraine-la-defense-aerienne-distancee-par-linnovation-russe) <span class="carte-meta">14 déc.</span>
 - [Kaliningrad, nouveau point de fixation entre Moscou et les Européens](../2026/12/2026-12-13.md#kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens) <span class="carte-meta">13 déc.</span>

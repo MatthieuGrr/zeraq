@@ -8,12 +8,16 @@ search:
 
 # Europe
 
-47 actus sur ce thème · [tous les thèmes](../tags.md)
+51 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : les Européens font bloc, nouvel échange de prisonniers](../2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>
+- [L'UE et l'Inde signent leur accord de libre-échange](../2026/12/2026-12-17.md#lue-et-linde-signent-leur-accord-de-libre-echange) <span class="carte-meta">17 déc.</span>
+- [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](../2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>
+- [Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer](../2026/12/2026-12-17.md#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer) <span class="carte-meta">17 déc.</span>
 - [G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine](../2026/12/2026-12-15.md#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine) <span class="carte-meta">15 déc.</span>
 - [Londres attribue au FSB une cyberattaque contre son secteur énergétique](../2026/12/2026-12-15.md#londres-attribue-au-fsb-une-cyberattaque-contre-son-secteur-energetique) <span class="carte-meta">15 déc.</span>
 - [Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe](../2026/12/2026-12-14.md#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope) <span class="carte-meta">14 déc.</span>

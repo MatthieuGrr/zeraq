@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-34 veilles et 316 actus, de la plus récente à la plus ancienne.
+35 veilles et 326 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">10 actus</span>  
+Ukraine : les Européens font bloc, nouvel échange de prisonniers · L'UE et l'Inde signent leur accord de libre-échange · Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad · Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer · ONU : toujours pas de successeur à António Guterres · Dissuasion : des observateurs allemands à bord de l'exercice… · Le Danemark reporte l'achat de nouvelles frégates · Espagne : la livraison du sous-marin S-82 suspendue · Le Brésil arme l'ex-HMS Bulwark · États-Unis : premier tir du missile antinavire PrSM Increment 4
 
 [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">9 actus</span>  
 G20 de Miami : les Européens répliquent à Poutine, Trump engrange… · Cuba : Washington pourrait tenter une opération avant l'arrivée du… · Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés… · RDC : des médiations discrètes pour préparer un dialogue national · Royaume-Uni : un rapport parlementaire dresse un constat sévère des… · Mer de Chine méridionale : exercice Sama Sama sans navire de combat… · AUKUS : Rolls-Royce investit 600 millions de livres dans ses… · L'Espagne finance seule le missile de croisière sous-marin NSM-SL de… · Défense aérienne : nouvelle commande groupée de missiles Patriot…

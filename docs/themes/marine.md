@@ -8,12 +8,17 @@ search:
 
 # marine
 
-120 actus sur ce thème · [tous les thèmes](../tags.md)
+125 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker](../2026/12/2026-12-17.md#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker) <span class="carte-meta">17 déc.</span>
+- [Le Danemark reporte l'achat de nouvelles frégates](../2026/12/2026-12-17.md#le-danemark-reporte-lachat-de-nouvelles-fregates) <span class="carte-meta">17 déc.</span>
+- [Espagne : la livraison du sous-marin S-82 suspendue](../2026/12/2026-12-17.md#espagne-la-livraison-du-sous-marin-s-82-suspendue) <span class="carte-meta">17 déc.</span>
+- [Le Brésil arme l'ex-HMS Bulwark](../2026/12/2026-12-17.md#le-bresil-arme-lex-hms-bulwark) <span class="carte-meta">17 déc.</span>
+- [États-Unis : premier tir du missile antinavire PrSM Increment 4](../2026/12/2026-12-17.md#etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4) <span class="carte-meta">17 déc.</span>
 - [Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions](../2026/12/2026-12-16.md#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions) <span class="carte-meta">16 déc.</span>
 - [Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain](../2026/12/2026-12-16.md#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain) <span class="carte-meta">16 déc.</span>
 - [AUKUS : Rolls-Royce investit 600 millions de livres dans ses réacteurs de sous-marins](../2026/12/2026-12-16.md#aukus-rolls-royce-investit-600-millions-de-livres-dans-ses-reacteurs-de-sous-marins) <span class="carte-meta">16 déc.</span>
