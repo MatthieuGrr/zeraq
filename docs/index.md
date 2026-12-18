@@ -15,122 +15,100 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-17.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-18.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 17 décembre 2026](2026/12/2026-12-17.md) { .jour }
+## [Vendredi 18 décembre 2026](2026/12/2026-12-18.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**8 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Ukraine : les Européens font bloc, nouvel échange de prisonniers { #ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers data-fav="2026/12/2026-12-17/#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers" }
+### Baltique : la marine russe escorte désormais la flotte fantôme { #baltique-la-marine-russe-escorte-desormais-la-flotte-fantome data-fav="2026/12/2026-12-18/#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome" }
 
-Réunis en sommet express à Bruxelles le 16 décembre, au lendemain d'un G20 de Miami marqué par la complaisance de Donald Trump envers Moscou, les Vingt-Sept ont réaffirmé leur soutien à Kiev et décidé de permettre à l'Ukraine d'avancer dans ses négociations d'adhésion. Le même jour, Kiev et Moscou ont échangé 502 prisonniers de chaque camp en Biélorussie, en présence des émissaires américains Steve Witkoff et Jared Kushner ; c'est le seul résultat tangible des pourparlers de novembre (3 404 prisonniers au total). À Paris, Emmanuel Macron a appelé « tous ceux qui peuvent » à livrer des intercepteurs antibalistiques à l'Ukraine, en attendant le projet européen « Freyja » visé pour 2027.
+L'Estonie confirme avoir observé des navires de guerre russes escortant ponctuellement, en mer Baltique et en mer du Nord, des pétroliers de la « flotte fantôme », ces navires qui exportent le pétrole russe en contournant le prix plafond fixé par le G7 et l'UE. Londres avait déjà signalé fin novembre ces escortes navales, et Moscou assume la stratégie : dès mars, Nikolaï Patrouchev évoquait des convois protégés par la marine. Ces escortes compliquent les contrôles et les arraisonnements menés par les pays riverains et accroissent le risque d'incident militaire en mer.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/europe/20261216-les-%C3%A9missaires-de-trump-au-b%C3%A9larus-pour-un-%C3%A9change-de-prisonniers-russes-et-ukrainiens){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/17/en-escortant-sa-flotte-fantome-la-russie-fait-monter-la-tension-en-mer-baltique/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'UE et l'Inde signent leur accord de libre-échange { #lue-et-linde-signent-leur-accord-de-libre-echange data-fav="2026/12/2026-12-17/#lue-et-linde-signent-leur-accord-de-libre-echange" }
+### Cuba sous pression américaine : surveillance militaire et dépendance commerciale { #cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale data-fav="2026/12/2026-12-18/#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale" }
 
-Après près de vingt ans de négociations, Ursula von der Leyen, Antonio Costa et Narendra Modi ont signé à Bruxelles le 16 décembre un accord créant une zone de libre-échange de deux milliards de personnes. Les échanges bilatéraux atteignent près de 200 milliards d'euros (déficit européen d'environ 29 milliards) et New Delhi promet leur doublement en cinq ans. Pour l'UE, il s'agit de diversifier ses partenaires face à la concurrence chinoise et aux droits de douane américains.
+Le chef d'état-major cubain dénonce devant le Parlement une hausse des vols de reconnaissance américains (drones, avions espions) depuis février 2026. Parallèlement, les États-Unis sont devenus, pour la première fois depuis 1959, le premier partenaire commercial de l'île : plus de 1,3 milliard de dollars d'exportations de janvier à octobre, surtout du carburant et de la nourriture. Cette dépendance offre à Washington un levier de coercition, alors que l'administration Trump envisagerait une opération pour écarter les dirigeants cubains.
 
-[RFI](https://www.rfi.fr/fr/europe/20261216-les-dessous-de-l-accord-commercial-historique-sign%C3%A9-entre-l-union-europ%C3%A9enne-et-l-inde){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/17/pour-la-premiere-fois-depuis-1959-les-etats-unis-sont-devenus-le-principal-partenaire-commercial-de-cuba/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad { #sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad data-fav="2026/12/2026-12-17/#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad" }
+### Syrie : quatre casques bleus tués par un obus israélien { #syrie-quatre-casques-bleus-tues-par-un-obus-israelien data-fav="2026/12/2026-12-18/#syrie-quatre-casques-bleus-tues-par-un-obus-israelien" }
 
-L'Union européenne a publié au Journal officiel la décision créant une « initiative de sécurité et de défense » pour le Sahel, d'abord déployée en Mauritanie et au Tchad, à leur invitation. Après une phase de planification de six mois (1,5 M€), la mission durera deux ans : formation et équipement des forces nationales, conseil stratégique, lutte contre les groupes jihadistes, les trafics et l'immigration irrégulière. Elle contourne les pays de l'AES (Mali, Burkina Faso, Niger), où l'UE a stoppé la quasi-totalité de ses programmes.
+Un obus d'artillerie israélien a frappé le 16 décembre une installation de l'ONU dans la région du mont Hermon, tuant quatre casques bleus népalais et en blessant onze autres. L'armée israélienne parle d'un tir qui a « dévié de sa cible » lors d'opérations dans sa « zone de sécurité » du sud syrien et a ouvert une enquête ; Damas dénonce une « attaque flagrante ». L'incident met en lumière l'extension de l'occupation israélienne dans le sud de la Syrie depuis la chute du régime Assad.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261217-l-ue-approuve-une-mission-de-s%C3%A9curit%C3%A9-au-sahel-avec-un-d%C3%A9ploiement-initial-en-mauritanie-et-au-tchad){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer { #chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer data-fav="2026/12/2026-12-17/#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer" }
+### Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie { #soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie data-fav="2026/12/2026-12-18/#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie" }
 
-Port-Louis envisage de saisir un tribunal arbitral prévu par la convention des Nations unies sur le droit de la mer (CNUDM) pour pousser le Royaume-Uni à appliquer l'accord de mai 2025 rétrocédant l'archipel à Maurice. Cet accord, qui garantit pour 99 ans la base américano-britannique de Diego Garcia, est bloqué depuis que Donald Trump l'a rejeté et a demandé une renégociation ; Washington et Londres doivent reprendre leurs échanges début 2027. La CIJ avait jugé illégale la séparation des Chagos dès 2019.
+Des drones attribués aux Forces de soutien rapide (FSR) ont frappé mercredi Gedaref, ville tenue par l'armée soudanaise près de la frontière éthiopienne, sur fond de renforcements militaires signalés du côté éthiopien. Le G7 et l'UE appellent à la désescalade. Cet État, relativement épargné en trois ans de guerre, est le grenier agricole du pays ; Khartoum accuse l'Éthiopie de servir de base arrière aux FSR, ce qu'Addis-Abeba dément, d'où un risque de confrontation régionale.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261216-%C3%AEle-chagos-maurice-hausse-le-ton-contre-le-royaume-uni-face-au-blocage-de-la-r%C3%A9trocession){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261218-guerre-au-soudan-la-crainte-de-l-ouverture-d-un-nouveau-front-dans-l-%C3%A9tat-de-gedaref){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ONU : toujours pas de successeur à António Guterres { #onu-toujours-pas-de-successeur-a-antonio-guterres data-fav="2026/12/2026-12-17/#onu-toujours-pas-de-successeur-a-antonio-guterres" }
+### Marine nationale : création de la flottille 41F, première unité de drones aériens { #marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens data-fav="2026/12/2026-12-18/#marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens" }
 
-Pour la onzième fois depuis juillet, les membres du Conseil de sécurité ne sont pas parvenus à s'accorder sur le nom du prochain secrétaire général, alors que le mandat d'António Guterres s'achève le 31 décembre. Une situation sans précédent pour l'organisation.
+La Marine a inauguré le 15 décembre à la base aéronavale d'Hyères la flottille 41F, consacrée aux drones aériens tactiques à longue endurance (Camcopter S-100, Capa-X), opérant au-delà de l'horizon radar des bâtiments. C'est la première nouvelle flottille de l'aéronautique navale depuis 31 ans et une quatrième composante après l'aviation embarquée, la patrouille maritime et les hélicoptères. Forte d'environ 40 marins, elle doit atteindre 100 à 150 personnes sous la LPM ; elle suit la création à Brest, le 2 décembre, d'une flottille de drones navals de guerre des mines.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
+[Naval News](https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker { #dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker data-fav="2026/12/2026-12-17/#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker" }
+### Naval Group livre une troisième FDI à la Grèce { #naval-group-livre-une-troisieme-fdi-a-la-grece data-fav="2026/12/2026-12-18/#naval-group-livre-une-troisieme-fdi-a-la-grece" }
 
-Une délégation allemande a assisté pour la première fois, à bord d'un A330 MRTT, à l'exercice Poker 26-4, raid nucléaire simulé que les Forces aériennes stratégiques mènent quatre fois par an et qui associait cette fois la Force aéronavale nucléaire de la Marine. La ministre des Armées y voit une « nouvelle étape » de la dissuasion avancée proposée par Emmanuel Macron à l'Île-Longue en mars, à laquelle Berlin a adhéré parmi les premiers. Une délégation britannique avait assisté à Poker 25-4 en décembre 2025.
+La frégate de défense et d'intervention HS Formion (F603) a été remise à la marine grecque le 17 décembre à Lorient, deux mois après la Nearchos et un an après la Kimon : trois livraisons en un an. Elle restera quelques mois en France pour passer au standard 2+. Treize FDI ont été commandées par trois pays européens, production en série qui permet cette cadence.
 
-[Zone Militaire](https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/){ .src target="_blank" rel="noopener" } [dissuasion](themes/dissuasion.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le Danemark reporte l'achat de nouvelles frégates { #le-danemark-reporte-lachat-de-nouvelles-fregates data-fav="2026/12/2026-12-17/#le-danemark-reporte-lachat-de-nouvelles-fregates" }
+### SCALP Mk II : la France commande une nouvelle version du missile de croisière { #scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere data-fav="2026/12/2026-12-18/#scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere" }
 
-Le coût des cinq futurs navires d'inspection arctiques, qui doivent remplacer les Thetis d'ici 2030, a plus que doublé, de 15 à 36 milliards de couronnes (environ 4,8 Md€). Copenhague reporte donc le remplacement de ses trois frégates Iver Huitfeldt et prolonge, avec des modernisations ciblées, ses cinq frégates en service (dont les deux Absalon). Un revers pour la France, qui poussait la FDI de Naval Group après son succès en Suède.
+Le ministère des Armées a fait notifier à MBDA, via l'OCCAr, le développement et la production du SCALP Mk II : portée « significativement » supérieure à 500 km, nouvel autodirecteur, navigation plus résistante au brouillage et charge unitaire. Les livraisons à l'armée de l'Air et de l'Espace et à la Marine sont prévues en 2029, avec un objectif de 360 missiles par an à partir de 2027. Le contrat suit de quelques jours celui du missile de croisière naval MdCN standard 2, alors que les stocks ont été entamés par les cessions à l'Ukraine.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Espagne : la livraison du sous-marin S-82 suspendue { #espagne-la-livraison-du-sous-marin-s-82-suspendue data-fav="2026/12/2026-12-17/#espagne-la-livraison-du-sous-marin-s-82-suspendue" }
+### Défense antimissile européenne : MBDA remporte l'intercepteur hypersonique { #defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique data-fav="2026/12/2026-12-18/#defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique" }
 
-La cérémonie de remise à l'Armada du S-82 Narciso Monturiol, deuxième sous-marin du programme S-80, prévue le 10 décembre à Carthagène, a été annulée au dernier moment sans explication ; la presse espagnole évoque des « exigences techniques » posées à Navantia. Le programme a pris huit ans de retard après une erreur de conception corrigée en 2013, et Madrid a annoncé 2,4 Md€ pour moderniser les quatre bâtiments, qui présentent déjà « quatorze problèmes d'obsolescence ».
+Le Fonds européen de défense a retenu le projet HYDIS² mené par MBDA (100 millions d'euros, 50 participants de 17 pays) face au projet EU HYDEF de l'espagnol SENER, soutenu par l'Allemagne. Il s'agit de bâtir un démonstrateur d'intercepteur souverain, avec un vol complet vers 2030, sur la base du missile AQUILA, conçu pour contrer missiles balistiques (jusqu'à 3 500 km de portée) et armes hypersoniques manœuvrantes, et visé pour 2035.
 
-[Zone Militaire](https://www.opex360.com/2026/12/16/la-marine-espagnole-refuse-la-livraison-du-sous-marin-s-82-narciso-monturiol-sans-aucune-explication/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Le Brésil arme l'ex-HMS Bulwark { #le-bresil-arme-lex-hms-bulwark data-fav="2026/12/2026-12-17/#le-bresil-arme-lex-hms-bulwark" }
-
-La marine brésilienne a mis en service le 15 décembre à Plymouth l'ancien transport de chalands de débarquement britannique HMS Bulwark (classe Albion), rebaptisé NDM Oiapoque, acheté 20 M£ en 2025. Long de 176 m, il deviendra le deuxième plus grand bâtiment de la flotte brésilienne après le porte-hélicoptères Atlântico et doit rejoindre le Brésil début 2027. Désarmé par la Royal Navy depuis 2017, il illustre la revente de capacités amphibies britanniques.
-
-[Naval News](https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### États-Unis : premier tir du missile antinavire PrSM Increment 4 { #etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4 data-fav="2026/12/2026-12-17/#etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4" }
-
-Lockheed Martin a tiré pour la première fois depuis un lance-roquettes HIMARS, le 15 décembre en Californie, son missile PrSM Increment 4 à statoréacteur, conçu pour frapper des navires en mouvement à au moins 1 000 km, soit le double du PrSM de base. L'US Army veut disperser ces lanceurs dans les archipels de la première chaîne d'îles pour menacer les flottes adverses près des détroits du Pacifique occidental. L'Australie et le Canada prévoient aussi des versions antinavires.
-
-[Naval News](https://www.navalnews.com/naval-news/2026/12/lockheed-martin-himars-flight-test-prsm-increment-4/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/){ .src target="_blank" rel="noopener" } [Breaking Defense](https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +116,13 @@ Lockheed Martin a tiré pour la première fois depuis un lance-roquettes HIMARS,
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Ukraine : les Européens font bloc, nouvel échange de prisonniers
+    - L'UE et l'Inde signent leur accord de libre-échange
+    - Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad
+    - *et 7 autres…*
 
 - [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">9 actus · 5 min</span>
 
@@ -174,16 +159,9 @@ Lockheed Martin a tiré pour la première fois depuis un lance-roquettes HIMARS,
     - Est de la RDC : 156 000 déplacés dans la plaine de la Ruzizi
     - *et 6 autres…*
 
-- [**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu
-    - Russie : Poutine maintient ses objectifs en Ukraine et cible Kaliningrad
-    - Somalie : la Turquie accusée de frapper les opposants de Mogadiscio
-    - *et 7 autres…*
-
 </div>
 
-[Les 35 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 36 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

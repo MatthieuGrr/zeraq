@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-49 actus sur ce thème · [tous les thèmes](../tags.md)
+50 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Syrie : quatre casques bleus tués par un obus israélien](../2026/12/2026-12-18.md#syrie-quatre-casques-bleus-tues-par-un-obus-israelien) <span class="carte-meta">18 déc.</span>
 - [Liban : l'État face à la contestation du Hezbollah](../2026/12/2026-12-15.md#liban-letat-face-a-la-contestation-du-hezbollah) <span class="carte-meta">15 déc.</span>
 - [Le Maroc nomme sa première ambassadrice en Israël](../2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>
 - [Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe](../2026/12/2026-12-14.md#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope) <span class="carte-meta">14 déc.</span>

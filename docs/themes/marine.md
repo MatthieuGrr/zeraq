@@ -8,12 +8,15 @@ search:
 
 # marine
 
-125 actus sur ce thème · [tous les thèmes](../tags.md)
+128 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Baltique : la marine russe escorte désormais la flotte fantôme](../2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>
+- [Marine nationale : création de la flottille 41F, première unité de drones aériens](../2026/12/2026-12-18.md#marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens) <span class="carte-meta">18 déc.</span>
+- [Naval Group livre une troisième FDI à la Grèce](../2026/12/2026-12-18.md#naval-group-livre-une-troisieme-fdi-a-la-grece) <span class="carte-meta">18 déc.</span>
 - [Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker](../2026/12/2026-12-17.md#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker) <span class="carte-meta">17 déc.</span>
 - [Le Danemark reporte l'achat de nouvelles frégates](../2026/12/2026-12-17.md#le-danemark-reporte-lachat-de-nouvelles-fregates) <span class="carte-meta">17 déc.</span>
 - [Espagne : la livraison du sous-marin S-82 suspendue](../2026/12/2026-12-17.md#espagne-la-livraison-du-sous-marin-s-82-suspendue) <span class="carte-meta">17 déc.</span>

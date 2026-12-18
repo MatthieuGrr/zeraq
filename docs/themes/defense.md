@@ -8,12 +8,18 @@ search:
 
 # défense
 
-133 actus sur ce thème · [tous les thèmes](../tags.md)
+139 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](../2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>
+- [Syrie : quatre casques bleus tués par un obus israélien](../2026/12/2026-12-18.md#syrie-quatre-casques-bleus-tues-par-un-obus-israelien) <span class="carte-meta">18 déc.</span>
+- [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](../2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>
+- [Marine nationale : création de la flottille 41F, première unité de drones aériens](../2026/12/2026-12-18.md#marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens) <span class="carte-meta">18 déc.</span>
+- [SCALP Mk II : la France commande une nouvelle version du missile de croisière](../2026/12/2026-12-18.md#scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere) <span class="carte-meta">18 déc.</span>
+- [Défense antimissile européenne : MBDA remporte l'intercepteur hypersonique](../2026/12/2026-12-18.md#defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique) <span class="carte-meta">18 déc.</span>
 - [États-Unis : premier tir du missile antinavire PrSM Increment 4](../2026/12/2026-12-17.md#etats-unis-premier-tir-du-missile-antinavire-prsm-increment-4) <span class="carte-meta">17 déc.</span>
 - [Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès](../2026/12/2026-12-16.md#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres) <span class="carte-meta">16 déc.</span>
 - [Royaume-Uni : un rapport parlementaire dresse un constat sévère des armées et questionne les porte-avions](../2026/12/2026-12-16.md#royaume-uni-un-rapport-parlementaire-dresse-un-constat-severe-des-armees-et-questionne-les-porte-avions) <span class="carte-meta">16 déc.</span>

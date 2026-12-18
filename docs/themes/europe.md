@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-51 actus sur ce thème · [tous les thèmes](../tags.md)
+53 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Baltique : la marine russe escorte désormais la flotte fantôme](../2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>
+- [Défense antimissile européenne : MBDA remporte l'intercepteur hypersonique](../2026/12/2026-12-18.md#defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique) <span class="carte-meta">18 déc.</span>
 - [Ukraine : les Européens font bloc, nouvel échange de prisonniers](../2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>
 - [L'UE et l'Inde signent leur accord de libre-échange](../2026/12/2026-12-17.md#lue-et-linde-signent-leur-accord-de-libre-echange) <span class="carte-meta">17 déc.</span>
 - [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](../2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>

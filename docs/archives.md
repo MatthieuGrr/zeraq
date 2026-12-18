@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-35 veilles et 326 actus, de la plus récente à la plus ancienne.
+36 veilles et 334 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">8 actus</span>  
+Baltique : la marine russe escorte désormais la flotte fantôme · Cuba sous pression américaine : surveillance militaire et dépendance… · Syrie : quatre casques bleus tués par un obus israélien · Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie · Marine nationale : création de la flottille 41F, première unité de… · Naval Group livre une troisième FDI à la Grèce · SCALP Mk II : la France commande une nouvelle version du missile de… · Défense antimissile européenne : MBDA remporte l'intercepteur…
 
 [**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">10 actus</span>  
 Ukraine : les Européens font bloc, nouvel échange de prisonniers · L'UE et l'Inde signent leur accord de libre-échange · Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad · Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer · ONU : toujours pas de successeur à António Guterres · Dissuasion : des observateurs allemands à bord de l'exercice… · Le Danemark reporte l'achat de nouvelles frégates · Espagne : la livraison du sous-marin S-82 suspendue · Le Brésil arme l'ex-HMS Bulwark · États-Unis : premier tir du missile antinavire PrSM Increment 4
