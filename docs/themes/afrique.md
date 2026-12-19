@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-52 actus sur ce thème · [tous les thèmes](../tags.md)
+54 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](../2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
+- [Liban et RDC : l'ONU prolonge ses missions de paix](../2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
 - [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](../2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>
 - [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](../2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>
 - [Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer](../2026/12/2026-12-17.md#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer) <span class="carte-meta">17 déc.</span>

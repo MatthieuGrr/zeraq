@@ -8,12 +8,13 @@ search:
 
 # industrie
 
-20 actus sur ce thème · [tous les thèmes](../tags.md)
+21 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Le Danemark renforce son choix du SAMP/T NG franco-italien](../2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>
 - [Naval Group livre une troisième FDI à la Grèce](../2026/12/2026-12-18.md#naval-group-livre-une-troisieme-fdi-a-la-grece) <span class="carte-meta">18 déc.</span>
 - [SCALP Mk II : la France commande une nouvelle version du missile de croisière](../2026/12/2026-12-18.md#scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere) <span class="carte-meta">18 déc.</span>
 - [Le Danemark reporte l'achat de nouvelles frégates](../2026/12/2026-12-17.md#le-danemark-reporte-lachat-de-nouvelles-fregates) <span class="carte-meta">17 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-56 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [France-Israël : l'amorce d'un dégel diplomatique](../2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
+- [US Navy : un sous-marin livré, des navires amphibies commandés](../2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>
 - [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](../2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>
 - [Le Brésil arme l'ex-HMS Bulwark](../2026/12/2026-12-17.md#le-bresil-arme-lex-hms-bulwark) <span class="carte-meta">17 déc.</span>
 - [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](../2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>

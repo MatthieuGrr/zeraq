@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-36 veilles et 334 actus, de la plus récente à la plus ancienne.
+37 veilles et 344 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">10 actus</span>  
+France-Israël : l'amorce d'un dégel diplomatique · Détroit d'Ormuz : au moins 200 attaques contre des navires marchands · Chagos : Maurice et Londres se donnent deux mois pour débloquer la… · Liban et RDC : l'ONU prolonge ses missions de paix · Guerre hybride : 24 actions hostiles recensées en Europe en une… · Japon : sous-marins lance-missiles et réflexion sur la propulsion… · Le Danemark renforce son choix du SAMP/T NG franco-italien · Dissuasion avancée : un cadre de coopération France-Belgique · Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière · US Navy : un sous-marin livré, des navires amphibies commandés
 
 [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">8 actus</span>  
 Baltique : la marine russe escorte désormais la flotte fantôme · Cuba sous pression américaine : surveillance militaire et dépendance… · Syrie : quatre casques bleus tués par un obus israélien · Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie · Marine nationale : création de la flottille 41F, première unité de… · Naval Group livre une troisième FDI à la Grèce · SCALP Mk II : la France commande une nouvelle version du missile de… · Défense antimissile européenne : MBDA remporte l'intercepteur…

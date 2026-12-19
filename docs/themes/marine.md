@@ -8,12 +8,16 @@ search:
 
 # marine
 
-128 actus sur ce thème · [tous les thèmes](../tags.md)
+132 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](../2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
+- [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](../2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
+- [Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière](../2026/12/2026-12-19.md#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere) <span class="carte-meta">19 déc.</span>
+- [US Navy : un sous-marin livré, des navires amphibies commandés](../2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>
 - [Baltique : la marine russe escorte désormais la flotte fantôme](../2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>
 - [Marine nationale : création de la flottille 41F, première unité de drones aériens](../2026/12/2026-12-18.md#marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens) <span class="carte-meta">18 déc.</span>
 - [Naval Group livre une troisième FDI à la Grèce](../2026/12/2026-12-18.md#naval-group-livre-une-troisieme-fdi-a-la-grece) <span class="carte-meta">18 déc.</span>

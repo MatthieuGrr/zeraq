@@ -8,12 +8,17 @@ search:
 
 # défense
 
-139 actus sur ce thème · [tous les thèmes](../tags.md)
+144 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](../2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
+- [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](../2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
+- [Le Danemark renforce son choix du SAMP/T NG franco-italien](../2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>
+- [Dissuasion avancée : un cadre de coopération France-Belgique](../2026/12/2026-12-19.md#dissuasion-avancee-un-cadre-de-cooperation-france-belgique) <span class="carte-meta">19 déc.</span>
+- [Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière](../2026/12/2026-12-19.md#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere) <span class="carte-meta">19 déc.</span>
 - [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](../2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>
 - [Syrie : quatre casques bleus tués par un obus israélien](../2026/12/2026-12-18.md#syrie-quatre-casques-bleus-tues-par-un-obus-israelien) <span class="carte-meta">18 déc.</span>
 - [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](../2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>

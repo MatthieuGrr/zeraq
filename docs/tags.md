@@ -11,63 +11,63 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>128</small>](#marine){ .tag } [défense <small>139</small>](#defense){ .tag } [dissuasion <small>10</small>](#dissuasion){ .tag } [industrie <small>20</small>](#industrie){ .tag } [Europe <small>53</small>](#europe){ .tag } [Russie-Ukraine <small>68</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>50</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>35</small>](#indo-pacifique){ .tag } [Afrique <small>52</small>](#afrique){ .tag } [Amériques <small>56</small>](#ameriques){ .tag } [cyber <small>3</small>](#cyber){ .tag } [géopolitique <small>3</small>](#geopolitique){ .tag }
+[marine <small>132</small>](#marine){ .tag } [défense <small>144</small>](#defense){ .tag } [dissuasion <small>11</small>](#dissuasion){ .tag } [industrie <small>21</small>](#industrie){ .tag } [Europe <small>55</small>](#europe){ .tag } [Russie-Ukraine <small>68</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>53</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>35</small>](#indo-pacifique){ .tag } [Afrique <small>54</small>](#afrique){ .tag } [Amériques <small>58</small>](#ameriques){ .tag } [cyber <small>3</small>](#cyber){ .tag } [géopolitique <small>3</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
+- [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
+- [Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière](2026/12/2026-12-19.md#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere) <span class="carte-meta">19 déc.</span>
+- [US Navy : un sous-marin livré, des navires amphibies commandés](2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>
 - [Baltique : la marine russe escorte désormais la flotte fantôme](2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>
 - [Marine nationale : création de la flottille 41F, première unité de drones aériens](2026/12/2026-12-18.md#marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens) <span class="carte-meta">18 déc.</span>
-- [Naval Group livre une troisième FDI à la Grèce](2026/12/2026-12-18.md#naval-group-livre-une-troisieme-fdi-a-la-grece) <span class="carte-meta">18 déc.</span>
-- [Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker](2026/12/2026-12-17.md#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker) <span class="carte-meta">17 déc.</span>
-- [Le Danemark reporte l'achat de nouvelles frégates](2026/12/2026-12-17.md#le-danemark-reporte-lachat-de-nouvelles-fregates) <span class="carte-meta">17 déc.</span>
-- [Espagne : la livraison du sous-marin S-82 suspendue](2026/12/2026-12-17.md#espagne-la-livraison-du-sous-marin-s-82-suspendue) <span class="carte-meta">17 déc.</span>
 
-[Les 128 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 132 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
+- [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
+- [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
+- [Le Danemark renforce son choix du SAMP/T NG franco-italien](2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>
+- [Dissuasion avancée : un cadre de coopération France-Belgique](2026/12/2026-12-19.md#dissuasion-avancee-un-cadre-de-cooperation-france-belgique) <span class="carte-meta">19 déc.</span>
+- [Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière](2026/12/2026-12-19.md#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere) <span class="carte-meta">19 déc.</span>
 - [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>
-- [Syrie : quatre casques bleus tués par un obus israélien](2026/12/2026-12-18.md#syrie-quatre-casques-bleus-tues-par-un-obus-israelien) <span class="carte-meta">18 déc.</span>
-- [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>
-- [Marine nationale : création de la flottille 41F, première unité de drones aériens](2026/12/2026-12-18.md#marine-nationale-creation-de-la-flottille-41f-premiere-unite-de-drones-aeriens) <span class="carte-meta">18 déc.</span>
-- [SCALP Mk II : la France commande une nouvelle version du missile de croisière](2026/12/2026-12-18.md#scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere) <span class="carte-meta">18 déc.</span>
-- [Défense antimissile européenne : MBDA remporte l'intercepteur hypersonique](2026/12/2026-12-18.md#defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique) <span class="carte-meta">18 déc.</span>
 
-[Les 139 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 144 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
+- [Dissuasion avancée : un cadre de coopération France-Belgique](2026/12/2026-12-19.md#dissuasion-avancee-un-cadre-de-cooperation-france-belgique) <span class="carte-meta">19 déc.</span>
 - [Dissuasion : des observateurs allemands à bord de l'exercice nucléaire Poker](2026/12/2026-12-17.md#dissuasion-des-observateurs-allemands-a-bord-de-lexercice-nucleaire-poker) <span class="carte-meta">17 déc.</span>
 - [Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu](2026/12/2026-12-11.md#israel-gadi-eisenkot-investi-premier-ministre-fin-de-lere-netanyahu) <span class="carte-meta">11 déc.</span>
 - [US Navy : création de la 9e flotte, dédiée à la dissuasion nucléaire](2026/12/2026-12-11.md#us-navy-creation-de-la-9e-flotte-dediee-a-la-dissuasion-nucleaire) <span class="carte-meta">11 déc.</span>
 - [Missile balistique conventionnel de 2 500 km : la DGA lance ArianeGroup](2026/12/2026-12-10.md#missile-balistique-conventionnel-de-2-500-km-la-dga-lance-arianegroup) <span class="carte-meta">10 déc.</span>
 - [Espace : la Chine aurait tenté d'intercepter un missile balistique depuis l'orbite](2026/12/2026-12-06.md#espace-la-chine-aurait-tente-dintercepter-un-missile-balistique-depuis-lorbite) <span class="carte-meta">6 déc.</span>
-- [Le missile balistique français de 2 500 km fait débat](2026/12/2026-12-05.md#le-missile-balistique-francais-de-2-500-km-fait-debat) <span class="carte-meta">5 déc.</span>
 
-[Les 10 actus « dissuasion » →](themes/dissuasion.md){ .lien-suite }
+[Les 11 actus « dissuasion » →](themes/dissuasion.md){ .lien-suite }
 
 ## industrie { #industrie }
 
+- [Le Danemark renforce son choix du SAMP/T NG franco-italien](2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>
 - [Naval Group livre une troisième FDI à la Grèce](2026/12/2026-12-18.md#naval-group-livre-une-troisieme-fdi-a-la-grece) <span class="carte-meta">18 déc.</span>
 - [SCALP Mk II : la France commande une nouvelle version du missile de croisière](2026/12/2026-12-18.md#scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere) <span class="carte-meta">18 déc.</span>
 - [Le Danemark reporte l'achat de nouvelles frégates](2026/12/2026-12-17.md#le-danemark-reporte-lachat-de-nouvelles-fregates) <span class="carte-meta">17 déc.</span>
 - [Défense aérienne : nouvelle commande groupée de missiles Patriot GEM-T via l'OTAN](2026/12/2026-12-16.md#defense-aerienne-nouvelle-commande-groupee-de-missiles-patriot-gem-t-via-lotan) <span class="carte-meta">16 déc.</span>
 - [Drones intercepteurs : huit industriels en compétition pour la DGA](2026/12/2026-12-15.md#drones-intercepteurs-huit-industriels-en-competition-pour-la-dga) <span class="carte-meta">15 déc.</span>
-- [Naval Group propose une FDI à la Belgique pour 2030](2026/12/2026-12-12.md#naval-group-propose-une-fdi-a-la-belgique-pour-2030) <span class="carte-meta">12 déc.</span>
 
-[Les 20 actus « industrie » →](themes/industrie.md){ .lien-suite }
+[Les 21 actus « industrie » →](themes/industrie.md){ .lien-suite }
 
 ## Europe { #europe }
 
+- [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
+- [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
 - [Baltique : la marine russe escorte désormais la flotte fantôme](2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>
 - [Défense antimissile européenne : MBDA remporte l'intercepteur hypersonique](2026/12/2026-12-18.md#defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique) <span class="carte-meta">18 déc.</span>
 - [Ukraine : les Européens font bloc, nouvel échange de prisonniers](2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>
 - [L'UE et l'Inde signent leur accord de libre-échange](2026/12/2026-12-17.md#lue-et-linde-signent-leur-accord-de-libre-echange) <span class="carte-meta">17 déc.</span>
-- [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>
-- [Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer](2026/12/2026-12-17.md#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer) <span class="carte-meta">17 déc.</span>
 
-[Les 53 actus « Europe » →](themes/europe.md){ .lien-suite }
+[Les 55 actus « Europe » →](themes/europe.md){ .lien-suite }
 
 ## Russie-Ukraine { #russie-ukraine }
 
@@ -82,14 +82,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Moyen-Orient { #moyen-orient }
 
+- [France-Israël : l'amorce d'un dégel diplomatique](2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
+- [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
+- [Liban et RDC : l'ONU prolonge ses missions de paix](2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
 - [Syrie : quatre casques bleus tués par un obus israélien](2026/12/2026-12-18.md#syrie-quatre-casques-bleus-tues-par-un-obus-israelien) <span class="carte-meta">18 déc.</span>
 - [Liban : l'État face à la contestation du Hezbollah](2026/12/2026-12-15.md#liban-letat-face-a-la-contestation-du-hezbollah) <span class="carte-meta">15 déc.</span>
 - [Le Maroc nomme sa première ambassadrice en Israël](2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>
-- [Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe](2026/12/2026-12-14.md#israel-le-gouvernement-eisenkot-change-de-ton-sur-gaza-et-renoue-avec-leurope) <span class="carte-meta">14 déc.</span>
-- [Obus d'artillerie : l'Arabie saoudite assèche le marché](2026/12/2026-12-14.md#obus-dartillerie-larabie-saoudite-asseche-le-marche) <span class="carte-meta">14 déc.</span>
-- [Soudan : les Émirats accusés d'avoir intimidé des enquêteurs de l'ONU](2026/12/2026-12-12.md#soudan-les-emirats-accuses-davoir-intimide-des-enqueteurs-de-lonu) <span class="carte-meta">12 déc.</span>
 
-[Les 50 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 53 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
@@ -104,25 +104,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Afrique { #afrique }
 
+- [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
+- [Liban et RDC : l'ONU prolonge ses missions de paix](2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
 - [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>
 - [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>
 - [Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer](2026/12/2026-12-17.md#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer) <span class="carte-meta">17 déc.</span>
 - [Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria](2026/12/2026-12-16.md#niger-les-nomades-arabes-mahamid-expulses-plus-de-13-000-refugies-au-nigeria) <span class="carte-meta">16 déc.</span>
-- [RDC : des médiations discrètes pour préparer un dialogue national](2026/12/2026-12-16.md#rdc-des-mediations-discretes-pour-preparer-un-dialogue-national) <span class="carte-meta">16 déc.</span>
-- [Le Maroc nomme sa première ambassadrice en Israël](2026/12/2026-12-15.md#le-maroc-nomme-sa-premiere-ambassadrice-en-israel) <span class="carte-meta">15 déc.</span>
 
-[Les 52 actus « Afrique » →](themes/afrique.md){ .lien-suite }
+[Les 54 actus « Afrique » →](themes/afrique.md){ .lien-suite }
 
 ## Amériques { #ameriques }
 
+- [France-Israël : l'amorce d'un dégel diplomatique](2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
+- [US Navy : un sous-marin livré, des navires amphibies commandés](2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>
 - [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>
 - [Le Brésil arme l'ex-HMS Bulwark](2026/12/2026-12-17.md#le-bresil-arme-lex-hms-bulwark) <span class="carte-meta">17 déc.</span>
 - [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>
 - [Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès](2026/12/2026-12-16.md#cuba-washington-pourrait-tenter-une-operation-avant-larrivee-du-nouveau-congres) <span class="carte-meta">16 déc.</span>
-- [G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine](2026/12/2026-12-15.md#g20-de-miami-trump-a-contre-courant-des-europeens-sur-lukraine) <span class="carte-meta">15 déc.</span>
-- [Un avion espion américain fait demi-tour au large de l'Île-Longue](2026/12/2026-12-15.md#un-avion-espion-americain-fait-demi-tour-au-large-de-lile-longue) <span class="carte-meta">15 déc.</span>
 
-[Les 56 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 58 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

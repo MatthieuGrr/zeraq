@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-53 actus sur ce thème · [tous les thèmes](../tags.md)
+55 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](../2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
+- [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](../2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
 - [Baltique : la marine russe escorte désormais la flotte fantôme](../2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>
 - [Défense antimissile européenne : MBDA remporte l'intercepteur hypersonique](../2026/12/2026-12-18.md#defense-antimissile-europeenne-mbda-remporte-lintercepteur-hypersonique) <span class="carte-meta">18 déc.</span>
 - [Ukraine : les Européens font bloc, nouvel échange de prisonniers](../2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>
