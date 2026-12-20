@@ -8,12 +8,16 @@ search:
 
 # défense
 
-144 actus sur ce thème · [tous les thèmes](../tags.md)
+148 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines](../2026/12/2026-12-20.md#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines) <span class="carte-meta">20 déc.</span>
+- [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](../2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>
+- [Italie : un nouveau navire de renseignement électronique pour la Marina](../2026/12/2026-12-20.md#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina) <span class="carte-meta">20 déc.</span>
+- [Armée de Terre : le blindé de reconnaissance VBAE « à la dérive »](../2026/12/2026-12-20.md#armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive) <span class="carte-meta">20 déc.</span>
 - [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](../2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
 - [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](../2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
 - [Le Danemark renforce son choix du SAMP/T NG franco-italien](../2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>

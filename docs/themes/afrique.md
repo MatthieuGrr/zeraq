@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-54 actus sur ce thème · [tous les thèmes](../tags.md)
+55 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](../2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>
 - [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](../2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
 - [Liban et RDC : l'ONU prolonge ses missions de paix](../2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
 - [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](../2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>

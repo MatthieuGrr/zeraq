@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+57 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [KNDS : l'Allemagne entre à parité avec la France](../2026/12/2026-12-20.md#knds-lallemagne-entre-a-parite-avec-la-france) <span class="carte-meta">20 déc.</span>
+- [Armée de Terre : le blindé de reconnaissance VBAE « à la dérive »](../2026/12/2026-12-20.md#armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive) <span class="carte-meta">20 déc.</span>
 - [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](../2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
 - [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](../2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
 - [Baltique : la marine russe escorte désormais la flotte fantôme](../2026/12/2026-12-18.md#baltique-la-marine-russe-escorte-desormais-la-flotte-fantome) <span class="carte-meta">18 déc.</span>

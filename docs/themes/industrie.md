@@ -8,12 +8,14 @@ search:
 
 # industrie
 
-21 actus sur ce thème · [tous les thèmes](../tags.md)
+23 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [KNDS : l'Allemagne entre à parité avec la France](../2026/12/2026-12-20.md#knds-lallemagne-entre-a-parite-avec-la-france) <span class="carte-meta">20 déc.</span>
+- [Rheinmetall veut un chantier de frégates en Floride](../2026/12/2026-12-20.md#rheinmetall-veut-un-chantier-de-fregates-en-floride) <span class="carte-meta">20 déc.</span>
 - [Le Danemark renforce son choix du SAMP/T NG franco-italien](../2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>
 - [Naval Group livre une troisième FDI à la Grèce](../2026/12/2026-12-18.md#naval-group-livre-une-troisieme-fdi-a-la-grece) <span class="carte-meta">18 déc.</span>
 - [SCALP Mk II : la France commande une nouvelle version du missile de croisière](../2026/12/2026-12-18.md#scalp-mk-ii-la-france-commande-une-nouvelle-version-du-missile-de-croisiere) <span class="carte-meta">18 déc.</span>

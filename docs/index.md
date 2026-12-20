@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-19.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-20.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 19 décembre 2026](2026/12/2026-12-19.md) { .jour }
+## [Dimanche 20 décembre 2026](2026/12/2026-12-20.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### France-Israël : l'amorce d'un dégel diplomatique { #france-israel-lamorce-dun-degel-diplomatique data-fav="2026/12/2026-12-19/#france-israel-lamorce-dun-degel-diplomatique" }
+### Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines { #mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines data-fav="2026/12/2026-12-20/#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines" }
 
-Le ministre des Affaires étrangères Jean-Noël Barrot effectue une visite de 48 heures en Israël, la première étape d'une reprise du dialogue après l'arrivée au pouvoir du gouvernement de Gadi Eisenkot. Paris a choisi de ne poser aucune condition préalable, notamment sur le dossier palestinien. Dans le même temps, l'administration Trump a approuvé des ventes d'armes à Israël pour près de 7 milliards de dollars, annoncées selon une sénatrice démocrate après la fin de la session parlementaire pour limiter l'opposition des élus.
+Vendredi 18 décembre, trois navires marchands ont été touchés par des drones près de Sulina, à l'embouchure du Danube ; le capitaine du pétrolier-chimiquier Oris Sofi est porté disparu. Le président roumain Nicusor Dan accuse sans détour la Russie (drones lancés depuis la Crimée selon leurs trajectoires), ce que Moscou dément. Le canal de Sulina est devenu la principale voie d'exportation des céréales ukrainiennes, et 18 navires ont été touchés au large de la Roumanie et de la Bulgarie, deux membres de l'OTAN, depuis octobre. L'UE dit préparer un « protocole d'urgence » en cas d'actes hostiles, et la Roumanie a abattu samedi un drone qui avait violé son espace aérien.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Détroit d'Ormuz : au moins 200 attaques contre des navires marchands { #detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands data-fav="2026/12/2026-12-19/#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands" }
+### Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel { #israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel data-fav="2026/12/2026-12-20/#israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel" }
 
-Depuis le début de la guerre déclenchée fin février, au moins 200 navires commerciaux ont été attaqués dans le détroit d'Ormuz, passage clé des hydrocarbures du Golfe. Le trafic n'y atteint plus que 58 % de son volume d'avant-guerre, selon les dernières analyses citées par Le Monde. La sécurité de ce détroit reste un enjeu majeur pour les marines déployées dans la région et pour le marché mondial de l'énergie.
+Pour le deuxième samedi de suite, des milliers de partisans de Benyamin Netanyahou ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot, dont ils contestent la légitimité parce qu'il s'appuie sur des députés arabes israéliens. Les heurts ont fait 29 blessés parmi les policiers, et plus de 20 manifestants ont été interpellés. Dans le même temps, le ministre français des Affaires étrangères, Jean-Noël Barrot, est en Israël ce dimanche pour renouer une relation abîmée depuis la reconnaissance de l'État de Palestine par Paris en 2025. Paris attend des gestes sur l'aide humanitaire à Gaza et les violences des colons, alors que la nouvelle coalition refuse elle aussi un État palestinien.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession { #chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession data-fav="2026/12/2026-12-19/#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession" }
+### Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine { #serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine data-fav="2026/12/2026-12-20/#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine" }
 
-Le Premier ministre mauricien Navin Ramgoolam a annoncé le 18 décembre un accord avec le Royaume-Uni sur une feuille de route « crédible » pour la restitution de l'archipel des Chagos, dans l'océan Indien. Des échéances sont fixées jusqu'au début février 2027, avec des discussions entre Britanniques et Américains à la mi-janvier. L'accord signé en mai 2025 n'est toujours pas ratifié par Londres ; l'archipel abrite la base américaine de Diego Garcia, ce qui en fait un dossier sensible avec Washington.
+Selon le New York Times, cité par Le Monde, le renseignement américain attribue aux services secrets russes les explosions qui ont fait des morts dans une usine serbe. Le président serbe par intérim, Aleksandar Cupic, a annoncé samedi, après une réunion des responsables gouvernementaux et des services de sécurité, que Belgrade allait demander une assistance internationale. L'affaire s'ajoute aux sabotages d'infrastructures attribués à Moscou ailleurs en Europe.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261219-maurice-et-le-royaume-uni-se-donnent-deux-mois-pour-tenter-de-d%C3%A9bloquer-le-dossier-des-chagos){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/18/accord-trouve-avec-le-royaume-uni-sur-une-feuille-de-route-credible-pour-la-restitution-des-chagos-selon-maurice_6822863_3210.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban et RDC : l'ONU prolonge ses missions de paix { #liban-et-rdc-lonu-prolonge-ses-missions-de-paix data-fav="2026/12/2026-12-19/#liban-et-rdc-lonu-prolonge-ses-missions-de-paix" }
+### Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled { #nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled data-fav="2026/12/2026-12-20/#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled" }
 
-Le Conseil de sécurité a autorisé la Finul à poursuivre certaines missions au Liban en 2027 : aide au déminage, soutien à la marine libanaise, information sur les « événements majeurs » au sud du Litani et maintien des contacts entre armées libanaise et israélienne. Le même jour, le mandat de la Monusco en RDC a été renouvelé pour un an, avec un possible retour des casques bleus au Sud-Kivu, plus de deux ans après leur retrait.
+Dans son index 2026 des conflits, l'ONG Acled classe le Nigeria au deuxième rang des pays où la violence armée tue le plus, avec plus de 15 000 morts en un an, juste derrière l'Ukraine et devant le Soudan, la RDC et le Sahel. Le pays est aussi cinquième pour la fragmentation des conflits : Boko Haram, l'État islamique, des milices, du banditisme et des affrontements communautaires pour les terres arables.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html){ .src target="_blank" rel="noopener" } [RFI](https://www.rfi.fr/fr/afrique/20261219-rdc-le-mandat-de-la-monusco-renouvel%C3%A9-pour-un-an-dans-le-sud-kivu){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Guerre hybride : 24 actions hostiles recensées en Europe en une semaine { #guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine data-fav="2026/12/2026-12-19/#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine" }
+### KNDS : l'Allemagne entre à parité avec la France { #knds-lallemagne-entre-a-parite-avec-la-france data-fav="2026/12/2026-12-20/#knds-lallemagne-entre-a-parite-avec-la-france" }
 
-Du 12 au 18 décembre, l'Observatoire de la guerre politique en Europe du Grand Continent a compté 24 actions hostiles, dont 10 attribuées ou attribuables à la Russie : sabotages, cyberattaques, espionnage, incidents aériens. La France est le pays le plus visé (5 cas), avec des intrusions sur des sites de fabricants de drones militaires et des drones non identifiés au-dessus de la base navale de Toulon. En Finlande, le capitaine russe d'un cargo a été condamné pour avoir endommagé deux câbles sous-marins reliant le pays à l'Estonie.
+Par l'intermédiaire de la banque publique KfW, Berlin a signé le rachat de toutes les parts de la famille Bode-Wegmann et détient désormais 50 % de KNDS, à égalité avec l'État français. Le coût serait d'environ 6,6 milliards d'euros selon des sources parlementaires. L'introduction en Bourse prévue, repoussée après la baisse des valeurs de défense, reste visée pour 2027. Côté allemand, le groupe produit notamment le Leopard 2, le Puma, le Boxer et le PzH 2000.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire { #japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire data-fav="2026/12/2026-12-19/#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire" }
+### Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical { #taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical data-fav="2026/12/2026-12-20/#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical" }
 
-Tokyo a adopté le 18 décembre ses trois nouveaux documents de sécurité, avec un programme de défense 2027-2031 de 66 300 milliards de yens (environ 411 milliards de dollars), 54 % de plus que le précédent. La marine japonaise doit recevoir trois sous-marins dotés de lanceurs verticaux, armés de missiles de croisière hypersoniques, le premier attendu d'ici fin 2035 ; une décision sur la propulsion nucléaire est visée pour l'exercice 2027. En contrepartie, l'objectif de flotte de surface passe de 56 à 46 bâtiments, compensé par davantage de drones.
+Une photo officielle montre la frégate ROCS Cheng De, première de la classe Kang Ding (dérivée des La Fayette français) à achever sa modernisation, avec un lanceur vertical taïwanais Hua Yang de huit cellules. Chaque cellule peut emporter quatre missiles surface-air TC-2N, soit 32 missiles d'une portée d'environ 30 km, contre 5 km pour l'ancien Sea Chaparral. Ces travaux de mi-vie, budgétés à environ 1,3 milliard de dollars, doivent être terminés sur les six navires d'ici fin 2030.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le Danemark renforce son choix du SAMP/T NG franco-italien { #le-danemark-renforce-son-choix-du-sampt-ng-franco-italien data-fav="2026/12/2026-12-19/#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien" }
+### Italie : un nouveau navire de renseignement électronique pour la Marina { #italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina data-fav="2026/12/2026-12-20/#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina" }
 
-Copenhague investit environ 1 milliard d'euros supplémentaires dans des systèmes de défense antiaérienne et antimissile SAMP/T NG (Eurosam : MBDA et Thales), choisis en 2025 de préférence au Patriot américain. Lors de la visite de la ministre des Armées Catherine Vautrin, une lettre d'intention a été signée pour étudier une ligne d'assemblage et de maintenance de missiles Aster 30 au Danemark. Le ministère danois invoque l'expérience ukrainienne et la menace balistique et hypersonique.
+Orizzonte Sistemi Navali (Fincantieri 51 %, Leonardo 49 %) a signé le contrat d'un navire AGS de renseignement d'origine électromagnétique, avec une option pour un second, afin de remplacer l'Elettra. Long de 121 m pour environ 8 300 tonnes, il pourra aussi mettre en œuvre des drones et contribuer à la protection des infrastructures sous-marines contre les menaces hybrides. Livraisons prévues en 2034 et 2035 à Castellammare di Stabia.
 
-[Zone Militaire](https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/18/le-danemark-investit-plus-d-un-milliard-d-euros-dans-des-systemes-de-defense-antiaerienne-franco-italiens_6822817_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Dissuasion avancée : un cadre de coopération France-Belgique { #dissuasion-avancee-un-cadre-de-cooperation-france-belgique data-fav="2026/12/2026-12-19/#dissuasion-avancee-un-cadre-de-cooperation-france-belgique" }
+### Rheinmetall veut un chantier de frégates en Floride { #rheinmetall-veut-un-chantier-de-fregates-en-floride data-fav="2026/12/2026-12-20/#rheinmetall-veut-un-chantier-de-fregates-en-floride" }
 
-La France et la Belgique ont établi un « cadre de coopération bilatérale relatif à la dissuasion avancée », concept présenté par Emmanuel Macron à l'Île-Longue le 2 mars. Il prévoit un dialogue renforcé et de nouvelles pistes de coopération, sans partage de la décision ni de la planification, qui restent françaises. Ce cadre complète la mission nucléaire de l'OTAN, à laquelle la Belgique contribue avec ses F-35A ; après le Royaume-Uni, la Suède et l'Allemagne, elle pourrait à son tour être associée aux exercices des forces stratégiques françaises.
+American Rheinmetall a signé avec le port de Tampa un protocole d'accord pour créer son premier chantier naval aux États-Unis, dédié à la production en série de la frégate GMF140, qu'il propose à l'US Navy. Ce projet, qui dépend de futures commandes, annonce au moins 1 700 emplois. Il illustre la course des industriels européens pour combler le manque de capacités de construction navale américaines.
 
-[Zone Militaire](https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/){ .src target="_blank" rel="noopener" } [dissuasion](themes/dissuasion.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière { #finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere data-fav="2026/12/2026-12-19/#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere" }
+### Armée de Terre : le blindé de reconnaissance VBAE « à la dérive » { #armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive data-fav="2026/12/2026-12-20/#armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive" }
 
-La marine finlandaise remplacera ses batteries côtières 130 53 TK des années 1980 (canon de 130 mm, une quinzaine encore en service) par l'obusier automoteur sur roues ATMOS 2000 d'Elbit Systems, de 155 mm et 41 km de portée. Helsinki le juge le seul système conforme à ses exigences et le plus avantageux économiquement. C'est un nouveau revers pour le CAESAr de KNDS France, après le Danemark, le Brésil, la Colombie et l'Argentine.
+Un rapport parlementaire des députés Michel Criaud et Romain Tonussi sur l'avenir de la cavalerie juge « à la dérive » le programme franco-belge VBAE, censé remplacer le VBL. La LPM prévoyait 180 véhicules livrés avant 2030, mais le programme a été reporté en avril, jugé « trop cher, trop tardif et trop technologique ». Paris privilégie la mobilité, Bruxelles un véhicule amphibie et plus blindé, et l'Ukraine remet en cause la reconnaissance en véhicule sous la menace des drones. Le programme est ramené de cinq à trois versions.
 
-[Zone Militaire](https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### US Navy : un sous-marin livré, des navires amphibies commandés { #us-navy-un-sous-marin-livre-des-navires-amphibies-commandes data-fav="2026/12/2026-12-19/#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes" }
-
-Le sous-marin nucléaire d'attaque Arkansas (SSN 800), 27e de la classe Virginia, a été livré le 18 décembre par Newport News, avec trois ans de retard sur le calendrier initial ; sa mise en service est prévue au printemps 2027. Le même jour, Fincantieri a obtenu 1,2 milliard de dollars pour construire quatre Landing Ships Medium de classe McClung, dérivés du LST-100 néerlandais de Damen ; le programme pourrait compter jusqu'à 35 navires.
-
-[USNI News](https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy){ .src target="_blank" rel="noopener" } [Naval News](https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ Le sous-marin nucléaire d'attaque Arkansas (SSN 800), 27e de la classe Virginia
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - France-Israël : l'amorce d'un dégel diplomatique
+    - Détroit d'Ormuz : au moins 200 attaques contre des navires marchands
+    - Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession
+    - *et 7 autres…*
 
 - [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">8 actus · 3 min</span>
 
@@ -174,16 +170,9 @@ Le sous-marin nucléaire d'attaque Arkansas (SSN 800), 27e de la classe Virginia
     - Cédéao : une brigade antiterroriste d'ici mi-2027
     - *et 7 autres…*
 
-- [**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Belgique : le gouvernement De Wever tombe sur le budget
-    - Kaliningrad, nouveau point de fixation entre Moscou et les Européens
-    - Ingérences russes : la présidentielle française visée
-    - *et 7 autres…*
-
 </div>
 
-[Les 37 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 38 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

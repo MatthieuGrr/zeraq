@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-37 veilles et 344 actus, de la plus récente à la plus ancienne.
+38 veilles et 353 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">9 actus</span>  
+Mer Noire : trois navires marchands frappés par des drones près des… · Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot… · Serbie : Washington attribue à la Russie les explosions meurtrières… · Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled · KNDS : l'Allemagne entre à parité avec la France · Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical · Italie : un nouveau navire de renseignement électronique pour la… · Rheinmetall veut un chantier de frégates en Floride · Armée de Terre : le blindé de reconnaissance VBAE « à la dérive »
 
 [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">10 actus</span>  
 France-Israël : l'amorce d'un dégel diplomatique · Détroit d'Ormuz : au moins 200 attaques contre des navires marchands · Chagos : Maurice et Londres se donnent deux mois pour débloquer la… · Liban et RDC : l'ONU prolonge ses missions de paix · Guerre hybride : 24 actions hostiles recensées en Europe en une… · Japon : sous-marins lance-missiles et réflexion sur la propulsion… · Le Danemark renforce son choix du SAMP/T NG franco-italien · Dissuasion avancée : un cadre de coopération France-Belgique · Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière · US Navy : un sous-marin livré, des navires amphibies commandés

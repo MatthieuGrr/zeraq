@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-35 actus sur ce thème · [tous les thèmes](../tags.md)
+36 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](../2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>
 - [L'UE et l'Inde signent leur accord de libre-échange](../2026/12/2026-12-17.md#lue-et-linde-signent-leur-accord-de-libre-echange) <span class="carte-meta">17 déc.</span>
 - [Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain](../2026/12/2026-12-16.md#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain) <span class="carte-meta">16 déc.</span>
 - [Canada-Inde : un accord de libre-échange pour solder la brouille](../2026/12/2026-12-14.md#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille) <span class="carte-meta">14 déc.</span>

@@ -8,12 +8,15 @@ search:
 
 # marine
 
-132 actus sur ce thème · [tous les thèmes](../tags.md)
+135 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](../2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>
+- [Italie : un nouveau navire de renseignement électronique pour la Marina](../2026/12/2026-12-20.md#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina) <span class="carte-meta">20 déc.</span>
+- [Rheinmetall veut un chantier de frégates en Floride](../2026/12/2026-12-20.md#rheinmetall-veut-un-chantier-de-fregates-en-floride) <span class="carte-meta">20 déc.</span>
 - [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](../2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
 - [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](../2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
 - [Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière](../2026/12/2026-12-19.md#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere) <span class="carte-meta">19 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # Amériques
 
-58 actus sur ce thème · [tous les thèmes](../tags.md)
+59 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine](../2026/12/2026-12-20.md#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine) <span class="carte-meta">20 déc.</span>
 - [France-Israël : l'amorce d'un dégel diplomatique](../2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
 - [US Navy : un sous-marin livré, des navires amphibies commandés](../2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>
 - [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](../2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>

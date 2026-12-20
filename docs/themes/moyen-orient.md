@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-53 actus sur ce thème · [tous les thèmes](../tags.md)
+54 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel](../2026/12/2026-12-20.md#israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel) <span class="carte-meta">20 déc.</span>
 - [France-Israël : l'amorce d'un dégel diplomatique](../2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
 - [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](../2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
 - [Liban et RDC : l'ONU prolonge ses missions de paix](../2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
