@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+56 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : frappes de drones sur un camp de déplacés au Darfour](../2026/12/2026-12-21.md#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour) <span class="carte-meta">21 déc.</span>
 - [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](../2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>
 - [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](../2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
 - [Liban et RDC : l'ONU prolonge ses missions de paix](../2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>

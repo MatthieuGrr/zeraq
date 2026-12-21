@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>135</small>](#marine){ .tag } [défense <small>148</small>](#defense){ .tag } [dissuasion <small>11</small>](#dissuasion){ .tag } [industrie <small>23</small>](#industrie){ .tag } [Europe <small>57</small>](#europe){ .tag } [Russie-Ukraine <small>70</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>54</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>36</small>](#indo-pacifique){ .tag } [Afrique <small>55</small>](#afrique){ .tag } [Amériques <small>59</small>](#ameriques){ .tag } [cyber <small>3</small>](#cyber){ .tag } [géopolitique <small>3</small>](#geopolitique){ .tag }
+[marine <small>138</small>](#marine){ .tag } [défense <small>153</small>](#defense){ .tag } [dissuasion <small>11</small>](#dissuasion){ .tag } [industrie <small>23</small>](#industrie){ .tag } [Europe <small>57</small>](#europe){ .tag } [Russie-Ukraine <small>71</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>56</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>38</small>](#indo-pacifique){ .tag } [Afrique <small>56</small>](#afrique){ .tag } [Amériques <small>61</small>](#ameriques){ .tag } [cyber <small>3</small>](#cyber){ .tag } [géopolitique <small>3</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [Mer Rouge : les Houthis frappent un site gazier à Djeddah](2026/12/2026-12-21.md#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah) <span class="carte-meta">21 déc.</span>
+- [Inde : la marine renforce sa lutte anti-sous-marine côtière](2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>
+- [Canada : baptême du ravitailleur HMCS Preserver](2026/12/2026-12-21.md#canada-bapteme-du-ravitailleur-hmcs-preserver) <span class="carte-meta">21 déc.</span>
 - [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>
 - [Italie : un nouveau navire de renseignement électronique pour la Marina](2026/12/2026-12-20.md#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina) <span class="carte-meta">20 déc.</span>
 - [Rheinmetall veut un chantier de frégates en Floride](2026/12/2026-12-20.md#rheinmetall-veut-un-chantier-de-fregates-en-floride) <span class="carte-meta">20 déc.</span>
-- [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
-- [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
-- [Finlande : l'ATMOS israélien préféré au CAESAr pour la défense côtière](2026/12/2026-12-19.md#finlande-latmos-israelien-prefere-au-caesar-pour-la-defense-cotiere) <span class="carte-meta">19 déc.</span>
 
-[Les 135 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 138 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
+- [Ukraine : nouvelles frappes contre le pont de Crimée](2026/12/2026-12-21.md#ukraine-nouvelles-frappes-contre-le-pont-de-crimee) <span class="carte-meta">21 déc.</span>
+- [Liban : le Hezbollah défie l'État, Macron auprès de la Finul](2026/12/2026-12-21.md#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul) <span class="carte-meta">21 déc.</span>
+- [Soudan : frappes de drones sur un camp de déplacés au Darfour](2026/12/2026-12-21.md#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour) <span class="carte-meta">21 déc.</span>
+- [États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès](2026/12/2026-12-21.md#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres) <span class="carte-meta">21 déc.</span>
+- [Armée de Terre : le Jaguar va recevoir une capacité antidrone](2026/12/2026-12-21.md#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone) <span class="carte-meta">21 déc.</span>
 - [Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines](2026/12/2026-12-20.md#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines) <span class="carte-meta">20 déc.</span>
-- [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>
-- [Italie : un nouveau navire de renseignement électronique pour la Marina](2026/12/2026-12-20.md#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina) <span class="carte-meta">20 déc.</span>
-- [Armée de Terre : le blindé de reconnaissance VBAE « à la dérive »](2026/12/2026-12-20.md#armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive) <span class="carte-meta">20 déc.</span>
-- [Guerre hybride : 24 actions hostiles recensées en Europe en une semaine](2026/12/2026-12-19.md#guerre-hybride-24-actions-hostiles-recensees-en-europe-en-une-semaine) <span class="carte-meta">19 déc.</span>
-- [Japon : sous-marins lance-missiles et réflexion sur la propulsion nucléaire](2026/12/2026-12-19.md#japon-sous-marins-lance-missiles-et-reflexion-sur-la-propulsion-nucleaire) <span class="carte-meta">19 déc.</span>
 
-[Les 148 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 153 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
@@ -71,58 +71,58 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Russie-Ukraine { #russie-ukraine }
 
+- [Ukraine : nouvelles frappes contre le pont de Crimée](2026/12/2026-12-21.md#ukraine-nouvelles-frappes-contre-le-pont-de-crimee) <span class="carte-meta">21 déc.</span>
 - [Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines](2026/12/2026-12-20.md#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines) <span class="carte-meta">20 déc.</span>
 - [Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine](2026/12/2026-12-20.md#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine) <span class="carte-meta">20 déc.</span>
 - [Ukraine : les Européens font bloc, nouvel échange de prisonniers](2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>
 - [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>
 - [Ukraine : la défense aérienne distancée par l'innovation russe](2026/12/2026-12-14.md#ukraine-la-defense-aerienne-distancee-par-linnovation-russe) <span class="carte-meta">14 déc.</span>
-- [Kaliningrad, nouveau point de fixation entre Moscou et les Européens](2026/12/2026-12-13.md#kaliningrad-nouveau-point-de-fixation-entre-moscou-et-les-europeens) <span class="carte-meta">13 déc.</span>
 
-[Les 70 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
+[Les 71 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
 
 ## Moyen-Orient { #moyen-orient }
 
+- [Liban : le Hezbollah défie l'État, Macron auprès de la Finul](2026/12/2026-12-21.md#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul) <span class="carte-meta">21 déc.</span>
+- [Mer Rouge : les Houthis frappent un site gazier à Djeddah](2026/12/2026-12-21.md#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah) <span class="carte-meta">21 déc.</span>
 - [Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel](2026/12/2026-12-20.md#israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel) <span class="carte-meta">20 déc.</span>
 - [France-Israël : l'amorce d'un dégel diplomatique](2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
 - [Détroit d'Ormuz : au moins 200 attaques contre des navires marchands](2026/12/2026-12-19.md#detroit-dormuz-au-moins-200-attaques-contre-des-navires-marchands) <span class="carte-meta">19 déc.</span>
 - [Liban et RDC : l'ONU prolonge ses missions de paix](2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
-- [Syrie : quatre casques bleus tués par un obus israélien](2026/12/2026-12-18.md#syrie-quatre-casques-bleus-tues-par-un-obus-israelien) <span class="carte-meta">18 déc.</span>
-- [Liban : l'État face à la contestation du Hezbollah](2026/12/2026-12-15.md#liban-letat-face-a-la-contestation-du-hezbollah) <span class="carte-meta">15 déc.</span>
 
-[Les 54 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 56 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
+- [Armée de Terre : le Jaguar va recevoir une capacité antidrone](2026/12/2026-12-21.md#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone) <span class="carte-meta">21 déc.</span>
+- [Inde : la marine renforce sa lutte anti-sous-marine côtière](2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>
 - [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>
 - [L'UE et l'Inde signent leur accord de libre-échange](2026/12/2026-12-17.md#lue-et-linde-signent-leur-accord-de-libre-echange) <span class="carte-meta">17 déc.</span>
 - [Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain](2026/12/2026-12-16.md#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain) <span class="carte-meta">16 déc.</span>
 - [Canada-Inde : un accord de libre-échange pour solder la brouille](2026/12/2026-12-14.md#canada-inde-un-accord-de-libre-echange-pour-solder-la-brouille) <span class="carte-meta">14 déc.</span>
-- [Corée du Sud : feu vert au sous-marin nucléaire Jangbogo-N](2026/12/2026-12-10.md#coree-du-sud-feu-vert-au-sous-marin-nucleaire-jangbogo-n) <span class="carte-meta">10 déc.</span>
-- [Afghanistan-Pakistan : frappes et représailles](2026/12/2026-12-09.md#afghanistan-pakistan-frappes-et-represailles) <span class="carte-meta">9 déc.</span>
 
-[Les 36 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
+[Les 38 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
 
 ## Afrique { #afrique }
 
+- [Soudan : frappes de drones sur un camp de déplacés au Darfour](2026/12/2026-12-21.md#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour) <span class="carte-meta">21 déc.</span>
 - [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>
 - [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>
 - [Liban et RDC : l'ONU prolonge ses missions de paix](2026/12/2026-12-19.md#liban-et-rdc-lonu-prolonge-ses-missions-de-paix) <span class="carte-meta">19 déc.</span>
 - [Soudan : crainte d'un nouveau front à Gedaref, près de l'Éthiopie](2026/12/2026-12-18.md#soudan-crainte-dun-nouveau-front-a-gedaref-pres-de-lethiopie) <span class="carte-meta">18 déc.</span>
 - [Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad](2026/12/2026-12-17.md#sahel-lue-lance-une-mission-de-securite-en-mauritanie-et-au-tchad) <span class="carte-meta">17 déc.</span>
-- [Chagos : Maurice menace Londres d'un arbitrage sur le droit de la mer](2026/12/2026-12-17.md#chagos-maurice-menace-londres-dun-arbitrage-sur-le-droit-de-la-mer) <span class="carte-meta">17 déc.</span>
 
-[Les 55 actus « Afrique » →](themes/afrique.md){ .lien-suite }
+[Les 56 actus « Afrique » →](themes/afrique.md){ .lien-suite }
 
 ## Amériques { #ameriques }
 
+- [États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès](2026/12/2026-12-21.md#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres) <span class="carte-meta">21 déc.</span>
+- [Canada : baptême du ravitailleur HMCS Preserver](2026/12/2026-12-21.md#canada-bapteme-du-ravitailleur-hmcs-preserver) <span class="carte-meta">21 déc.</span>
 - [Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine](2026/12/2026-12-20.md#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine) <span class="carte-meta">20 déc.</span>
 - [France-Israël : l'amorce d'un dégel diplomatique](2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
 - [US Navy : un sous-marin livré, des navires amphibies commandés](2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>
 - [Cuba sous pression américaine : surveillance militaire et dépendance commerciale](2026/12/2026-12-18.md#cuba-sous-pression-americaine-surveillance-militaire-et-dependance-commerciale) <span class="carte-meta">18 déc.</span>
-- [Le Brésil arme l'ex-HMS Bulwark](2026/12/2026-12-17.md#le-bresil-arme-lex-hms-bulwark) <span class="carte-meta">17 déc.</span>
-- [G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux](2026/12/2026-12-16.md#g20-de-miami-les-europeens-repliquent-a-poutine-trump-engrange-des-accords-commerciaux) <span class="carte-meta">16 déc.</span>
 
-[Les 59 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 61 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

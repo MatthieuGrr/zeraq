@@ -8,12 +8,17 @@ search:
 
 # défense
 
-148 actus sur ce thème · [tous les thèmes](../tags.md)
+153 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : nouvelles frappes contre le pont de Crimée](../2026/12/2026-12-21.md#ukraine-nouvelles-frappes-contre-le-pont-de-crimee) <span class="carte-meta">21 déc.</span>
+- [Liban : le Hezbollah défie l'État, Macron auprès de la Finul](../2026/12/2026-12-21.md#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul) <span class="carte-meta">21 déc.</span>
+- [Soudan : frappes de drones sur un camp de déplacés au Darfour](../2026/12/2026-12-21.md#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour) <span class="carte-meta">21 déc.</span>
+- [États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès](../2026/12/2026-12-21.md#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres) <span class="carte-meta">21 déc.</span>
+- [Armée de Terre : le Jaguar va recevoir une capacité antidrone](../2026/12/2026-12-21.md#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone) <span class="carte-meta">21 déc.</span>
 - [Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines](../2026/12/2026-12-20.md#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines) <span class="carte-meta">20 déc.</span>
 - [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](../2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>
 - [Italie : un nouveau navire de renseignement électronique pour la Marina](../2026/12/2026-12-20.md#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina) <span class="carte-meta">20 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+61 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès](../2026/12/2026-12-21.md#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres) <span class="carte-meta">21 déc.</span>
+- [Canada : baptême du ravitailleur HMCS Preserver](../2026/12/2026-12-21.md#canada-bapteme-du-ravitailleur-hmcs-preserver) <span class="carte-meta">21 déc.</span>
 - [Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine](../2026/12/2026-12-20.md#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine) <span class="carte-meta">20 déc.</span>
 - [France-Israël : l'amorce d'un dégel diplomatique](../2026/12/2026-12-19.md#france-israel-lamorce-dun-degel-diplomatique) <span class="carte-meta">19 déc.</span>
 - [US Navy : un sous-marin livré, des navires amphibies commandés](../2026/12/2026-12-19.md#us-navy-un-sous-marin-livre-des-navires-amphibies-commandes) <span class="carte-meta">19 déc.</span>

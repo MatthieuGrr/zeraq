@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-38 veilles et 353 actus, de la plus récente à la plus ancienne.
+39 veilles et 361 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">8 actus</span>  
+Ukraine : nouvelles frappes contre le pont de Crimée · Liban : le Hezbollah défie l'État, Macron auprès de la Finul · Mer Rouge : les Houthis frappent un site gazier à Djeddah · Soudan : frappes de drones sur un camp de déplacés au Darfour · États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès · Armée de Terre : le Jaguar va recevoir une capacité antidrone · Inde : la marine renforce sa lutte anti-sous-marine côtière · Canada : baptême du ravitailleur HMCS Preserver
 
 [**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">9 actus</span>  
 Mer Noire : trois navires marchands frappés par des drones près des… · Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot… · Serbie : Washington attribue à la Russie les explosions meurtrières… · Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled · KNDS : l'Allemagne entre à parité avec la France · Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical · Italie : un nouveau navire de renseignement électronique pour la… · Rheinmetall veut un chantier de frégates en Floride · Armée de Terre : le blindé de reconnaissance VBAE « à la dérive »

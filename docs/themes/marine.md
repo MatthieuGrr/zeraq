@@ -8,12 +8,15 @@ search:
 
 # marine
 
-135 actus sur ce thème · [tous les thèmes](../tags.md)
+138 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Mer Rouge : les Houthis frappent un site gazier à Djeddah](../2026/12/2026-12-21.md#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah) <span class="carte-meta">21 déc.</span>
+- [Inde : la marine renforce sa lutte anti-sous-marine côtière](../2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>
+- [Canada : baptême du ravitailleur HMCS Preserver](../2026/12/2026-12-21.md#canada-bapteme-du-ravitailleur-hmcs-preserver) <span class="carte-meta">21 déc.</span>
 - [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](../2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>
 - [Italie : un nouveau navire de renseignement électronique pour la Marina](../2026/12/2026-12-20.md#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina) <span class="carte-meta">20 déc.</span>
 - [Rheinmetall veut un chantier de frégates en Floride](../2026/12/2026-12-20.md#rheinmetall-veut-un-chantier-de-fregates-en-floride) <span class="carte-meta">20 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # Russie-Ukraine
 
-70 actus sur ce thème · [tous les thèmes](../tags.md)
+71 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : nouvelles frappes contre le pont de Crimée](../2026/12/2026-12-21.md#ukraine-nouvelles-frappes-contre-le-pont-de-crimee) <span class="carte-meta">21 déc.</span>
 - [Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines](../2026/12/2026-12-20.md#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines) <span class="carte-meta">20 déc.</span>
 - [Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine](../2026/12/2026-12-20.md#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine) <span class="carte-meta">20 déc.</span>
 - [Ukraine : les Européens font bloc, nouvel échange de prisonniers](../2026/12/2026-12-17.md#ukraine-les-europeens-font-bloc-nouvel-echange-de-prisonniers) <span class="carte-meta">17 déc.</span>

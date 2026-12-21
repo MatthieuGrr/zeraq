@@ -15,111 +15,100 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-20.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-21.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 20 décembre 2026](2026/12/2026-12-20.md) { .jour }
+## [Lundi 21 décembre 2026](2026/12/2026-12-21.md) { .jour }
 
-**9 actus** · 4 min de lecture
+**8 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines { #mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines data-fav="2026/12/2026-12-20/#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines" }
+### Ukraine : nouvelles frappes contre le pont de Crimée { #ukraine-nouvelles-frappes-contre-le-pont-de-crimee data-fav="2026/12/2026-12-21/#ukraine-nouvelles-frappes-contre-le-pont-de-crimee" }
 
-Vendredi 18 décembre, trois navires marchands ont été touchés par des drones près de Sulina, à l'embouchure du Danube ; le capitaine du pétrolier-chimiquier Oris Sofi est porté disparu. Le président roumain Nicusor Dan accuse sans détour la Russie (drones lancés depuis la Crimée selon leurs trajectoires), ce que Moscou dément. Le canal de Sulina est devenu la principale voie d'exportation des céréales ukrainiennes, et 18 navires ont été touchés au large de la Roumanie et de la Bulgarie, deux membres de l'OTAN, depuis octobre. L'UE dit préparer un « protocole d'urgence » en cas d'actes hostiles, et la Roumanie a abattu samedi un drone qui avait violé son espace aérien.
+L'armée ukrainienne a revendiqué dimanche 20 décembre une « attaque massive » de drones et de missiles contre le pont de Kertch, qui relie la Russie à la Crimée annexée ; selon le chef de l'administration installée par Moscou, plus de 200 engins ont été lancés et le trafic est suspendu. Kiev dit avoir touché l'arche, un pilier et un joint structurel, ainsi que les voies ferrées. Le pont avait déjà été visé le 18 décembre, et trois fois en novembre : la travée routière principale s'était alors effondrée, ce qui coupe un axe logistique majeur pour les forces russes en Crimée. Les deux camps ont pourtant convenu de trois courtes trêves pendant les fêtes (24-26 décembre, 31 décembre-2 janvier, 6-8 janvier).
 
-[RFI](https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel { #israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel data-fav="2026/12/2026-12-20/#israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel" }
+### Liban : le Hezbollah défie l'État, Macron auprès de la Finul { #liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul data-fav="2026/12/2026-12-21/#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul" }
 
-Pour le deuxième samedi de suite, des milliers de partisans de Benyamin Netanyahou ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot, dont ils contestent la légitimité parce qu'il s'appuie sur des députés arabes israéliens. Les heurts ont fait 29 blessés parmi les policiers, et plus de 20 manifestants ont été interpellés. Dans le même temps, le ministre français des Affaires étrangères, Jean-Noël Barrot, est en Israël ce dimanche pour renouer une relation abîmée depuis la reconnaissance de l'État de Palestine par Paris en 2025. Paris attend des gestes sur l'aide humanitaire à Gaza et les violences des colons, alors que la nouvelle coalition refuse elle aussi un État palestinien.
+Près de 150 000 à 200 000 partisans du Hezbollah se sont rassemblés dimanche à Beyrouth devant le siège du gouvernement, au 20e jour d'un bras de fer sur le renvoi devant la justice de 13 membres du mouvement liés à une saisie de 500 kg d'explosifs. Un homme a été tué par des tirs visant des manifestants, premier mort de la contestation ; le gouvernement de Nawaf Salam refuse de revenir sur sa décision d'interdire les activités militaires du Hezbollah. Emmanuel Macron est attendu ce lundi au Liban pour le Noël des troupes auprès des quelque 700 soldats français de la Finul, force de l'ONU qui sera liquidée fin 2027. La veille, à Jérusalem, le ministre Jean-Noël Barrot a appelé au retrait des forces israéliennes du Liban.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine { #serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine data-fav="2026/12/2026-12-20/#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine" }
+### Mer Rouge : les Houthis frappent un site gazier à Djeddah { #mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah data-fav="2026/12/2026-12-21/#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah" }
 
-Selon le New York Times, cité par Le Monde, le renseignement américain attribue aux services secrets russes les explosions qui ont fait des morts dans une usine serbe. Le président serbe par intérim, Aleksandar Cupic, a annoncé samedi, après une réunion des responsables gouvernementaux et des services de sécurité, que Belgrade allait demander une assistance internationale. L'affaire s'ajoute aux sabotages d'infrastructures attribués à Moscou ailleurs en Europe.
+La coalition menée par l'Arabie saoudite au Yémen a annoncé dimanche qu'un drone houthi avait frappé un site de la compagnie de gaz Khazzen dans le port saoudien de Djeddah, et promis une « réponse immédiate ». Les Houthis avaient menacé de viser les ports saoudiens de la mer Rouge en représailles à des frappes saoudiennes sur le port yéménite de Ras Issa ; ils affirment que des raids sur Sanaa ont fait dix morts le 18 décembre. Depuis la reprise des hostilités cet été, Riyad bombarde régulièrement les Houthis, qui ripostent contre des installations énergétiques, des aéroports et des tours du royaume.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled { #nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled data-fav="2026/12/2026-12-20/#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled" }
+### Soudan : frappes de drones sur un camp de déplacés au Darfour { #soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour data-fav="2026/12/2026-12-21/#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour" }
 
-Dans son index 2026 des conflits, l'ONG Acled classe le Nigeria au deuxième rang des pays où la violence armée tue le plus, avec plus de 15 000 morts en un an, juste derrière l'Ukraine et devant le Soudan, la RDC et le Sahel. Le pays est aussi cinquième pour la fragmentation des conflits : Boko Haram, l'État islamique, des milices, du banditisme et des affrontements communautaires pour les terres arables.
+Des drones ont frappé samedi soir un terrain de football et un marché du camp de déplacés de Nyala, capitale du Darfour du Sud contrôlée par les paramilitaires des Forces de soutien rapide (FSR). L'ONU évoque « des dizaines de morts dont plusieurs enfants », d'autres sources une dizaine. Selon les Nations unies, près de 75 % des civils tués en 2026 dans cette guerre, soit plus de 1 600 personnes, l'ont été par des drones, devenus l'arme principale pour frapper loin sans exposer les combattants.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261220-soudan-des-frappes-de-drones-font-plusieurs-morts-dans-un-camp-de-d%C3%A9plac%C3%A9s-du-darfour){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### KNDS : l'Allemagne entre à parité avec la France { #knds-lallemagne-entre-a-parite-avec-la-france data-fav="2026/12/2026-12-20/#knds-lallemagne-entre-a-parite-avec-la-france" }
+### États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès { #etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres data-fav="2026/12/2026-12-21/#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres" }
 
-Par l'intermédiaire de la banque publique KfW, Berlin a signé le rachat de toutes les parts de la famille Bode-Wegmann et détient désormais 50 % de KNDS, à égalité avec l'État français. Le coût serait d'environ 6,6 milliards d'euros selon des sources parlementaires. L'introduction en Bourse prévue, repoussée après la baisse des valeurs de défense, reste visée pour 2027. Côté allemand, le groupe produit notamment le Leopard 2, le Puma, le Boxer et le PzH 2000.
+L'US Air Force a annoncé que le coût du futur missile balistique intercontinental LGM-35A Sentinel atteindrait 155 à 185 milliards de dollars (en dollars 2020), contre 77,7 milliards estimés à l'origine. Le démocrate Adam Smith, qui doit prendre en janvier la présidence de la commission des forces armées de la Chambre, s'oppose au programme et propose d'étudier une dissuasion sans ICBM. La mise en service a glissé du début des années 2030 au milieu de la décennie, ce qui oblige à prolonger une partie des Minuteman III, composante terrestre de la triade nucléaire américaine.
 
-[Zone Militaire](https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [Europe](themes/europe.md){ .tag }
+[The War Zone](https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical { #taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical data-fav="2026/12/2026-12-20/#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical" }
+### Armée de Terre : le Jaguar va recevoir une capacité antidrone { #armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone data-fav="2026/12/2026-12-21/#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone" }
 
-Une photo officielle montre la frégate ROCS Cheng De, première de la classe Kang Ding (dérivée des La Fayette français) à achever sa modernisation, avec un lanceur vertical taïwanais Hua Yang de huit cellules. Chaque cellule peut emporter quatre missiles surface-air TC-2N, soit 32 missiles d'une portée d'environ 30 km, contre 5 km pour l'ancien Sea Chaparral. Ces travaux de mi-vie, budgétés à environ 1,3 milliard de dollars, doivent être terminés sur les six navires d'ici fin 2030.
+Un rapport parlementaire sur l'avenir de la cavalerie juge que le modèle SCORPION a « atteint ses limites » face à la haute intensité : combat collaboratif inabouti à cause des retards de la radio CONTACT, et véhicules mal protégés contre les drones et munitions rôdeuses. Pour l'engin blindé de reconnaissance et de combat Jaguar, des essais sont prévus en 2027 pour qualifier en 2028 l'obus antiaérien A3B (Airburst) de son canon de 40 mm, et le brouilleur ECLIPSE doit être installé. Les cages antidrones actuelles ne sont qu'une solution temporaire en attendant une protection active comme le système Diamant.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Italie : un nouveau navire de renseignement électronique pour la Marina { #italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina data-fav="2026/12/2026-12-20/#italie-un-nouveau-navire-de-renseignement-electronique-pour-la-marina" }
+### Inde : la marine renforce sa lutte anti-sous-marine côtière { #inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere data-fav="2026/12/2026-12-21/#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere" }
 
-Orizzonte Sistemi Navali (Fincantieri 51 %, Leonardo 49 %) a signé le contrat d'un navire AGS de renseignement d'origine électromagnétique, avec une option pour un second, afin de remplacer l'Elettra. Long de 121 m pour environ 8 300 tonnes, il pourra aussi mettre en œuvre des drones et contribuer à la protection des infrastructures sous-marines contre les menaces hybrides. Livraisons prévues en 2034 et 2035 à Castellammare di Stabia.
+La marine indienne a admis au service le 18 décembre à Visakhapatnam l'INS Amini, petit bâtiment de lutte anti-sous-marine en eaux peu profondes (ASW SWC) construit par GRSE, ainsi qu'un navire de soutien à la plongée, le DSC A22. Propulsé par hydrojets, l'Amini emporte torpilles légères, lance-roquettes et sonars, et peut aussi poser des mines. Ces livraisons renforcent la surveillance sous-marine sur la façade orientale, face au golfe du Bengale, dans un contexte de présence croissante de sous-marins chinois dans l'océan Indien.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Rheinmetall veut un chantier de frégates en Floride { #rheinmetall-veut-un-chantier-de-fregates-en-floride data-fav="2026/12/2026-12-20/#rheinmetall-veut-un-chantier-de-fregates-en-floride" }
+### Canada : baptême du ravitailleur HMCS Preserver { #canada-bapteme-du-ravitailleur-hmcs-preserver data-fav="2026/12/2026-12-21/#canada-bapteme-du-ravitailleur-hmcs-preserver" }
 
-American Rheinmetall a signé avec le port de Tampa un protocole d'accord pour créer son premier chantier naval aux États-Unis, dédié à la production en série de la frégate GMF140, qu'il propose à l'US Navy. Ce projet, qui dépend de futures commandes, annonce au moins 1 700 emplois. Il illustre la course des industriels européens pour combler le manque de capacités de construction navale américaines.
+Le chantier Seaspan de Vancouver a baptisé le 18 décembre le futur HMCS Preserver, second ravitailleur de la classe Protecteur (173,7 m, les plus longs navires militaires jamais construits au Canada), dérivé de la classe allemande Berlin. Livré début 2028, il rendra à la Marine royale canadienne une capacité de ravitaillement à la mer sur la côte Est ; le Protecteur doit être livré à l'été 2027 pour la côte Pacifique. Les deux navires sont construits dans le cadre d'un contrat de 2,4 milliards de dollars canadiens.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Armée de Terre : le blindé de reconnaissance VBAE « à la dérive » { #armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive data-fav="2026/12/2026-12-20/#armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive" }
-
-Un rapport parlementaire des députés Michel Criaud et Romain Tonussi sur l'avenir de la cavalerie juge « à la dérive » le programme franco-belge VBAE, censé remplacer le VBL. La LPM prévoyait 180 véhicules livrés avant 2030, mais le programme a été reporté en avril, jugé « trop cher, trop tardif et trop technologique ». Paris privilégie la mobilité, Bruxelles un véhicule amphibie et plus blindé, et l'Ukraine remet en cause la reconnaissance en véhicule sous la menace des drones. Le programme est ramené de cinq à trois versions.
-
-[Zone Militaire](https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +116,13 @@ Un rapport parlementaire des députés Michel Criaud et Romain Tonussi sur l'ave
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines
+    - Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel
+    - Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine
+    - *et 6 autres…*
 
 - [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -163,16 +159,9 @@ Un rapport parlementaire des députés Michel Criaud et Romain Tonussi sur l'ave
     - Liban : l'État face à la contestation du Hezbollah
     - *et 6 autres…*
 
-- [**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Israël : le gouvernement Eisenkot change de ton sur Gaza et renoue avec l'Europe
-    - G20 de Miami : les Européens en spectateurs
-    - Cédéao : une brigade antiterroriste d'ici mi-2027
-    - *et 7 autres…*
-
 </div>
 
-[Les 38 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 39 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

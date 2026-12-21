@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-36 actus sur ce thème · [tous les thèmes](../tags.md)
+38 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Armée de Terre : le Jaguar va recevoir une capacité antidrone](../2026/12/2026-12-21.md#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone) <span class="carte-meta">21 déc.</span>
+- [Inde : la marine renforce sa lutte anti-sous-marine côtière](../2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>
 - [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](../2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>
 - [L'UE et l'Inde signent leur accord de libre-échange](../2026/12/2026-12-17.md#lue-et-linde-signent-leur-accord-de-libre-echange) <span class="carte-meta">17 déc.</span>
 - [Mer de Chine méridionale : exercice Sama Sama sans navire de combat américain](../2026/12/2026-12-16.md#mer-de-chine-meridionale-exercice-sama-sama-sans-navire-de-combat-americain) <span class="carte-meta">16 déc.</span>
