@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-39 veilles et 361 actus, de la plus récente à la plus ancienne.
+40 veilles et 370 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">9 actus</span>  
+Liban : Macron plaide pour une « nouvelle mission multinationale »… · ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres · Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne · Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une… · Marine chinoise : le Liaoning boucle un déploiement record de deux… · Russie : Poutine relève encore le plafond des effectifs militaires · « Nordic Air Power » : vers une force aérienne nordique de 250… · Le Brésil commande seize Gripen E/F supplémentaires · Chine : un nouvel avion de combat furtif monomoteur aperçu
 
 [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">8 actus</span>  
 Ukraine : nouvelles frappes contre le pont de Crimée · Liban : le Hezbollah défie l'État, Macron auprès de la Finul · Mer Rouge : les Houthis frappent un site gazier à Djeddah · Soudan : frappes de drones sur un camp de déplacés au Darfour · États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès · Armée de Terre : le Jaguar va recevoir une capacité antidrone · Inde : la marine renforce sa lutte anti-sous-marine côtière · Canada : baptême du ravitailleur HMCS Preserver

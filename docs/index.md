@@ -15,100 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-21.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-22.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Lundi 21 décembre 2026](2026/12/2026-12-21.md) { .jour }
+## [Mardi 22 décembre 2026](2026/12/2026-12-22.md) { .jour }
 
-**8 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Ukraine : nouvelles frappes contre le pont de Crimée { #ukraine-nouvelles-frappes-contre-le-pont-de-crimee data-fav="2026/12/2026-12-21/#ukraine-nouvelles-frappes-contre-le-pont-de-crimee" }
+### Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul { #liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul data-fav="2026/12/2026-12-22/#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul" }
 
-L'armée ukrainienne a revendiqué dimanche 20 décembre une « attaque massive » de drones et de missiles contre le pont de Kertch, qui relie la Russie à la Crimée annexée ; selon le chef de l'administration installée par Moscou, plus de 200 engins ont été lancés et le trafic est suspendu. Kiev dit avoir touché l'arche, un pilier et un joint structurel, ainsi que les voies ferrées. Le pont avait déjà été visé le 18 décembre, et trois fois en novembre : la travée routière principale s'était alors effondrée, ce qui coupe un axe logistique majeur pour les forces russes en Crimée. Les deux camps ont pourtant convenu de trois courtes trêves pendant les fêtes (24-26 décembre, 31 décembre-2 janvier, 6-8 janvier).
+En visite le 21 décembre sur la base de Deir Kifa auprès des quelque 600 militaires français de la Finul, Emmanuel Macron a appelé à déployer une nouvelle mission multinationale au Liban après le retrait progressif des Casques bleus, pour éviter un « vide sécuritaire ». Elle devrait reposer sur la souveraineté libanaise, une demande des autorités de Beyrouth et un mécanisme de coordination où la France serait présente. Les Casques bleus ne partiront pas le 31 décembre comme prévu : l'ONU se donne jusqu'au 31 mars pour décider des mécanismes de soutien futurs. Le président a fait du retrait israélien du sud du Liban et du désarmement du Hezbollah la condition d'une sécurité durable.
 
-[RFI](https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban : le Hezbollah défie l'État, Macron auprès de la Finul { #liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul data-fav="2026/12/2026-12-21/#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul" }
+### ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres { #onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres data-fav="2026/12/2026-12-22/#onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres" }
 
-Près de 150 000 à 200 000 partisans du Hezbollah se sont rassemblés dimanche à Beyrouth devant le siège du gouvernement, au 20e jour d'un bras de fer sur le renvoi devant la justice de 13 membres du mouvement liés à une saisie de 500 kg d'explosifs. Un homme a été tué par des tirs visant des manifestants, premier mort de la contestation ; le gouvernement de Nawaf Salam refuse de revenir sur sa décision d'interdire les activités militaires du Hezbollah. Emmanuel Macron est attendu ce lundi au Liban pour le Noël des troupes auprès des quelque 700 soldats français de la Finul, force de l'ONU qui sera liquidée fin 2027. La veille, à Jérusalem, le ministre Jean-Noël Barrot a appelé au retrait des forces israéliennes du Liban.
+Faute d'accord sur le successeur d'Antonio Guterres, dont le mandat s'achève le 31 décembre, le Conseil de sécurité a recommandé le 21 décembre de nommer Catherine Pollard secrétaire générale par intérim du 1er janvier au 28 février 2027. Diplomate guyanienne, elle a passé 37 ans à l'ONU et dirige aujourd'hui le département de la gestion (ressources humaines, finances, juridique). La résolution lui interdit d'être ensuite nommée secrétaire générale de plein exercice ; l'Assemblée générale doit encore approuver le choix. Washington et surtout Moscou sont accusés de bloquer la succession.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Mer Rouge : les Houthis frappent un site gazier à Djeddah { #mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah data-fav="2026/12/2026-12-21/#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah" }
+### Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne { #libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne data-fav="2026/12/2026-12-22/#libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne" }
 
-La coalition menée par l'Arabie saoudite au Yémen a annoncé dimanche qu'un drone houthi avait frappé un site de la compagnie de gaz Khazzen dans le port saoudien de Djeddah, et promis une « réponse immédiate ». Les Houthis avaient menacé de viser les ports saoudiens de la mer Rouge en représailles à des frappes saoudiennes sur le port yéménite de Ras Issa ; ils affirment que des raids sur Sanaa ont fait dix morts le 18 décembre. Depuis la reprise des hostilités cet été, Riyad bombarde régulièrement les Houthis, qui ripostent contre des installations énergétiques, des aéroports et des tours du royaume.
+Le Parlement de l'Est libyen a voté le 21 décembre la nomination de Saddam Haftar comme commandant en chef de l'Armée nationale libyenne (ANL), succédant à son père, le maréchal Khalifa Haftar, 83 ans. Il doit prêter serment le 28 décembre. La Libye reste divisée depuis 2014 entre le gouvernement de Tripoli reconnu par l'ONU (Abdelhamid Dbeibah) et l'administration de l'Est tenue par le clan Haftar. Double national américano-libyen, Saddam Haftar est devenu un interlocuteur privilégié de Washington, Ankara et Paris et vise le pouvoir sur tout le pays.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : frappes de drones sur un camp de déplacés au Darfour { #soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour data-fav="2026/12/2026-12-21/#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour" }
+### Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe { #irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe data-fav="2026/12/2026-12-22/#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe" }
 
-Des drones ont frappé samedi soir un terrain de football et un marché du camp de déplacés de Nyala, capitale du Darfour du Sud contrôlée par les paramilitaires des Forces de soutien rapide (FSR). L'ONU évoque « des dizaines de morts dont plusieurs enfants », d'autres sources une dizaine. Selon les Nations unies, près de 75 % des civils tués en 2026 dans cette guerre, soit plus de 1 600 personnes, l'ont été par des drones, devenus l'arme principale pour frapper loin sans exposer les combattants.
+Une frappe, apparemment de drone, contre une voiture sur une autoroute de la province de Dhi Qar (sud de l'Irak) a tué le 21 décembre un haut responsable des Kataëb Hezbollah, milice irakienne pro-iranienne, et trois Iraniens. Des médias locaux évoquent une frappe américaine, sans confirmation officielle. Le Premier ministre Ali al-Zaïdi a ordonné une enquête immédiate et dénoncé une « attaque criminelle » violant la souveraineté irakienne.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261220-soudan-des-frappes-de-drones-font-plusieurs-morts-dans-un-camp-de-d%C3%A9plac%C3%A9s-du-darfour){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès { #etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres data-fav="2026/12/2026-12-21/#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres" }
+### Marine chinoise : le Liaoning boucle un déploiement record de deux mois { #marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois data-fav="2026/12/2026-12-22/#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois" }
 
-L'US Air Force a annoncé que le coût du futur missile balistique intercontinental LGM-35A Sentinel atteindrait 155 à 185 milliards de dollars (en dollars 2020), contre 77,7 milliards estimés à l'origine. Le démocrate Adam Smith, qui doit prendre en janvier la présidence de la commission des forces armées de la Chambre, s'oppose au programme et propose d'étudier une dissuasion sans ICBM. La mise en service a glissé du début des années 2030 au milieu de la décennie, ce qui oblige à prolonger une partie des Minuteman III, composante terrestre de la triade nucléaire américaine.
+Le groupe aéronaval du porte-avions chinois Liaoning est rentré le 21 décembre à Qingdao après plus de deux mois de déploiement « orienté combat » sans aucune escale, un record selon l'armée chinoise. Le groupe a opéré en mer de Chine méridionale, en mer de Sulu et dans le Pacifique occidental. Le Japon l'a suivi lors de son retour par le détroit de Miyako avec les croiseurs Anshan et Wuxi, sous la surveillance d'un destroyer et d'un avion de patrouille maritime P-1. Cette endurance sans escale illustre la montée en puissance de l'aéronavale chinoise loin de ses côtes.
 
-[The War Zone](https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Armée de Terre : le Jaguar va recevoir une capacité antidrone { #armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone data-fav="2026/12/2026-12-21/#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone" }
+### Russie : Poutine relève encore le plafond des effectifs militaires { #russie-poutine-releve-encore-le-plafond-des-effectifs-militaires data-fav="2026/12/2026-12-22/#russie-poutine-releve-encore-le-plafond-des-effectifs-militaires" }
 
-Un rapport parlementaire sur l'avenir de la cavalerie juge que le modèle SCORPION a « atteint ses limites » face à la haute intensité : combat collaboratif inabouti à cause des retards de la radio CONTACT, et véhicules mal protégés contre les drones et munitions rôdeuses. Pour l'engin blindé de reconnaissance et de combat Jaguar, des essais sont prévus en 2027 pour qualifier en 2028 l'obus antiaérien A3B (Airburst) de son canon de 40 mm, et le brouilleur ECLIPSE doit être installé. Les cages antidrones actuelles ne sont qu'une solution temporaire en attendant une protection active comme le système Diamant.
+Un décret du 18 décembre fixe l'effectif réglementaire des forces armées russes à 2 443 830 postes, dont 1 552 700 militaires, cinquième hausse de l'année. Depuis février 2022, le plafond de militaires a augmenté de 539 072 postes (+53 %). La défense absorbe environ 38 % des dépenses fédérales, un record depuis l'URSS. Le recrutement (environ 392 000 à 400 000 contrats en 2026) compense toutefois à peine les pertes estimées entre 350 000 et 450 000 tués et blessés sur la même période.
 
-[Zone Militaire](https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/21/poutine-veut-recruter-plus-dun-demi-million-de-soldats-supplementaires/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Inde : la marine renforce sa lutte anti-sous-marine côtière { #inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere data-fav="2026/12/2026-12-21/#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere" }
+### « Nordic Air Power » : vers une force aérienne nordique de 250 avions de combat { #nordic-air-power-vers-une-force-aerienne-nordique-de-250-avions-de-combat data-fav="2026/12/2026-12-22/#nordic-air-power-vers-une-force-aerienne-nordique-de-250-avions-de-combat" }
 
-La marine indienne a admis au service le 18 décembre à Visakhapatnam l'INS Amini, petit bâtiment de lutte anti-sous-marine en eaux peu profondes (ASW SWC) construit par GRSE, ainsi qu'un navire de soutien à la plongée, le DSC A22. Propulsé par hydrojets, l'Amini emporte torpilles légères, lance-roquettes et sonars, et peut aussi poser des mines. Ces livraisons renforcent la surveillance sous-marine sur la façade orientale, face au golfe du Bengale, dans un contexte de présence croissante de sous-marins chinois dans l'océan Indien.
+Le Danemark, la Suède, la Finlande et la Norvège cherchent à lever les derniers obstacles à la fusion opérationnelle de leurs forces aériennes, lancée par une déclaration d'intention en 2023. Une « division nordique » de treize officiers travaille depuis 2025 au centre d'opérations aériennes de Bodø (Norvège) ; l'objectif est d'employer jusqu'à 250 avions de combat comme une seule force, ce qui la placerait parmi les dix premières au monde. Restent à harmoniser législations, partage des personnels, maintenance et ravitaillement d'appareils de types différents, notamment pour agir hors du cadre de l'article 5 de l'OTAN.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Canada : baptême du ravitailleur HMCS Preserver { #canada-bapteme-du-ravitailleur-hmcs-preserver data-fav="2026/12/2026-12-21/#canada-bapteme-du-ravitailleur-hmcs-preserver" }
+### Le Brésil commande seize Gripen E/F supplémentaires { #le-bresil-commande-seize-gripen-ef-supplementaires data-fav="2026/12/2026-12-22/#le-bresil-commande-seize-gripen-ef-supplementaires" }
 
-Le chantier Seaspan de Vancouver a baptisé le 18 décembre le futur HMCS Preserver, second ravitailleur de la classe Protecteur (173,7 m, les plus longs navires militaires jamais construits au Canada), dérivé de la classe allemande Berlin. Livré début 2028, il rendra à la Marine royale canadienne une capacité de ravitaillement à la mer sur la côte Est ; le Protecteur doit être livré à l'été 2027 pour la côte Pacifique. Les deux navires sont construits dans le cadre d'un contrat de 2,4 milliards de dollars canadiens.
+Saab a annoncé le 18 décembre la signature par le Brésil d'un avenant au contrat de 2014 pour seize Gripen E/F de plus, pour environ 2 milliards d'euros, portant la flotte commandée à 52 appareils. Les livraisons s'étaleront jusqu'en 2036. La force aérienne brésilienne visait 56 appareils, voire 80 à terme, mais les contraintes budgétaires ont réduit l'ambition. Embraer assemble une partie des avions à Gavião Peixoto, fruit des transferts de technologie du programme.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [industrie](themes/industrie.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Chine : un nouvel avion de combat furtif monomoteur aperçu { #chine-un-nouvel-avion-de-combat-furtif-monomoteur-apercu data-fav="2026/12/2026-12-22/#chine-un-nouvel-avion-de-combat-furtif-monomoteur-apercu" }
+
+Des vidéos diffusées le 20 décembre sur les réseaux sociaux chinois montrent en vol un avion de combat inconnu, près d'Anshun, siège de l'avionneur Guizhou (GAIC, groupe AVIC). L'appareil, monomoteur, à ailes en « lambda » et double dérive, semble doté d'une soute interne et effectuait vraisemblablement un vol d'essai. Ces fuites, rarement fortuites en Chine, rappellent la révélation des démonstrateurs J-36 et J-50 en décembre 2024.
+
+[Zone Militaire](https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -116,6 +127,13 @@ Le chantier Seaspan de Vancouver a baptisé le 18 décembre le futur HMCS Preser
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">8 actus · 4 min</span>
+
+    - Ukraine : nouvelles frappes contre le pont de Crimée
+    - Liban : le Hezbollah défie l'État, Macron auprès de la Finul
+    - Mer Rouge : les Houthis frappent un site gazier à Djeddah
+    - *et 5 autres…*
 
 - [**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -152,16 +170,9 @@ Le chantier Seaspan de Vancouver a baptisé le 18 décembre le futur HMCS Preser
     - Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria
     - *et 6 autres…*
 
-- [**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - G20 de Miami : Trump à contre-courant des Européens sur l'Ukraine
-    - Londres attribue au FSB une cyberattaque contre son secteur énergétique
-    - Liban : l'État face à la contestation du Hezbollah
-    - *et 6 autres…*
-
 </div>
 
-[Les 39 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 40 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

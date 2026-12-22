@@ -8,12 +8,13 @@ search:
 
 # marine
 
-138 actus sur ce thème · [tous les thèmes](../tags.md)
+139 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Marine chinoise : le Liaoning boucle un déploiement record de deux mois](../2026/12/2026-12-22.md#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois) <span class="carte-meta">22 déc.</span>
 - [Mer Rouge : les Houthis frappent un site gazier à Djeddah](../2026/12/2026-12-21.md#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah) <span class="carte-meta">21 déc.</span>
 - [Inde : la marine renforce sa lutte anti-sous-marine côtière](../2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>
 - [Canada : baptême du ravitailleur HMCS Preserver](../2026/12/2026-12-21.md#canada-bapteme-du-ravitailleur-hmcs-preserver) <span class="carte-meta">21 déc.</span>

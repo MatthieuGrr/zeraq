@@ -8,12 +8,14 @@ search:
 
 # industrie
 
-23 actus sur ce thème · [tous les thèmes](../tags.md)
+25 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres](../2026/12/2026-12-22.md#onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres) <span class="carte-meta">22 déc.</span>
+- [Le Brésil commande seize Gripen E/F supplémentaires](../2026/12/2026-12-22.md#le-bresil-commande-seize-gripen-ef-supplementaires) <span class="carte-meta">22 déc.</span>
 - [KNDS : l'Allemagne entre à parité avec la France](../2026/12/2026-12-20.md#knds-lallemagne-entre-a-parite-avec-la-france) <span class="carte-meta">20 déc.</span>
 - [Rheinmetall veut un chantier de frégates en Floride](../2026/12/2026-12-20.md#rheinmetall-veut-un-chantier-de-fregates-en-floride) <span class="carte-meta">20 déc.</span>
 - [Le Danemark renforce son choix du SAMP/T NG franco-italien](../2026/12/2026-12-19.md#le-danemark-renforce-son-choix-du-sampt-ng-franco-italien) <span class="carte-meta">19 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Moyen-Orient
 
-56 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul](../2026/12/2026-12-22.md#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul) <span class="carte-meta">22 déc.</span>
+- [Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe](../2026/12/2026-12-22.md#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe) <span class="carte-meta">22 déc.</span>
 - [Liban : le Hezbollah défie l'État, Macron auprès de la Finul](../2026/12/2026-12-21.md#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul) <span class="carte-meta">21 déc.</span>
 - [Mer Rouge : les Houthis frappent un site gazier à Djeddah](../2026/12/2026-12-21.md#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah) <span class="carte-meta">21 déc.</span>
 - [Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel](../2026/12/2026-12-20.md#israel-netanyahou-mobilise-la-rue-contre-le-gouvernement-eisenkot-paris-tente-un-degel) <span class="carte-meta">20 déc.</span>

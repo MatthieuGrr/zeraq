@@ -8,12 +8,14 @@ search:
 
 # Indo-Pacifique
 
-38 actus sur ce thème · [tous les thèmes](../tags.md)
+40 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Marine chinoise : le Liaoning boucle un déploiement record de deux mois](../2026/12/2026-12-22.md#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois) <span class="carte-meta">22 déc.</span>
+- [Chine : un nouvel avion de combat furtif monomoteur aperçu](../2026/12/2026-12-22.md#chine-un-nouvel-avion-de-combat-furtif-monomoteur-apercu) <span class="carte-meta">22 déc.</span>
 - [Armée de Terre : le Jaguar va recevoir une capacité antidrone](../2026/12/2026-12-21.md#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone) <span class="carte-meta">21 déc.</span>
 - [Inde : la marine renforce sa lutte anti-sous-marine côtière](../2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>
 - [Taïwan : les frégates de type La Fayette reçoivent un lanceur vertical](../2026/12/2026-12-20.md#taiwan-les-fregates-de-type-la-fayette-recoivent-un-lanceur-vertical) <span class="carte-meta">20 déc.</span>

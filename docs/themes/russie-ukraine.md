@@ -8,12 +8,14 @@ search:
 
 # Russie-Ukraine
 
-71 actus sur ce thème · [tous les thèmes](../tags.md)
+73 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres](../2026/12/2026-12-22.md#onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres) <span class="carte-meta">22 déc.</span>
+- [Russie : Poutine relève encore le plafond des effectifs militaires](../2026/12/2026-12-22.md#russie-poutine-releve-encore-le-plafond-des-effectifs-militaires) <span class="carte-meta">22 déc.</span>
 - [Ukraine : nouvelles frappes contre le pont de Crimée](../2026/12/2026-12-21.md#ukraine-nouvelles-frappes-contre-le-pont-de-crimee) <span class="carte-meta">21 déc.</span>
 - [Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines](../2026/12/2026-12-20.md#mer-noire-trois-navires-marchands-frappes-par-des-drones-pres-des-cotes-roumaines) <span class="carte-meta">20 déc.</span>
 - [Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine](../2026/12/2026-12-20.md#serbie-washington-attribue-a-la-russie-les-explosions-meurtrieres-dans-une-usine) <span class="carte-meta">20 déc.</span>

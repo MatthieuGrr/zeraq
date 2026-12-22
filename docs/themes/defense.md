@@ -8,12 +8,17 @@ search:
 
 # défense
 
-153 actus sur ce thème · [tous les thèmes](../tags.md)
+158 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul](../2026/12/2026-12-22.md#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul) <span class="carte-meta">22 déc.</span>
+- [Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne](../2026/12/2026-12-22.md#libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne) <span class="carte-meta">22 déc.</span>
+- [Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe](../2026/12/2026-12-22.md#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe) <span class="carte-meta">22 déc.</span>
+- [Russie : Poutine relève encore le plafond des effectifs militaires](../2026/12/2026-12-22.md#russie-poutine-releve-encore-le-plafond-des-effectifs-militaires) <span class="carte-meta">22 déc.</span>
+- [« Nordic Air Power » : vers une force aérienne nordique de 250 avions de combat](../2026/12/2026-12-22.md#nordic-air-power-vers-une-force-aerienne-nordique-de-250-avions-de-combat) <span class="carte-meta">22 déc.</span>
 - [Ukraine : nouvelles frappes contre le pont de Crimée](../2026/12/2026-12-21.md#ukraine-nouvelles-frappes-contre-le-pont-de-crimee) <span class="carte-meta">21 déc.</span>
 - [Liban : le Hezbollah défie l'État, Macron auprès de la Finul](../2026/12/2026-12-21.md#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul) <span class="carte-meta">21 déc.</span>
 - [Soudan : frappes de drones sur un camp de déplacés au Darfour](../2026/12/2026-12-21.md#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour) <span class="carte-meta">21 déc.</span>
