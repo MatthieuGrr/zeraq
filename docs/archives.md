@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-40 veilles et 370 actus, de la plus récente à la plus ancienne.
+41 veilles et 380 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">10 actus</span>  
+Pyongyang menace de cibler le Japon après sa nouvelle stratégie de… · Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre… · Le pont de Crimée de nouveau frappé, cinquième attaque en un mois · Russie : les régions réduisent les indemnités versées aux familles… · Groenland : le gouvernement s'était préparé à un enlèvement de son… · La Corée du Sud reçoit son cinquième destroyer Aegis · Sous-marins américains : le GAO pointe retards et surcoûts persistants · Frappes américaines contre des « narco-bateaux » : 251 morts depuis… · Berlin commande 75 Leopard 2A8 supplémentaires · Washington autorise des satellites d'alerte antimissile pour Riyad…
 
 [**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">9 actus</span>  
 Liban : Macron plaide pour une « nouvelle mission multinationale »… · ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres · Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne · Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une… · Marine chinoise : le Liaoning boucle un déploiement record de deux… · Russie : Poutine relève encore le plafond des effectifs militaires · « Nordic Air Power » : vers une force aérienne nordique de 250… · Le Brésil commande seize Gripen E/F supplémentaires · Chine : un nouvel avion de combat furtif monomoteur aperçu

@@ -15,111 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-22.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-23.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 22 décembre 2026](2026/12/2026-12-22.md) { .jour }
+## [Mercredi 23 décembre 2026](2026/12/2026-12-23.md) { .jour }
 
-**9 actus** · 4 min de lecture
+**10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul { #liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul data-fav="2026/12/2026-12-22/#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul" }
+### Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité { #pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite data-fav="2026/12/2026-12-23/#pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite" }
 
-En visite le 21 décembre sur la base de Deir Kifa auprès des quelque 600 militaires français de la Finul, Emmanuel Macron a appelé à déployer une nouvelle mission multinationale au Liban après le retrait progressif des Casques bleus, pour éviter un « vide sécuritaire ». Elle devrait reposer sur la souveraineté libanaise, une demande des autorités de Beyrouth et un mécanisme de coordination où la France serait présente. Les Casques bleus ne partiront pas le 31 décembre comme prévu : l'ONU se donne jusqu'au 31 mars pour décider des mécanismes de soutien futurs. Le président a fait du retrait israélien du sud du Liban et du désarmement du Hezbollah la condition d'une sécurité durable.
+La Corée du Nord a averti mercredi, via l'agence officielle KCNA, que les zones japonaises où sont déployées des armes de frappe à longue portée pourraient devenir des « cibles importantes » de ses armes stratégiques. Cette menace répond à la révision, vendredi, de la stratégie de sécurité nationale du Japon, qui augmente fortement son budget de défense et prépare le pays à un conflit prolongé. Tokyo invoque un « fort sentiment de crise » face à la Chine, la Corée du Nord et la Russie.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[rts.ch](https://www.rts.ch/info/regions/berne/2026/article/coree-du-nord-pyongyang-menace-de-prendre-le-japon-pour-cible-29457300.html){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres { #onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres data-fav="2026/12/2026-12-22/#onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres" }
+### Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran { #premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran data-fav="2026/12/2026-12-23/#premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran" }
 
-Faute d'accord sur le successeur d'Antonio Guterres, dont le mandat s'achève le 31 décembre, le Conseil de sécurité a recommandé le 21 décembre de nommer Catherine Pollard secrétaire générale par intérim du 1er janvier au 28 février 2027. Diplomate guyanienne, elle a passé 37 ans à l'ONU et dirige aujourd'hui le département de la gestion (ressources humaines, finances, juridique). La résolution lui interdit d'être ensuite nommée secrétaire générale de plein exercice ; l'Assemblée générale doit encore approuver le choix. Washington et surtout Moscou sont accusés de bloquer la succession.
+Le nouveau Premier ministre israélien Gadi Eisenkot, au pouvoir depuis le 10 décembre, a rencontré Donald Trump mardi à Mar-a-Lago pour son premier déplacement à l'étranger. Le président américain a écarté à court terme une troisième offensive contre l'Iran et affirmé qu'Israël « rendrait » à la Syrie des territoires qu'il occupe. La rencontre intervient alors que la relation bilatérale est fragilisée : les démocrates, qui contrôleront le Congrès en janvier, veulent réduire l'aide militaire américaine à Israël.
 
-[RFI](https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[information.tv5monde.com](https://information.tv5monde.com/international/pas-de-plan-immediat-sur-liran-affirme-trump-apres-sa-rencontre-avec-eisenkot-2850074){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne { #libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne data-fav="2026/12/2026-12-22/#libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne" }
+### Le pont de Crimée de nouveau frappé, cinquième attaque en un mois { #le-pont-de-crimee-de-nouveau-frappe-cinquieme-attaque-en-un-mois data-fav="2026/12/2026-12-23/#le-pont-de-crimee-de-nouveau-frappe-cinquieme-attaque-en-un-mois" }
 
-Le Parlement de l'Est libyen a voté le 21 décembre la nomination de Saddam Haftar comme commandant en chef de l'Armée nationale libyenne (ANL), succédant à son père, le maréchal Khalifa Haftar, 83 ans. Il doit prêter serment le 28 décembre. La Libye reste divisée depuis 2014 entre le gouvernement de Tripoli reconnu par l'ONU (Abdelhamid Dbeibah) et l'administration de l'Est tenue par le clan Haftar. Double national américano-libyen, Saddam Haftar est devenu un interlocuteur privilégié de Washington, Ankara et Paris et vise le pouvoir sur tout le pays.
+Dans la nuit du 19 au 20 décembre, l'Ukraine a visé la partie ferroviaire du pont de Kertch avec plus de 200 drones, leurres et missiles de croisière ukrainiens Flamingo et Neptune. Des images satellites montrent des entretoises endommagées à la base de l'arche. Le 17 novembre, une frappe avait déjà fait s'effondrer une arche de la section routière : l'ouvrage, axe logistique majeur vers la péninsule occupée, est de plus en plus fragilisé.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/22/le-pont-de-crimee-tiendra-t-il-jusquen-2027/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe { #irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe data-fav="2026/12/2026-12-22/#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe" }
+### Russie : les régions réduisent les indemnités versées aux familles de soldats tués { #russie-les-regions-reduisent-les-indemnites-versees-aux-familles-de-soldats-tues data-fav="2026/12/2026-12-23/#russie-les-regions-reduisent-les-indemnites-versees-aux-familles-de-soldats-tues" }
 
-Une frappe, apparemment de drone, contre une voiture sur une autoroute de la province de Dhi Qar (sud de l'Irak) a tué le 21 décembre un haut responsable des Kataëb Hezbollah, milice irakienne pro-iranienne, et trois Iraniens. Des médias locaux évoquent une frappe américaine, sans confirmation officielle. Le Premier ministre Ali al-Zaïdi a ordonné une enquête immédiate et dénoncé une « attaque criminelle » violant la souveraineté irakienne.
+Selon une analyse du Moscow Times relayée par Le Grand Continent, plus d'un quart des régions russes réduisent les aides aux vétérans et aux familles de militaires morts en Ukraine : elles passeraient de 86,1 à 71,5 milliards de roubles entre 2026 et 2027 (-17 %). Au moins seize régions ont réduit ou restreint l'« argent du cercueil » ; à Oulianovsk, il est passé de 1 million à 50 000 roubles. Les versements fédéraux sont maintenus, mais ces coupes illustrent la pression budgétaire au moment où Moscou cherche à recruter davantage.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/22/face-aux-difficultes-de-leconomie-russe-le-regime-de-poutine-coupe-les-indemnites-des-soldats-morts-au-front/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Marine chinoise : le Liaoning boucle un déploiement record de deux mois { #marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois data-fav="2026/12/2026-12-22/#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois" }
+### Groenland : le gouvernement s'était préparé à un enlèvement de son Premier ministre { #groenland-le-gouvernement-setait-prepare-a-un-enlevement-de-son-premier-ministre data-fav="2026/12/2026-12-23/#groenland-le-gouvernement-setait-prepare-a-un-enlevement-de-son-premier-ministre" }
 
-Le groupe aéronaval du porte-avions chinois Liaoning est rentré le 21 décembre à Qingdao après plus de deux mois de déploiement « orienté combat » sans aucune escale, un record selon l'armée chinoise. Le groupe a opéré en mer de Chine méridionale, en mer de Sulu et dans le Pacifique occidental. Le Japon l'a suivi lors de son retour par le détroit de Miyako avec les croiseurs Anshan et Wuxi, sous la surveillance d'un destroyer et d'un avion de patrouille maritime P-1. Cette endurance sans escale illustre la montée en puissance de l'aéronavale chinoise loin de ses côtes.
+Le chef du gouvernement groenlandais, Jens-Frederik Nielsen, a révélé le 21 décembre sur la télévision danoise DR qu'au pic de la crise avec Washington, en janvier, son équipe avait envisagé qu'il soit capturé par les États-Unis, sur le modèle de l'opération contre Nicolás Maduro au Venezuela. Ses ministres évitaient d'être au même endroit en même temps. La crise avait conduit à l'envoi de troupes européennes sur l'île à la mi-janvier.
 
-[USNI News](https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [marine](themes/marine.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/21/le-groenland-setait-prepare-a-la-capture-de-son-premier-ministre-sur-le-modele-maduro/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Russie : Poutine relève encore le plafond des effectifs militaires { #russie-poutine-releve-encore-le-plafond-des-effectifs-militaires data-fav="2026/12/2026-12-22/#russie-poutine-releve-encore-le-plafond-des-effectifs-militaires" }
+### La Corée du Sud reçoit son cinquième destroyer Aegis { #la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis data-fav="2026/12/2026-12-23/#la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis" }
 
-Un décret du 18 décembre fixe l'effectif réglementaire des forces armées russes à 2 443 830 postes, dont 1 552 700 militaires, cinquième hausse de l'année. Depuis février 2022, le plafond de militaires a augmenté de 539 072 postes (+53 %). La défense absorbe environ 38 % des dépenses fédérales, un record depuis l'URSS. Le recrutement (environ 392 000 à 400 000 contrats en 2026) compense toutefois à peine les pertes estimées entre 350 000 et 450 000 tués et blessés sur la même période.
+La marine sud-coréenne a pris livraison le 22 décembre, en avance sur le calendrier, du ROKS Dasan Jeong Yak-yong, deuxième destroyer KDX-III Batch-II (classe Jeongjo le Grand) construit par HD Hyundai Heavy Industries à Ulsan. Long de 170 m pour 8 200 t lèges, il renforce la défense antimissile embarquée de Séoul face à la Corée du Nord. Le contrat datait de 2021 et le lancement de septembre 2025.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/21/poutine-veut-recruter-plus-dun-demi-million-de-soldats-supplementaires/){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### « Nordic Air Power » : vers une force aérienne nordique de 250 avions de combat { #nordic-air-power-vers-une-force-aerienne-nordique-de-250-avions-de-combat data-fav="2026/12/2026-12-22/#nordic-air-power-vers-une-force-aerienne-nordique-de-250-avions-de-combat" }
+### Sous-marins américains : le GAO pointe retards et surcoûts persistants { #sous-marins-americains-le-gao-pointe-retards-et-surcouts-persistants data-fav="2026/12/2026-12-23/#sous-marins-americains-le-gao-pointe-retards-et-surcouts-persistants" }
 
-Le Danemark, la Suède, la Finlande et la Norvège cherchent à lever les derniers obstacles à la fusion opérationnelle de leurs forces aériennes, lancée par une déclaration d'intention en 2023. Une « division nordique » de treize officiers travaille depuis 2025 au centre d'opérations aériennes de Bodø (Norvège) ; l'objectif est d'employer jusqu'à 250 avions de combat comme une seule force, ce qui la placerait parmi les dix premières au monde. Restent à harmoniser législations, partage des personnels, maintenance et ravitaillement d'appareils de types différents, notamment pour agir hors du cadre de l'article 5 de l'OTAN.
+Un rapport du Government Accountability Office du 20 décembre estime que l'US Navy dépensera plus de 276 milliards de dollars pour les SNLE Columbia et les SNA Virginia. La tête de série Columbia, pilier de la dissuasion océanique, accuse au moins 18 mois de retard et le coût du programme a augmenté de 11,7 milliards (+9 %), menaçant la première patrouille prévue en 2031. L'objectif d'un Columbia et deux Virginia par an d'ici 2031 reste hors d'atteinte, faute notamment de main-d'œuvre.
 
-[Zone Militaire](https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le Brésil commande seize Gripen E/F supplémentaires { #le-bresil-commande-seize-gripen-ef-supplementaires data-fav="2026/12/2026-12-22/#le-bresil-commande-seize-gripen-ef-supplementaires" }
+### Frappes américaines contre des « narco-bateaux » : 251 morts depuis septembre 2025 { #frappes-americaines-contre-des-narco-bateaux-251-morts-depuis-septembre-2025 data-fav="2026/12/2026-12-23/#frappes-americaines-contre-des-narco-bateaux-251-morts-depuis-septembre-2025" }
 
-Saab a annoncé le 18 décembre la signature par le Brésil d'un avenant au contrat de 2014 pour seize Gripen E/F de plus, pour environ 2 milliards d'euros, portant la flotte commandée à 52 appareils. Les livraisons s'étaleront jusqu'en 2036. La force aérienne brésilienne visait 56 appareils, voire 80 à terme, mais les contraintes budgétaires ont réduit l'ambition. Embraer assemble une partie des avions à Gavião Peixoto, fruit des transferts de technologie du programme.
+Les forces du Southern Command ont frappé trois embarcations soupçonnées de trafic de drogue la semaine dernière, dans les Caraïbes et le Pacifique Est, tuant sept personnes ; trois survivants ont été secourus par l'US Coast Guard. Les États-Unis ont mené en décembre autant de frappes qu'en septembre, octobre et novembre réunis. Ces opérations, contestées sur le plan juridique, ont fait 251 morts depuis leur lancement.
 
-[Zone Militaire](https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Chine : un nouvel avion de combat furtif monomoteur aperçu { #chine-un-nouvel-avion-de-combat-furtif-monomoteur-apercu data-fav="2026/12/2026-12-22/#chine-un-nouvel-avion-de-combat-furtif-monomoteur-apercu" }
+### Berlin commande 75 Leopard 2A8 supplémentaires { #berlin-commande-75-leopard-2a8-supplementaires data-fav="2026/12/2026-12-23/#berlin-commande-75-leopard-2a8-supplementaires" }
 
-Des vidéos diffusées le 20 décembre sur les réseaux sociaux chinois montrent en vol un avion de combat inconnu, près d'Anshun, siège de l'avionneur Guizhou (GAIC, groupe AVIC). L'appareil, monomoteur, à ailes en « lambda » et double dérive, semble doté d'une soute interne et effectuait vraisemblablement un vol d'essai. Ces fuites, rarement fortuites en Chine, rappellent la révélation des démonstrateurs J-36 et J-50 en décembre 2024.
+L'office d'armement allemand a commandé le 22 décembre à KNDS Deutschland 75 chars Leopard 2A8 de plus, pour environ 2 milliards d'euros, après 123 exemplaires commandés en 2023. La Bundeswehr ne dispose aujourd'hui que d'environ 313 Leopard 2 mais étudie un format pouvant atteindre près de 900 chars d'ici 2029. En France, un rapport parlementaire juge insuffisants les 200 Leclerc prévus par la LPM et préconise 225 chars d'ici 2040.
 
-[Zone Militaire](https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/){ .src target="_blank" rel="noopener" } [industrie](themes/industrie.md){ .tag } [Europe](themes/europe.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Washington autorise des satellites d'alerte antimissile pour Riyad et des lanceurs Mk 41 pour Londres { #washington-autorise-des-satellites-dalerte-antimissile-pour-riyad-et-des-lanceurs-mk-41-pour-londres data-fav="2026/12/2026-12-23/#washington-autorise-des-satellites-dalerte-antimissile-pour-riyad-et-des-lanceurs-mk-41-pour-londres" }
+
+Le département d'État a approuvé lundi la vente potentielle à l'Arabie saoudite d'un système d'alerte balistique et de communications par satellite d'une valeur maximale de 12 milliards de dollars, après les attaques répétées de l'Iran et des Houthis contre le royaume. Le Royaume-Uni est autorisé à acheter jusqu'à dix systèmes de lancement vertical Mk 41 pour ses navires (115 millions de dollars), et le Canada jusqu'à 16 hélicoptères UH-60M Black Hawk (1,3 milliard).
+
+[Breaking Defense](https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/){ .src target="_blank" rel="noopener" } [Zone Militaire](https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +138,13 @@ Des vidéos diffusées le 20 décembre sur les réseaux sociaux chinois montrent
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul
+    - ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres
+    - Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne
+    - *et 6 autres…*
 
 - [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">8 actus · 4 min</span>
 
@@ -163,16 +181,9 @@ Des vidéos diffusées le 20 décembre sur les réseaux sociaux chinois montrent
     - Sahel : l'UE lance une mission de sécurité en Mauritanie et au Tchad
     - *et 7 autres…*
 
-- [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">9 actus · 5 min</span>
-
-    - G20 de Miami : les Européens répliquent à Poutine, Trump engrange des accords commerciaux
-    - Cuba : Washington pourrait tenter une opération avant l'arrivée du nouveau Congrès
-    - Niger : les nomades arabes Mahamid expulsés, plus de 13 000 réfugiés au Nigeria
-    - *et 6 autres…*
-
 </div>
 
-[Les 40 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 41 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

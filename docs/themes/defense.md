@@ -8,12 +8,16 @@ search:
 
 # défense
 
-158 actus sur ce thème · [tous les thèmes](../tags.md)
+162 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité](../2026/12/2026-12-23.md#pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite) <span class="carte-meta">23 déc.</span>
+- [Le pont de Crimée de nouveau frappé, cinquième attaque en un mois](../2026/12/2026-12-23.md#le-pont-de-crimee-de-nouveau-frappe-cinquieme-attaque-en-un-mois) <span class="carte-meta">23 déc.</span>
+- [Russie : les régions réduisent les indemnités versées aux familles de soldats tués](../2026/12/2026-12-23.md#russie-les-regions-reduisent-les-indemnites-versees-aux-familles-de-soldats-tues) <span class="carte-meta">23 déc.</span>
+- [Washington autorise des satellites d'alerte antimissile pour Riyad et des lanceurs Mk 41 pour Londres](../2026/12/2026-12-23.md#washington-autorise-des-satellites-dalerte-antimissile-pour-riyad-et-des-lanceurs-mk-41-pour-londres) <span class="carte-meta">23 déc.</span>
 - [Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul](../2026/12/2026-12-22.md#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul) <span class="carte-meta">22 déc.</span>
 - [Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne](../2026/12/2026-12-22.md#libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne) <span class="carte-meta">22 déc.</span>
 - [Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe](../2026/12/2026-12-22.md#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe) <span class="carte-meta">22 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-57 actus sur ce thème · [tous les thèmes](../tags.md)
+59 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Groenland : le gouvernement s'était préparé à un enlèvement de son Premier ministre](../2026/12/2026-12-23.md#groenland-le-gouvernement-setait-prepare-a-un-enlevement-de-son-premier-ministre) <span class="carte-meta">23 déc.</span>
+- [Berlin commande 75 Leopard 2A8 supplémentaires](../2026/12/2026-12-23.md#berlin-commande-75-leopard-2a8-supplementaires) <span class="carte-meta">23 déc.</span>
 - [KNDS : l'Allemagne entre à parité avec la France](../2026/12/2026-12-20.md#knds-lallemagne-entre-a-parite-avec-la-france) <span class="carte-meta">20 déc.</span>
 - [Armée de Terre : le blindé de reconnaissance VBAE « à la dérive »](../2026/12/2026-12-20.md#armee-de-terre-le-blinde-de-reconnaissance-vbae-a-la-derive) <span class="carte-meta">20 déc.</span>
 - [Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession](../2026/12/2026-12-19.md#chagos-maurice-et-londres-se-donnent-deux-mois-pour-debloquer-la-retrocession) <span class="carte-meta">19 déc.</span>

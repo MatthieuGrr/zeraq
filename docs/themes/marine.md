@@ -8,12 +8,14 @@ search:
 
 # marine
 
-139 actus sur ce thème · [tous les thèmes](../tags.md)
+141 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [La Corée du Sud reçoit son cinquième destroyer Aegis](../2026/12/2026-12-23.md#la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis) <span class="carte-meta">23 déc.</span>
+- [Sous-marins américains : le GAO pointe retards et surcoûts persistants](../2026/12/2026-12-23.md#sous-marins-americains-le-gao-pointe-retards-et-surcouts-persistants) <span class="carte-meta">23 déc.</span>
 - [Marine chinoise : le Liaoning boucle un déploiement record de deux mois](../2026/12/2026-12-22.md#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois) <span class="carte-meta">22 déc.</span>
 - [Mer Rouge : les Houthis frappent un site gazier à Djeddah](../2026/12/2026-12-21.md#mer-rouge-les-houthis-frappent-un-site-gazier-a-djeddah) <span class="carte-meta">21 déc.</span>
 - [Inde : la marine renforce sa lutte anti-sous-marine côtière](../2026/12/2026-12-21.md#inde-la-marine-renforce-sa-lutte-anti-sous-marine-cotiere) <span class="carte-meta">21 déc.</span>

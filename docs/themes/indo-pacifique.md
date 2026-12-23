@@ -8,12 +8,15 @@ search:
 
 # Indo-Pacifique
 
-40 actus sur ce thème · [tous les thèmes](../tags.md)
+43 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité](../2026/12/2026-12-23.md#pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite) <span class="carte-meta">23 déc.</span>
+- [La Corée du Sud reçoit son cinquième destroyer Aegis](../2026/12/2026-12-23.md#la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis) <span class="carte-meta">23 déc.</span>
+- [Frappes américaines contre des « narco-bateaux » : 251 morts depuis septembre 2025](../2026/12/2026-12-23.md#frappes-americaines-contre-des-narco-bateaux-251-morts-depuis-septembre-2025) <span class="carte-meta">23 déc.</span>
 - [Marine chinoise : le Liaoning boucle un déploiement record de deux mois](../2026/12/2026-12-22.md#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois) <span class="carte-meta">22 déc.</span>
 - [Chine : un nouvel avion de combat furtif monomoteur aperçu](../2026/12/2026-12-22.md#chine-un-nouvel-avion-de-combat-furtif-monomoteur-apercu) <span class="carte-meta">22 déc.</span>
 - [Armée de Terre : le Jaguar va recevoir une capacité antidrone](../2026/12/2026-12-21.md#armee-de-terre-le-jaguar-va-recevoir-une-capacite-antidrone) <span class="carte-meta">21 déc.</span>

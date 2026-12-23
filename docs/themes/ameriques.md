@@ -8,12 +8,17 @@ search:
 
 # Amériques
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+67 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran](../2026/12/2026-12-23.md#premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran) <span class="carte-meta">23 déc.</span>
+- [Groenland : le gouvernement s'était préparé à un enlèvement de son Premier ministre](../2026/12/2026-12-23.md#groenland-le-gouvernement-setait-prepare-a-un-enlevement-de-son-premier-ministre) <span class="carte-meta">23 déc.</span>
+- [Sous-marins américains : le GAO pointe retards et surcoûts persistants](../2026/12/2026-12-23.md#sous-marins-americains-le-gao-pointe-retards-et-surcouts-persistants) <span class="carte-meta">23 déc.</span>
+- [Frappes américaines contre des « narco-bateaux » : 251 morts depuis septembre 2025](../2026/12/2026-12-23.md#frappes-americaines-contre-des-narco-bateaux-251-morts-depuis-septembre-2025) <span class="carte-meta">23 déc.</span>
+- [Washington autorise des satellites d'alerte antimissile pour Riyad et des lanceurs Mk 41 pour Londres](../2026/12/2026-12-23.md#washington-autorise-des-satellites-dalerte-antimissile-pour-riyad-et-des-lanceurs-mk-41-pour-londres) <span class="carte-meta">23 déc.</span>
 - [Le Brésil commande seize Gripen E/F supplémentaires](../2026/12/2026-12-22.md#le-bresil-commande-seize-gripen-ef-supplementaires) <span class="carte-meta">22 déc.</span>
 - [États-Unis : le missile nucléaire Sentinel dans le viseur du Congrès](../2026/12/2026-12-21.md#etats-unis-le-missile-nucleaire-sentinel-dans-le-viseur-du-congres) <span class="carte-meta">21 déc.</span>
 - [Canada : baptême du ravitailleur HMCS Preserver](../2026/12/2026-12-21.md#canada-bapteme-du-ravitailleur-hmcs-preserver) <span class="carte-meta">21 déc.</span>

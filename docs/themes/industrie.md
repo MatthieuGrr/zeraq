@@ -8,12 +8,13 @@ search:
 
 # industrie
 
-25 actus sur ce thème · [tous les thèmes](../tags.md)
+26 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Berlin commande 75 Leopard 2A8 supplémentaires](../2026/12/2026-12-23.md#berlin-commande-75-leopard-2a8-supplementaires) <span class="carte-meta">23 déc.</span>
 - [ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres](../2026/12/2026-12-22.md#onu-catherine-pollard-proposee-pour-linterim-dantonio-guterres) <span class="carte-meta">22 déc.</span>
 - [Le Brésil commande seize Gripen E/F supplémentaires](../2026/12/2026-12-22.md#le-bresil-commande-seize-gripen-ef-supplementaires) <span class="carte-meta">22 déc.</span>
 - [KNDS : l'Allemagne entre à parité avec la France](../2026/12/2026-12-20.md#knds-lallemagne-entre-a-parite-avec-la-france) <span class="carte-meta">20 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-58 actus sur ce thème · [tous les thèmes](../tags.md)
+59 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran](../2026/12/2026-12-23.md#premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran) <span class="carte-meta">23 déc.</span>
 - [Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul](../2026/12/2026-12-22.md#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul) <span class="carte-meta">22 déc.</span>
 - [Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe](../2026/12/2026-12-22.md#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe) <span class="carte-meta">22 déc.</span>
 - [Liban : le Hezbollah défie l'État, Macron auprès de la Finul](../2026/12/2026-12-21.md#liban-le-hezbollah-defie-letat-macron-aupres-de-la-finul) <span class="carte-meta">21 déc.</span>
