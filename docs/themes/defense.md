@@ -8,12 +8,18 @@ search:
 
 # défense
 
-162 actus sur ce thème · [tous les thèmes](../tags.md)
+168 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Tchad : un haut responsable de la lutte antijihadiste arrêté](../2026/12/2026-12-24.md#tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete) <span class="carte-meta">24 déc.</span>
+- [La Finlande abat un drone venu de Russie, une première depuis 1944](../2026/12/2026-12-24.md#la-finlande-abat-un-drone-venu-de-russie-une-premiere-depuis-1944) <span class="carte-meta">24 déc.</span>
+- [La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO](../2026/12/2026-12-24.md#la-suede-rejoint-lallemagne-sur-le-missile-de-croisiere-taurus-neo) <span class="carte-meta">24 déc.</span>
+- [Italie : quille posée pour la deuxième frégate FREMM EVO](../2026/12/2026-12-24.md#italie-quille-posee-pour-la-deuxieme-fregate-fremm-evo) <span class="carte-meta">24 déc.</span>
+- [Guerre des mines : un sixième chasseur de mines côtier pour la Marine italienne](../2026/12/2026-12-24.md#guerre-des-mines-un-sixieme-chasseur-de-mines-cotier-pour-la-marine-italienne) <span class="carte-meta">24 déc.</span>
+- [US Navy : le premier drone ravitailleur MQ-25A arrive en centre d'essais](../2026/12/2026-12-24.md#us-navy-le-premier-drone-ravitailleur-mq-25a-arrive-en-centre-dessais) <span class="carte-meta">24 déc.</span>
 - [Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité](../2026/12/2026-12-23.md#pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite) <span class="carte-meta">23 déc.</span>
 - [Le pont de Crimée de nouveau frappé, cinquième attaque en un mois](../2026/12/2026-12-23.md#le-pont-de-crimee-de-nouveau-frappe-cinquieme-attaque-en-un-mois) <span class="carte-meta">23 déc.</span>
 - [Russie : les régions réduisent les indemnités versées aux familles de soldats tués](../2026/12/2026-12-23.md#russie-les-regions-reduisent-les-indemnites-versees-aux-familles-de-soldats-tues) <span class="carte-meta">23 déc.</span>

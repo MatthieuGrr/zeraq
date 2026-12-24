@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-43 actus sur ce thème · [tous les thèmes](../tags.md)
+44 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Washington et Pékin prolongent leur trêve douanière jusqu'en juillet](../2026/12/2026-12-24.md#washington-et-pekin-prolongent-leur-treve-douaniere-jusquen-juillet) <span class="carte-meta">24 déc.</span>
 - [Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité](../2026/12/2026-12-23.md#pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite) <span class="carte-meta">23 déc.</span>
 - [La Corée du Sud reçoit son cinquième destroyer Aegis](../2026/12/2026-12-23.md#la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis) <span class="carte-meta">23 déc.</span>
 - [Frappes américaines contre des « narco-bateaux » : 251 morts depuis septembre 2025](../2026/12/2026-12-23.md#frappes-americaines-contre-des-narco-bateaux-251-morts-depuis-septembre-2025) <span class="carte-meta">23 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-57 actus sur ce thème · [tous les thèmes](../tags.md)
+59 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sahel : l'AES rejette les offres de coopération européennes](../2026/12/2026-12-24.md#sahel-laes-rejette-les-offres-de-cooperation-europeennes) <span class="carte-meta">24 déc.</span>
+- [Tchad : un haut responsable de la lutte antijihadiste arrêté](../2026/12/2026-12-24.md#tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete) <span class="carte-meta">24 déc.</span>
 - [Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne](../2026/12/2026-12-22.md#libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne) <span class="carte-meta">22 déc.</span>
 - [Soudan : frappes de drones sur un camp de déplacés au Darfour](../2026/12/2026-12-21.md#soudan-frappes-de-drones-sur-un-camp-de-deplaces-au-darfour) <span class="carte-meta">21 déc.</span>
 - [Nigeria : deuxième pays le plus meurtrier au monde selon l'index Acled](../2026/12/2026-12-20.md#nigeria-deuxieme-pays-le-plus-meurtrier-au-monde-selon-lindex-acled) <span class="carte-meta">20 déc.</span>

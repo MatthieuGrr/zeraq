@@ -8,12 +8,15 @@ search:
 
 # marine
 
-141 actus sur ce thème · [tous les thèmes](../tags.md)
+144 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Italie : quille posée pour la deuxième frégate FREMM EVO](../2026/12/2026-12-24.md#italie-quille-posee-pour-la-deuxieme-fregate-fremm-evo) <span class="carte-meta">24 déc.</span>
+- [Guerre des mines : un sixième chasseur de mines côtier pour la Marine italienne](../2026/12/2026-12-24.md#guerre-des-mines-un-sixieme-chasseur-de-mines-cotier-pour-la-marine-italienne) <span class="carte-meta">24 déc.</span>
+- [US Navy : le premier drone ravitailleur MQ-25A arrive en centre d'essais](../2026/12/2026-12-24.md#us-navy-le-premier-drone-ravitailleur-mq-25a-arrive-en-centre-dessais) <span class="carte-meta">24 déc.</span>
 - [La Corée du Sud reçoit son cinquième destroyer Aegis](../2026/12/2026-12-23.md#la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis) <span class="carte-meta">23 déc.</span>
 - [Sous-marins américains : le GAO pointe retards et surcoûts persistants](../2026/12/2026-12-23.md#sous-marins-americains-le-gao-pointe-retards-et-surcouts-persistants) <span class="carte-meta">23 déc.</span>
 - [Marine chinoise : le Liaoning boucle un déploiement record de deux mois](../2026/12/2026-12-22.md#marine-chinoise-le-liaoning-boucle-un-deploiement-record-de-deux-mois) <span class="carte-meta">22 déc.</span>

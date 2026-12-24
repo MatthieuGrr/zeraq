@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-67 actus sur ce thème · [tous les thèmes](../tags.md)
+69 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu](../2026/12/2026-12-24.md#ukraine-premiere-nuit-de-treve-de-noel-mais-zaporijia-sous-le-feu) <span class="carte-meta">24 déc.</span>
+- [Washington et Pékin prolongent leur trêve douanière jusqu'en juillet](../2026/12/2026-12-24.md#washington-et-pekin-prolongent-leur-treve-douaniere-jusquen-juillet) <span class="carte-meta">24 déc.</span>
 - [Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran](../2026/12/2026-12-23.md#premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran) <span class="carte-meta">23 déc.</span>
 - [Groenland : le gouvernement s'était préparé à un enlèvement de son Premier ministre](../2026/12/2026-12-23.md#groenland-le-gouvernement-setait-prepare-a-un-enlevement-de-son-premier-ministre) <span class="carte-meta">23 déc.</span>
 - [Sous-marins américains : le GAO pointe retards et surcoûts persistants](../2026/12/2026-12-23.md#sous-marins-americains-le-gao-pointe-retards-et-surcouts-persistants) <span class="carte-meta">23 déc.</span>

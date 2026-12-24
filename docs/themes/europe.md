@@ -8,12 +8,15 @@ search:
 
 # Europe
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+62 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sahel : l'AES rejette les offres de coopération européennes](../2026/12/2026-12-24.md#sahel-laes-rejette-les-offres-de-cooperation-europeennes) <span class="carte-meta">24 déc.</span>
+- [L'UE et Israël relancent leur coopération](../2026/12/2026-12-24.md#lue-et-israel-relancent-leur-cooperation) <span class="carte-meta">24 déc.</span>
+- [La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO](../2026/12/2026-12-24.md#la-suede-rejoint-lallemagne-sur-le-missile-de-croisiere-taurus-neo) <span class="carte-meta">24 déc.</span>
 - [Groenland : le gouvernement s'était préparé à un enlèvement de son Premier ministre](../2026/12/2026-12-23.md#groenland-le-gouvernement-setait-prepare-a-un-enlevement-de-son-premier-ministre) <span class="carte-meta">23 déc.</span>
 - [Berlin commande 75 Leopard 2A8 supplémentaires](../2026/12/2026-12-23.md#berlin-commande-75-leopard-2a8-supplementaires) <span class="carte-meta">23 déc.</span>
 - [KNDS : l'Allemagne entre à parité avec la France](../2026/12/2026-12-20.md#knds-lallemagne-entre-a-parite-avec-la-france) <span class="carte-meta">20 déc.</span>

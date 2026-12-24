@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [L'UE et Israël relancent leur coopération](../2026/12/2026-12-24.md#lue-et-israel-relancent-leur-cooperation) <span class="carte-meta">24 déc.</span>
 - [Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran](../2026/12/2026-12-23.md#premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran) <span class="carte-meta">23 déc.</span>
 - [Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul](../2026/12/2026-12-22.md#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul) <span class="carte-meta">22 déc.</span>
 - [Irak : un chef des Kataëb Hezbollah et trois Iraniens tués par une frappe](../2026/12/2026-12-22.md#irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-par-une-frappe) <span class="carte-meta">22 déc.</span>

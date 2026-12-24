@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-41 veilles et 380 actus, de la plus récente à la plus ancienne.
+42 veilles et 390 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">10 actus</span>  
+Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu · Washington et Pékin prolongent leur trêve douanière jusqu'en juillet · Sahel : l'AES rejette les offres de coopération européennes · L'UE et Israël relancent leur coopération · Tchad : un haut responsable de la lutte antijihadiste arrêté · La Finlande abat un drone venu de Russie, une première depuis 1944 · La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO · Italie : quille posée pour la deuxième frégate FREMM EVO · Guerre des mines : un sixième chasseur de mines côtier pour la… · US Navy : le premier drone ravitailleur MQ-25A arrive en centre…
 
 [**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">10 actus</span>  
 Pyongyang menace de cibler le Japon après sa nouvelle stratégie de… · Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre… · Le pont de Crimée de nouveau frappé, cinquième attaque en un mois · Russie : les régions réduisent les indemnités versées aux familles… · Groenland : le gouvernement s'était préparé à un enlèvement de son… · La Corée du Sud reçoit son cinquième destroyer Aegis · Sous-marins américains : le GAO pointe retards et surcoûts persistants · Frappes américaines contre des « narco-bateaux » : 251 morts depuis… · Berlin commande 75 Leopard 2A8 supplémentaires · Washington autorise des satellites d'alerte antimissile pour Riyad…
