@@ -8,12 +8,15 @@ search:
 
 # défense
 
-168 actus sur ce thème · [tous les thèmes](../tags.md)
+171 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : une trêve de Noël globalement respectée](../2026/12/2026-12-25.md#ukraine-une-treve-de-noel-globalement-respectee) <span class="carte-meta">25 déc.</span>
+- [Estonie : retour à l'aviation de combat avec six chasseurs légers](../2026/12/2026-12-25.md#estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers) <span class="carte-meta">25 déc.</span>
+- [Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un terrain de déroutement](../2026/12/2026-12-25.md#armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement) <span class="carte-meta">25 déc.</span>
 - [Tchad : un haut responsable de la lutte antijihadiste arrêté](../2026/12/2026-12-24.md#tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete) <span class="carte-meta">24 déc.</span>
 - [La Finlande abat un drone venu de Russie, une première depuis 1944](../2026/12/2026-12-24.md#la-finlande-abat-un-drone-venu-de-russie-une-premiere-depuis-1944) <span class="carte-meta">24 déc.</span>
 - [La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO](../2026/12/2026-12-24.md#la-suede-rejoint-lallemagne-sur-le-missile-de-croisiere-taurus-neo) <span class="carte-meta">24 déc.</span>

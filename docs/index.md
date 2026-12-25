@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-24.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-25.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 24 décembre 2026](2026/12/2026-12-24.md) { .jour }
+## [Vendredi 25 décembre 2026](2026/12/2026-12-25.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu { #ukraine-premiere-nuit-de-treve-de-noel-mais-zaporijia-sous-le-feu data-fav="2026/12/2026-12-24/#ukraine-premiere-nuit-de-treve-de-noel-mais-zaporijia-sous-le-feu" }
+### Ukraine : une trêve de Noël globalement respectée { #ukraine-une-treve-de-noel-globalement-respectee data-fav="2026/12/2026-12-25/#ukraine-une-treve-de-noel-globalement-respectee" }
 
-Le court cessez-le-feu prévu du 24 au 26 décembre est entré en vigueur ; c'est le premier des trois arrêts des combats convenus entre Moscou, Kiev et Washington pour les fêtes. Donald Trump l'a salué comme « une étape importante vers la paix », tandis que le Kremlin et Kiev promettent chacun une riposte « massive et immédiate » en cas de violation. Juste avant la trêve, la Russie a intensifié ses frappes sur Zaporijia : en détruisant les ouvrages qui franchissent le Dniepr, elle cherche à rendre invivable une ville vers laquelle ses troupes ne parviennent pas à avancer.
+Le cessez-le-feu de 48 heures entré en vigueur le 23 décembre au soir sur le front russo-ukrainien est le premier des trois convenus entre Moscou, Kiev et Washington pour les fêtes. Volodymyr Zelensky décrit une situation « calme sur la plupart des secteurs », malgré des violations russes (drones, artillerie) ; Moscou accuse Kiev de 346 violations, mais Vladimir Poutine juge la trêve « respectée par les deux parties ». Le Kremlin affirme qu'une prolongation jusqu'au Noël orthodoxe du 7 janvier, demandée par Kiev, n'a « pas été discutée ».
 
-[Le Monde](https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Washington et Pékin prolongent leur trêve douanière jusqu'en juillet { #washington-et-pekin-prolongent-leur-treve-douaniere-jusquen-juillet data-fav="2026/12/2026-12-24/#washington-et-pekin-prolongent-leur-treve-douaniere-jusquen-juillet" }
+### Yémen : les Houthis resserrent l'étau sur Taëz { #yemen-les-houthis-resserrent-letau-sur-taez data-fav="2026/12/2026-12-25/#yemen-les-houthis-resserrent-letau-sur-taez" }
 
-Les États-Unis et la Chine ont prolongé jusqu'en juillet la suspension de leurs hausses réciproques de droits de douane. Selon le secrétaire au Trésor Scott Bessent, il s'agit d'« éviter des interruptions évitables à l'économie » pendant que les États-Unis cherchent à rebâtir leurs industries critiques. Ce répit stabilise pour six mois la première relation commerciale du monde, sans régler le fond du différend.
+Les Houthis ont pris le mont al-Arous, point culminant du gouvernorat de Taëz (environ 3 000 m), qui surplombe la troisième ville du pays, assiégée depuis octobre. Plus de 100 combattants ont été tués depuis mercredi soir, beaucoup de Houthis dans des frappes de la coalition menée par Riyad ; un responsable gouvernemental parle d'une « lourde perte ». Taëz ouvre la route vers Aden, siège du gouvernement depuis la chute de Sanaa en 2014.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Sahel : l'AES rejette les offres de coopération européennes { #sahel-laes-rejette-les-offres-de-cooperation-europeennes data-fav="2026/12/2026-12-24/#sahel-laes-rejette-les-offres-de-cooperation-europeennes" }
+### Macron somme Téhéran de cesser ses « actions hostiles » contre la France { #macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france data-fav="2026/12/2026-12-25/#macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france" }
 
-Le 3e sommet de l'Alliance des États du Sahel (Mali, Burkina Faso, Niger) s'est tenu le 23 décembre à Ouagadougou, autour des chefs de junte Ibrahim Traoré, Abdourahamane Tiani et Assimi Goïta. Les trois dirigeants ont attaqué deux initiatives portées par neuf États de l'UE, sans la France : l'une pour reprendre la coopération avec le Sahel central, l'autre pour une coopération sécuritaire avec le Tchad et la Mauritanie. « Laissez-nous tranquilles », a lancé Ibrahim Traoré. Le sommet a surtout porté sur la consolidation de la confédération et la libre circulation.
+Lors d'un appel avec Massoud Pezeshkian le 24 décembre, Emmanuel Macron a condamné des actions iraniennes contre la France ; Paris attribue à une unité cyber des Gardiens de la révolution l'attaque d'octobre contre les systèmes de réfrigération de quelque 700 supermarchés. Le président iranien dément et reproche à Jean-Noël Barrot ses déclarations en Israël sur le maintien des sanctions. Paris réclame aussi la pleine liberté de navigation dans le détroit d'Ormuz et le retour des inspections de l'AIEA.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'UE et Israël relancent leur coopération { #lue-et-israel-relancent-leur-cooperation data-fav="2026/12/2026-12-24/#lue-et-israel-relancent-leur-cooperation" }
+### Irak : attaques en série contre des pétroliers, Bagdad se tourne vers Téhéran { #irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran data-fav="2026/12/2026-12-25/#irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran" }
 
-Bruxelles et Israël se sont accordés sur une feuille de route pour relancer leur coopération. L'Union renonce à restreindre l'accès d'Israël aux financements européens de la recherche, ce qui ouvre la voie à de nouveaux projets communs. L'annonce intervient juste après l'arrivée au pouvoir du nouveau Premier ministre Gadi Eisenkot.
+Au moins neuf navires ont été frappés par des drones en une semaine au large de l'Irak, dont les pétroliers Floria et MT Wildebeest le 23 décembre. Bagdad, qui met implicitement en cause l'Iran, envoie une commission à Téhéran pour en établir « les causes et les motivations ». L'Iran promet de son côté une « douloureuse vengeance » après la mort de trois Gardiens de la révolution dans une frappe attribuée aux États-Unis dans le sud du pays.
 
-[Le Monde](https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/l-ue-et-israel-s-accordent-sur-une-feuille-de-route-pour-relancer-leur-cooperation_6824901_6325529.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261224-l-irak-d%C3%A9p%C3%AAche-une-commission-%C3%A0-t%C3%A9h%C3%A9ran-apr%C3%A8s-de-nouvelles-attaques-contre-des-p%C3%A9troliers){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Tchad : un haut responsable de la lutte antijihadiste arrêté { #tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete data-fav="2026/12/2026-12-24/#tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete" }
+### Nigeria : la candidature d'Atiku Abubakar invalidée en appel { #nigeria-la-candidature-datiku-abubakar-invalidee-en-appel data-fav="2026/12/2026-12-25/#nigeria-la-candidature-datiku-abubakar-invalidee-en-appel" }
 
-Le général Brahim Oki Dagache, commandant en second de la Force multinationale mixte (FMM) qui combat Boko Haram dans le bassin du lac Tchad avec le Cameroun et le Nigeria, a été arrêté le 22 décembre. Les raisons de son arrestation n'ont pas été rendues publiques. Il est le fils d'un ancien membre du Conseil militaire de transition et il est originaire du Tibesti, où l'armée mène depuis octobre une opération contre le comité d'autodéfense de Miski, sur fond d'exploitation aurifère.
+À trois semaines de la présidentielle du 16 janvier, la cour d'appel d'Abuja a confirmé l'invalidation de la direction du Congrès démocratique africain (ADC) et donc de la désignation de l'ancien vice-président Atiku Abubakar, principal rival du président sortant Bola Tinubu. Le parti saisit la Cour suprême, sans garantie d'une décision avant le scrutin ; il pourrait perdre le seul grand candidat issu du Nord.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261224-tchad-arrestation-du-g%C3%A9n%C3%A9ral-brahim-oki-dagache-haut-responsable-de-la-lutte-antijihadiste){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261224-pr%C3%A9sidentielle-au-nigeria-%C3%A0-trois-semaines-du-scrutin-la-candidature-de-l-opposant-atiku-abubakar-invalid%C3%A9e-en-appel){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Finlande abat un drone venu de Russie, une première depuis 1944 { #la-finlande-abat-un-drone-venu-de-russie-une-premiere-depuis-1944 data-fav="2026/12/2026-12-24/#la-finlande-abat-un-drone-venu-de-russie-une-premiere-depuis-1944" }
+### Royal Navy : un trou capacitaire en lutte anti-sous-marine en 2028 ? { #royal-navy-un-trou-capacitaire-en-lutte-anti-sous-marine-en-2028 data-fav="2026/12/2026-12-25/#royal-navy-un-trou-capacitaire-en-lutte-anti-sous-marine-en-2028" }
 
-Le 23 décembre, un F/A-18 Hornet finlandais a abattu avec un missile AIM-120 AMRAAM un drone non identifié, à une vingtaine de kilomètres de Pihtipudas, dans le centre du pays, à environ 290 km de la frontière. L'engin, détecté à 11 h 18, suivait une trajectoire rectiligne depuis la Russie. Le ministre de la Défense Antti Häkkänen a autorisé le tir, effectué à 11 h 53 dans une zone choisie pour limiter les risques. Sa nature et son origine restent inconnues. Helsinki avait déjà retrouvé des drones ukrainiens déviés par le brouillage GPS russe autour du golfe de Finlande. C'est probablement la première victoire air-air finlandaise depuis septembre 1944.
+La Royal Navy ne peut plus aligner que cinq frégates Type 23 équipées du sonar remorqué 2087, et leurs coques, minées par la corrosion et la fatigue du métal, pourraient imposer leur retrait vers la mi-2028. Or la tête de série des Type 26 (HMS Glasgow), en construction depuis 2017, n'a pas commencé ses essais en mer, et la première Type 31 n'est attendue qu'en 2028. Londres pourrait devoir compter sur ses alliés, dont la Marine nationale, pour protéger la dilution de ses SNLE.
 
-[Zone Militaire](https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/24/la-royal-navy-risque-detre-depourvue-de-fregate-de-lutte-anti-sous-marine-en-2028/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO { #la-suede-rejoint-lallemagne-sur-le-missile-de-croisiere-taurus-neo data-fav="2026/12/2026-12-24/#la-suede-rejoint-lallemagne-sur-le-missile-de-croisiere-taurus-neo" }
+### Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais { #japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais data-fav="2026/12/2026-12-25/#japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais" }
 
-La Suède a signé le 23 décembre un protocole d'accord avec l'Allemagne pour développer et acheter ensemble le Taurus NEO, successeur du KEPD-350 (500 km de portée). Le nouveau missile, plus furtif, devra porter à environ 700 km et résister au brouillage. Il sera également « ITAR free », ce qui suppose de remplacer son turboréacteur américain. Berlin a déjà engagé environ 500 M€ en 2025, puis plus de 2 Md€ pour la mise au point et un premier lot. Stockholm intègre en parallèle le Taurus actuel sur le Gripen, avec une capacité opérationnelle visée pour 2028.
+Raytheon indique que sa famille de radars AN/SPY-6 pourrait équiper les destroyers Aegis actuels et futurs de la marine japonaise, mais aussi des frégates à système de combat national comme les Mogami et les futures New FFM. L'industriel investit 949 millions de yens (environ 5,9 M$) chez un fournisseur japonais. La marine japonaise aligne huit destroyers Aegis (SPY-1D) et construit deux grands navires Aegis équipés du radar concurrent SPY-7 de Lockheed Martin.
 
-[Zone Militaire](https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Naval News](https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Italie : quille posée pour la deuxième frégate FREMM EVO { #italie-quille-posee-pour-la-deuxieme-fregate-fremm-evo data-fav="2026/12/2026-12-24/#italie-quille-posee-pour-la-deuxieme-fregate-fremm-evo" }
+### Estonie : retour à l'aviation de combat avec six chasseurs légers { #estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers data-fav="2026/12/2026-12-25/#estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers" }
 
-Fincantieri a posé le 22 décembre à Riva Trigoso la quille de la seconde FREMM EVO de la Marine italienne. Les livraisons sont prévues en 2029-2030. Cette version modernisée de la frégate franco-italienne recevra des radars AESA Kronos contre les missiles balistiques de théâtre, le système de combat SADOC 4, une défense antidrone et la capacité de mettre en œuvre des drones aériens, de surface et sous-marins. Dix-huit FREMM ont déjà été livrées (10 à l'Italie, 8 à la Marine nationale). Le Portugal en a commandé trois en juillet via l'instrument européen SAFE.
+Le plan de développement de la défense 2026-2035 dévoilé le 15 décembre prévoit l'achat de six chasseurs légers, financés par les 500 millions d'euros d'abord destinés à des véhicules de combat CV-90. Sans avion de combat depuis son indépendance, l'Estonie dépend de la police du ciel balte de l'OTAN, mais les intrusions de drones liées à la guerre en Ukraine changent la donne. Tallinn vise 5 % du PIB de dépenses militaires par an jusqu'en 2035, avec aussi une brigade de défense aérienne multicouche.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Guerre des mines : un sixième chasseur de mines côtier pour la Marine italienne { #guerre-des-mines-un-sixieme-chasseur-de-mines-cotier-pour-la-marine-italienne data-fav="2026/12/2026-12-24/#guerre-des-mines-un-sixieme-chasseur-de-mines-cotier-pour-la-marine-italienne" }
+### Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un terrain de déroutement { #armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement data-fav="2026/12/2026-12-25/#armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement" }
 
-Le 23 décembre, Intermarine et Leonardo ont signé un avenant qui lève l'une des trois options du contrat de juillet 2024 (cinq navires fermes pour 1,6 Md€) : la Marine italienne recevra un sixième chasseur de mines côtier de nouvelle génération (CNG-C). Construits à Sarzana, près de La Spezia, ces navires amagnétiques mesurent environ 63 m pour 1 300 t. Cette commande illustre la priorité redonnée en Europe à la lutte contre les mines navales.
+Le Centre d'expertise aérienne militaire a validé le RAMTS, un ordinateur durci qui émule la station de contrôle au sol d'un drone MQ-9A Reaper. Lors du test, un Reaper parti de Cognac s'est posé à Cazaux, où des mécaniciens ont mené contrôles et maintenance avant son redécollage, piloté depuis Cognac par satellite. La 33e escadre gagne ainsi en souplesse en cas de météo dégradée ou d'avarie.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### US Navy : le premier drone ravitailleur MQ-25A arrive en centre d'essais { #us-navy-le-premier-drone-ravitailleur-mq-25a-arrive-en-centre-dessais data-fav="2026/12/2026-12-24/#us-navy-le-premier-drone-ravitailleur-mq-25a-arrive-en-centre-dessais" }
-
-Le 20 décembre, un MQ-25A Stingray a rallié la base de Patuxent River (Maryland) au terme d'un vol de convoyage de 875 miles depuis l'usine Boeing de Mascoutah (Illinois), contrôlé au-delà de la portée optique. C'est là que le drone passera l'essentiel de ses essais. Premier drone embarqué de l'US Navy, il doit ravitailler en vol les avions de ses groupes aériens embarqués, et pourrait à terme remplir des missions de frappe.
-
-[Naval News](https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ Le 20 décembre, un MQ-25A Stingray a rallié la base de Patuxent River (Marylan
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu
+    - Washington et Pékin prolongent leur trêve douanière jusqu'en juillet
+    - Sahel : l'AES rejette les offres de coopération européennes
+    - *et 7 autres…*
 
 - [**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -174,16 +170,9 @@ Le 20 décembre, un MQ-25A Stingray a rallié la base de Patuxent River (Marylan
     - Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession
     - *et 7 autres…*
 
-- [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">8 actus · 3 min</span>
-
-    - Baltique : la marine russe escorte désormais la flotte fantôme
-    - Cuba sous pression américaine : surveillance militaire et dépendance commerciale
-    - Syrie : quatre casques bleus tués par un obus israélien
-    - *et 5 autres…*
-
 </div>
 
-[Les 42 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 43 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

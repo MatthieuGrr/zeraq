@@ -8,12 +8,13 @@ search:
 
 # Afrique
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Nigeria : la candidature d'Atiku Abubakar invalidée en appel](../2026/12/2026-12-25.md#nigeria-la-candidature-datiku-abubakar-invalidee-en-appel) <span class="carte-meta">25 déc.</span>
 - [Sahel : l'AES rejette les offres de coopération européennes](../2026/12/2026-12-24.md#sahel-laes-rejette-les-offres-de-cooperation-europeennes) <span class="carte-meta">24 déc.</span>
 - [Tchad : un haut responsable de la lutte antijihadiste arrêté](../2026/12/2026-12-24.md#tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete) <span class="carte-meta">24 déc.</span>
 - [Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne](../2026/12/2026-12-22.md#libye-saddam-haftar-prend-la-tete-de-larmee-nationale-libyenne) <span class="carte-meta">22 déc.</span>

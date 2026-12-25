@@ -8,12 +8,17 @@ search:
 
 # marine
 
-144 actus sur ce thème · [tous les thèmes](../tags.md)
+149 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Macron somme Téhéran de cesser ses « actions hostiles » contre la France](../2026/12/2026-12-25.md#macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france) <span class="carte-meta">25 déc.</span>
+- [Irak : attaques en série contre des pétroliers, Bagdad se tourne vers Téhéran](../2026/12/2026-12-25.md#irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran) <span class="carte-meta">25 déc.</span>
+- [Royal Navy : un trou capacitaire en lutte anti-sous-marine en 2028 ?](../2026/12/2026-12-25.md#royal-navy-un-trou-capacitaire-en-lutte-anti-sous-marine-en-2028) <span class="carte-meta">25 déc.</span>
+- [Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais](../2026/12/2026-12-25.md#japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais) <span class="carte-meta">25 déc.</span>
+- [Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un terrain de déroutement](../2026/12/2026-12-25.md#armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement) <span class="carte-meta">25 déc.</span>
 - [Italie : quille posée pour la deuxième frégate FREMM EVO](../2026/12/2026-12-24.md#italie-quille-posee-pour-la-deuxieme-fregate-fremm-evo) <span class="carte-meta">24 déc.</span>
 - [Guerre des mines : un sixième chasseur de mines côtier pour la Marine italienne](../2026/12/2026-12-24.md#guerre-des-mines-un-sixieme-chasseur-de-mines-cotier-pour-la-marine-italienne) <span class="carte-meta">24 déc.</span>
 - [US Navy : le premier drone ravitailleur MQ-25A arrive en centre d'essais](../2026/12/2026-12-24.md#us-navy-le-premier-drone-ravitailleur-mq-25a-arrive-en-centre-dessais) <span class="carte-meta">24 déc.</span>

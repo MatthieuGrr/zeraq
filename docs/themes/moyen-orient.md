@@ -8,12 +8,15 @@ search:
 
 # Moyen-Orient
 
-60 actus sur ce thème · [tous les thèmes](../tags.md)
+63 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Yémen : les Houthis resserrent l'étau sur Taëz](../2026/12/2026-12-25.md#yemen-les-houthis-resserrent-letau-sur-taez) <span class="carte-meta">25 déc.</span>
+- [Macron somme Téhéran de cesser ses « actions hostiles » contre la France](../2026/12/2026-12-25.md#macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france) <span class="carte-meta">25 déc.</span>
+- [Irak : attaques en série contre des pétroliers, Bagdad se tourne vers Téhéran](../2026/12/2026-12-25.md#irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran) <span class="carte-meta">25 déc.</span>
 - [L'UE et Israël relancent leur coopération](../2026/12/2026-12-24.md#lue-et-israel-relancent-leur-cooperation) <span class="carte-meta">24 déc.</span>
 - [Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran](../2026/12/2026-12-23.md#premiere-rencontre-eisenkot-trump-pas-de-plan-immediat-contre-liran) <span class="carte-meta">23 déc.</span>
 - [Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul](../2026/12/2026-12-22.md#liban-macron-plaide-pour-une-nouvelle-mission-multinationale-apres-la-finul) <span class="carte-meta">22 déc.</span>

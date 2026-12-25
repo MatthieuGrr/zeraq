@@ -8,12 +8,13 @@ search:
 
 # Russie-Ukraine
 
-77 actus sur ce thème · [tous les thèmes](../tags.md)
+78 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : une trêve de Noël globalement respectée](../2026/12/2026-12-25.md#ukraine-une-treve-de-noel-globalement-respectee) <span class="carte-meta">25 déc.</span>
 - [Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu](../2026/12/2026-12-24.md#ukraine-premiere-nuit-de-treve-de-noel-mais-zaporijia-sous-le-feu) <span class="carte-meta">24 déc.</span>
 - [La Finlande abat un drone venu de Russie, une première depuis 1944](../2026/12/2026-12-24.md#la-finlande-abat-un-drone-venu-de-russie-une-premiere-depuis-1944) <span class="carte-meta">24 déc.</span>
 - [Le pont de Crimée de nouveau frappé, cinquième attaque en un mois](../2026/12/2026-12-23.md#le-pont-de-crimee-de-nouveau-frappe-cinquieme-attaque-en-un-mois) <span class="carte-meta">23 déc.</span>

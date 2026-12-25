@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-42 veilles et 390 actus, de la plus récente à la plus ancienne.
+43 veilles et 399 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">9 actus</span>  
+Ukraine : une trêve de Noël globalement respectée · Yémen : les Houthis resserrent l'étau sur Taëz · Macron somme Téhéran de cesser ses « actions hostiles » contre la… · Irak : attaques en série contre des pétroliers, Bagdad se tourne… · Nigeria : la candidature d'Atiku Abubakar invalidée en appel · Royal Navy : un trou capacitaire en lutte anti-sous-marine en 2028 ? · Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais · Estonie : retour à l'aviation de combat avec six chasseurs légers · Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un…
 
 [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">10 actus</span>  
 Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu · Washington et Pékin prolongent leur trêve douanière jusqu'en juillet · Sahel : l'AES rejette les offres de coopération européennes · L'UE et Israël relancent leur coopération · Tchad : un haut responsable de la lutte antijihadiste arrêté · La Finlande abat un drone venu de Russie, une première depuis 1944 · La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO · Italie : quille posée pour la deuxième frégate FREMM EVO · Guerre des mines : un sixième chasseur de mines côtier pour la… · US Navy : le premier drone ravitailleur MQ-25A arrive en centre…

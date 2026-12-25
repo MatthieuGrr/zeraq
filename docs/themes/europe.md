@@ -8,12 +8,13 @@ search:
 
 # Europe
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+63 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Estonie : retour à l'aviation de combat avec six chasseurs légers](../2026/12/2026-12-25.md#estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers) <span class="carte-meta">25 déc.</span>
 - [Sahel : l'AES rejette les offres de coopération européennes](../2026/12/2026-12-24.md#sahel-laes-rejette-les-offres-de-cooperation-europeennes) <span class="carte-meta">24 déc.</span>
 - [L'UE et Israël relancent leur coopération](../2026/12/2026-12-24.md#lue-et-israel-relancent-leur-cooperation) <span class="carte-meta">24 déc.</span>
 - [La Suède rejoint l'Allemagne sur le missile de croisière Taurus NEO](../2026/12/2026-12-24.md#la-suede-rejoint-lallemagne-sur-le-missile-de-croisiere-taurus-neo) <span class="carte-meta">24 déc.</span>

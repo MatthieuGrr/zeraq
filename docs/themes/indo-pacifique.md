@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-44 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais](../2026/12/2026-12-25.md#japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais) <span class="carte-meta">25 déc.</span>
 - [Washington et Pékin prolongent leur trêve douanière jusqu'en juillet](../2026/12/2026-12-24.md#washington-et-pekin-prolongent-leur-treve-douaniere-jusquen-juillet) <span class="carte-meta">24 déc.</span>
 - [Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité](../2026/12/2026-12-23.md#pyongyang-menace-de-cibler-le-japon-apres-sa-nouvelle-strategie-de-securite) <span class="carte-meta">23 déc.</span>
 - [La Corée du Sud reçoit son cinquième destroyer Aegis](../2026/12/2026-12-23.md#la-coree-du-sud-recoit-son-cinquieme-destroyer-aegis) <span class="carte-meta">23 déc.</span>
