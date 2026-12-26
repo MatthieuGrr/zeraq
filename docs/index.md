@@ -15,111 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-25.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-26.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 25 décembre 2026](2026/12/2026-12-25.md) { .jour }
+## [Samedi 26 décembre 2026](2026/12/2026-12-26.md) { .jour }
 
 **9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Ukraine : une trêve de Noël globalement respectée { #ukraine-une-treve-de-noel-globalement-respectee data-fav="2026/12/2026-12-25/#ukraine-une-treve-de-noel-globalement-respectee" }
+### Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année { #ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee data-fav="2026/12/2026-12-26/#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee" }
 
-Le cessez-le-feu de 48 heures entré en vigueur le 23 décembre au soir sur le front russo-ukrainien est le premier des trois convenus entre Moscou, Kiev et Washington pour les fêtes. Volodymyr Zelensky décrit une situation « calme sur la plupart des secteurs », malgré des violations russes (drones, artillerie) ; Moscou accuse Kiev de 346 violations, mais Vladimir Poutine juge la trêve « respectée par les deux parties ». Le Kremlin affirme qu'une prolongation jusqu'au Noël orthodoxe du 7 janvier, demandée par Kiev, n'a « pas été discutée ».
+La première des trois trêves négociées pour les fêtes a expiré, et la Russie a aussitôt repris ses frappes sur l'Ukraine. À Kyiv, l'administration militaire fait état d'au moins 11 blessés ; selon le maire Vitali Klitschko, une « infrastructure » a été touchée, provoquant des coupures d'eau dans une grande partie de la capitale. Ces trêves partielles, saluées par Washington comme un pas vers la paix, restent fragiles et sans mécanisme de vérification.
 
-[RFI](https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Yémen : les Houthis resserrent l'étau sur Taëz { #yemen-les-houthis-resserrent-letau-sur-taez data-fav="2026/12/2026-12-25/#yemen-les-houthis-resserrent-letau-sur-taez" }
+### Soudan : un nouveau front ouvert depuis l'Éthiopie { #soudan-un-nouveau-front-ouvert-depuis-lethiopie data-fav="2026/12/2026-12-26/#soudan-un-nouveau-front-ouvert-depuis-lethiopie" }
 
-Les Houthis ont pris le mont al-Arous, point culminant du gouvernorat de Taëz (environ 3 000 m), qui surplombe la troisième ville du pays, assiégée depuis octobre. Plus de 100 combattants ont été tués depuis mercredi soir, beaucoup de Houthis dans des frappes de la coalition menée par Riyad ; un responsable gouvernemental parle d'une « lourde perte ». Taëz ouvre la route vers Aden, siège du gouvernement depuis la chute de Sanaa en 2014.
+L'armée soudanaise affirme avoir repoussé le 25 décembre une attaque des paramilitaires des Forces de soutien rapide (FSR) contre l'État de Qadarif, lancée depuis le territoire éthiopien et appuyée par des dizaines de drones kamikazes. Khartoum, qui y voit « une annonce de guerre de l'Éthiopie », a demandé une réunion d'urgence du Conseil de sécurité de l'ONU et saisi l'Union africaine, l'Igad et la Ligue arabe ; l'artillerie soudanaise a déjà visé des positions FSR dans la ville éthiopienne de Metema. L'attaque survient quelques heures après l'engagement d'Abiy Ahmed à ne pas laisser son territoire servir de base, et fait craindre une régionalisation du conflit dans la Corne de l'Afrique.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Macron somme Téhéran de cesser ses « actions hostiles » contre la France { #macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france data-fav="2026/12/2026-12-25/#macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france" }
+### Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine { #koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine data-fav="2026/12/2026-12-26/#koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine" }
 
-Lors d'un appel avec Massoud Pezeshkian le 24 décembre, Emmanuel Macron a condamné des actions iraniennes contre la France ; Paris attribue à une unité cyber des Gardiens de la révolution l'attaque d'octobre contre les systèmes de réfrigération de quelque 700 supermarchés. Le président iranien dément et reproche à Jean-Noël Barrot ses déclarations en Israël sur le maintien des sanctions. Paris réclame aussi la pleine liberté de navigation dans le détroit d'Ormuz et le retour des inspections de l'AIEA.
+Les Kataeb Hezbollah ont revendiqué l'attaque de drones menée le 24 décembre contre une base américaine au Koweït, présentée comme une riposte à la frappe qui a tué lundi, dans le sud de l'Irak, un de leurs dirigeants et trois membres des Gardiens de la révolution, attribuée par la presse américaine à l'armée des États-Unis. La veille, les Gardiens de la révolution avaient eux-mêmes revendiqué une frappe contre une batterie Patriot américaine au Koweït. Koweït a condamné des attaques lancées depuis le territoire irakien et exhorté Bagdad à les empêcher.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[ici.radio-canada.ca](https://ici.radio-canada.ca/article/info/2309591/kataeb-hezbollah-irak-iran-attaque-koweit){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Irak : attaques en série contre des pétroliers, Bagdad se tourne vers Téhéran { #irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran data-fav="2026/12/2026-12-25/#irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran" }
+### Tchad : lourdes pertes face à Boko Haram dans le lac Tchad { #tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad data-fav="2026/12/2026-12-26/#tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad" }
 
-Au moins neuf navires ont été frappés par des drones en une semaine au large de l'Irak, dont les pétroliers Floria et MT Wildebeest le 23 décembre. Bagdad, qui met implicitement en cause l'Iran, envoie une commission à Téhéran pour en établir « les causes et les motivations ». L'Iran promet de son côté une « douloureuse vengeance » après la mort de trois Gardiens de la révolution dans une frappe attribuée aux États-Unis dans le sud du pays.
+Une patrouille de l'armée tchadienne a été attaquée le 24 décembre par Boko Haram près de la frontière nigérienne ; un responsable militaire cité par l'AFP fait état de 24 soldats tués et 114 blessés, dont le commandant du secteur 2 de la Force mixte multinationale. Le lac Tchad, zone de marécages entre Nigeria, Cameroun, Niger et Tchad, est un bastion djihadiste (Boko Haram et État islamique en Afrique de l'Ouest) depuis 2009. Emmanuel Macron a condamné l'attaque : Paris et N'Djamena ont renoué à la mi-décembre un partenariat militaire, près de deux ans après le départ forcé des forces françaises.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261224-l-irak-d%C3%A9p%C3%AAche-une-commission-%C3%A0-t%C3%A9h%C3%A9ran-apr%C3%A8s-de-nouvelles-attaques-contre-des-p%C3%A9troliers){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [marine](themes/marine.md){ .tag }
+[Le Monde](https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Nigeria : la candidature d'Atiku Abubakar invalidée en appel { #nigeria-la-candidature-datiku-abubakar-invalidee-en-appel data-fav="2026/12/2026-12-25/#nigeria-la-candidature-datiku-abubakar-invalidee-en-appel" }
+### L'Algérie fait du Niger sa porte d'entrée au Sahel { #lalgerie-fait-du-niger-sa-porte-dentree-au-sahel data-fav="2026/12/2026-12-26/#lalgerie-fait-du-niger-sa-porte-dentree-au-sahel" }
 
-À trois semaines de la présidentielle du 16 janvier, la cour d'appel d'Abuja a confirmé l'invalidation de la direction du Congrès démocratique africain (ADC) et donc de la désignation de l'ancien vice-président Atiku Abubakar, principal rival du président sortant Bola Tinubu. Le parti saisit la Cour suprême, sans garantie d'une décision avant le scrutin ; il pourrait perdre le seul grand candidat issu du Nord.
+Le chef d'état-major algérien, le général Saïd Chengriha, a été reçu le 25 décembre à Niamey par le chef de la junte, le général Tiani ; les deux pays ont décidé de renforcer leur coopération militaire et énergétique, Alger se disant prêt à fournir du matériel militaire. La visite intervient deux mois après l'autorisation par le Parlement algérien d'envoyer des troupes au Niger, premier déploiement extérieur depuis 1973. Brouillée avec le Mali, l'Algérie mise sur ses 950 km de frontière commune avec le Niger pour peser au Sahel et surveiller les abords de la Libye.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261224-pr%C3%A9sidentielle-au-nigeria-%C3%A0-trois-semaines-du-scrutin-la-candidature-de-l-opposant-atiku-abubakar-invalid%C3%A9e-en-appel){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Royal Navy : un trou capacitaire en lutte anti-sous-marine en 2028 ? { #royal-navy-un-trou-capacitaire-en-lutte-anti-sous-marine-en-2028 data-fav="2026/12/2026-12-25/#royal-navy-un-trou-capacitaire-en-lutte-anti-sous-marine-en-2028" }
+### Finlande : l'engin abattu était « très probablement » un missile russe Kh-101 { #finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101 data-fav="2026/12/2026-12-26/#finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101" }
 
-La Royal Navy ne peut plus aligner que cinq frégates Type 23 équipées du sonar remorqué 2087, et leurs coques, minées par la corrosion et la fatigue du métal, pourraient imposer leur retrait vers la mi-2028. Or la tête de série des Type 26 (HMS Glasgow), en construction depuis 2017, n'a pas commencé ses essais en mer, et la première Type 31 n'est attendue qu'en 2028. Londres pourrait devoir compter sur ses alliés, dont la Marine nationale, pour protéger la dilution de ses SNLE.
+Le président Alexander Stubb a indiqué le 25 décembre que l'objet abattu le 23 au-dessus du centre du pays était très probablement un missile de croisière russe Kh-101 chargé d'explosifs, tout en estimant qu'il ne s'agissait pas d'une action délibérée contre la Finlande. Suivi pendant 35 minutes par des F/A-18 Hornet, il a été détruit au-dessus d'une zone inhabitée près de Pihtipudas ; l'ambassadeur russe a été convoqué. C'est la première fois qu'un membre de l'OTAN abat un missile de croisière russe dans son espace aérien, après les deux missiles tombés récemment en Pologne.
 
-[Zone Militaire](https://www.opex360.com/2026/12/24/la-royal-navy-risque-detre-depourvue-de-fregate-de-lutte-anti-sous-marine-en-2028/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
+[information.tv5monde.com](https://information.tv5monde.com/international/un-missile-de-croisiere-russe-envoye-deliberement-ce-que-lon-sait-sur-lengin-volant-intercepte-au-dessus-de-la-finlande-2850355){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais { #japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais data-fav="2026/12/2026-12-25/#japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais" }
+### Japon : budget de défense record et sous-marins lanceurs de missiles { #japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles data-fav="2026/12/2026-12-26/#japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles" }
 
-Raytheon indique que sa famille de radars AN/SPY-6 pourrait équiper les destroyers Aegis actuels et futurs de la marine japonaise, mais aussi des frégates à système de combat national comme les Mogami et les futures New FFM. L'industriel investit 949 millions de yens (environ 5,9 M$) chez un fournisseur japonais. La marine japonaise aligne huit destroyers Aegis (SPY-1D) et construit deux grands navires Aegis équipés du radar concurrent SPY-7 de Lockheed Martin.
+Le gouvernement de Sanae Takaichi a adopté le 25 décembre un projet de budget de défense de 13 390 milliards de yens (82,7 milliards de dollars) pour 2027, en hausse de 48 % et au-delà de 10 000 milliards pour la première fois. Il finance la base industrielle de trois futurs sous-marins dotés de lanceurs verticaux (VLS) pour missiles à distance de sécurité, plus grands que les actuels, dont la tête de série serait mise en chantier en 2031 ; le choix d'une propulsion nucléaire doit être tranché en 2027. Un missile hypersonique à statoréacteur lancé depuis ces sous-marins est aussi lancé, tandis que les nouvelles frégates FFM et les patrouilleurs Sakura sont reportés.
 
-[Naval News](https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Estonie : retour à l'aviation de combat avec six chasseurs légers { #estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers data-fav="2026/12/2026-12-25/#estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers" }
+### L'UE finance corvettes et drones de surface européens { #lue-finance-corvettes-et-drones-de-surface-europeens data-fav="2026/12/2026-12-26/#lue-finance-corvettes-et-drones-de-surface-europeens" }
 
-Le plan de développement de la défense 2026-2035 dévoilé le 15 décembre prévoit l'achat de six chasseurs légers, financés par les 500 millions d'euros d'abord destinés à des véhicules de combat CV-90. Sans avion de combat depuis son indépendance, l'Estonie dépend de la police du ciel balte de l'OTAN, mais les intrusions de drones liées à la guerre en Ukraine changent la donne. Tallinn vise 5 % du PIB de dépenses militaires par an jusqu'en 2035, avec aussi une brigade de défense aérienne multicouche.
+Le Fonds européen de la défense soutient trois programmes navals : la corvette européenne de patrouille (EPC), coordonnée par l'Italie avec des industriels de six pays, dont Naval Group, Fincantieri et Navantia, signataires à Euronaval d'un accord pour une deuxième phase orientée vers une version plus combattante ; le drone de surface semi-autonome Euroguard (95 M€, dix pays, démonstrateur estonien de 335 t, 10 jours d'autonomie) ; et ARROW, hydroptère autonome piloté par la France. Ces projets répondent aux activités hybrides russes en Atlantique Nord, Baltique et Méditerranée et aux leçons de la mer Rouge.
 
-[Zone Militaire](https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Europe](themes/europe.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un terrain de déroutement { #armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement data-fav="2026/12/2026-12-25/#armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement" }
+### US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6 { #us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6 data-fav="2026/12/2026-12-26/#us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6" }
 
-Le Centre d'expertise aérienne militaire a validé le RAMTS, un ordinateur durci qui émule la station de contrôle au sol d'un drone MQ-9A Reaper. Lors du test, un Reaper parti de Cognac s'est posé à Cazaux, où des mécaniciens ont mené contrôles et maintenance avant son redécollage, piloté depuis Cognac par satellite. La 33e escadre gagne ainsi en souplesse en cas de météo dégradée ou d'avarie.
+Le destroyer USS Pinckney, en modernisation à San Diego depuis octobre, voit ses antennes AN/SPY-1D remplacées par le radar AN/SPY-6(V)4, une première pour cette classe. Après la suite de guerre électronique SEWIP Block III reçue en 2023, il devient le prototype du programme « DDG MOD 2.0 » destiné à prolonger la pertinence des Flight IIA face aux menaces aériennes et balistiques.
 
-[Zone Militaire](https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[The War Zone](https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +127,13 @@ Le Centre d'expertise aérienne militaire a validé le RAMTS, un ordinateur durc
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Ukraine : une trêve de Noël globalement respectée
+    - Yémen : les Houthis resserrent l'étau sur Taëz
+    - Macron somme Téhéran de cesser ses « actions hostiles » contre la France
+    - *et 6 autres…*
 
 - [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -163,16 +170,9 @@ Le Centre d'expertise aérienne militaire a validé le RAMTS, un ordinateur durc
     - Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine
     - *et 6 autres…*
 
-- [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - France-Israël : l'amorce d'un dégel diplomatique
-    - Détroit d'Ormuz : au moins 200 attaques contre des navires marchands
-    - Chagos : Maurice et Londres se donnent deux mois pour débloquer la rétrocession
-    - *et 7 autres…*
-
 </div>
 
-[Les 43 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 44 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

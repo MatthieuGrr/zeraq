@@ -8,12 +8,15 @@ search:
 
 # marine
 
-149 actus sur ce thème · [tous les thèmes](../tags.md)
+152 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Japon : budget de défense record et sous-marins lanceurs de missiles](../2026/12/2026-12-26.md#japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles) <span class="carte-meta">26 déc.</span>
+- [L'UE finance corvettes et drones de surface européens](../2026/12/2026-12-26.md#lue-finance-corvettes-et-drones-de-surface-europeens) <span class="carte-meta">26 déc.</span>
+- [US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6](../2026/12/2026-12-26.md#us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6) <span class="carte-meta">26 déc.</span>
 - [Macron somme Téhéran de cesser ses « actions hostiles » contre la France](../2026/12/2026-12-25.md#macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france) <span class="carte-meta">25 déc.</span>
 - [Irak : attaques en série contre des pétroliers, Bagdad se tourne vers Téhéran](../2026/12/2026-12-25.md#irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran) <span class="carte-meta">25 déc.</span>
 - [Royal Navy : un trou capacitaire en lutte anti-sous-marine en 2028 ?](../2026/12/2026-12-25.md#royal-navy-un-trou-capacitaire-en-lutte-anti-sous-marine-en-2028) <span class="carte-meta">25 déc.</span>

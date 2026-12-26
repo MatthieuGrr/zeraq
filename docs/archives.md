@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-43 veilles et 399 actus, de la plus récente à la plus ancienne.
+44 veilles et 408 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">9 actus</span>  
+Ukraine : la Russie reprend ses frappes après la première trêve de… · Soudan : un nouveau front ouvert depuis l'Éthiopie · Koweït : une milice irakienne pro-iranienne revendique une attaque… · Tchad : lourdes pertes face à Boko Haram dans le lac Tchad · L'Algérie fait du Niger sa porte d'entrée au Sahel · Finlande : l'engin abattu était « très probablement » un missile… · Japon : budget de défense record et sous-marins lanceurs de missiles · L'UE finance corvettes et drones de surface européens · US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6
 
 [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">9 actus</span>  
 Ukraine : une trêve de Noël globalement respectée · Yémen : les Houthis resserrent l'étau sur Taëz · Macron somme Téhéran de cesser ses « actions hostiles » contre la… · Irak : attaques en série contre des pétroliers, Bagdad se tourne… · Nigeria : la candidature d'Atiku Abubakar invalidée en appel · Royal Navy : un trou capacitaire en lutte anti-sous-marine en 2028 ? · Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais · Estonie : retour à l'aviation de combat avec six chasseurs légers · Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un…

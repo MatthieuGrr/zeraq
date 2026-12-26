@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-63 actus sur ce thème · [tous les thèmes](../tags.md)
+64 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine](../2026/12/2026-12-26.md#koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine) <span class="carte-meta">26 déc.</span>
 - [Yémen : les Houthis resserrent l'étau sur Taëz](../2026/12/2026-12-25.md#yemen-les-houthis-resserrent-letau-sur-taez) <span class="carte-meta">25 déc.</span>
 - [Macron somme Téhéran de cesser ses « actions hostiles » contre la France](../2026/12/2026-12-25.md#macron-somme-teheran-de-cesser-ses-actions-hostiles-contre-la-france) <span class="carte-meta">25 déc.</span>
 - [Irak : attaques en série contre des pétroliers, Bagdad se tourne vers Téhéran](../2026/12/2026-12-25.md#irak-attaques-en-serie-contre-des-petroliers-bagdad-se-tourne-vers-teheran) <span class="carte-meta">25 déc.</span>

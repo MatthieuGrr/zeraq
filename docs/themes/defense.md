@@ -8,12 +8,18 @@ search:
 
 # défense
 
-171 actus sur ce thème · [tous les thèmes](../tags.md)
+177 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année](../2026/12/2026-12-26.md#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee) <span class="carte-meta">26 déc.</span>
+- [Soudan : un nouveau front ouvert depuis l'Éthiopie](../2026/12/2026-12-26.md#soudan-un-nouveau-front-ouvert-depuis-lethiopie) <span class="carte-meta">26 déc.</span>
+- [Tchad : lourdes pertes face à Boko Haram dans le lac Tchad](../2026/12/2026-12-26.md#tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad) <span class="carte-meta">26 déc.</span>
+- [L'Algérie fait du Niger sa porte d'entrée au Sahel](../2026/12/2026-12-26.md#lalgerie-fait-du-niger-sa-porte-dentree-au-sahel) <span class="carte-meta">26 déc.</span>
+- [Finlande : l'engin abattu était « très probablement » un missile russe Kh-101](../2026/12/2026-12-26.md#finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101) <span class="carte-meta">26 déc.</span>
+- [Japon : budget de défense record et sous-marins lanceurs de missiles](../2026/12/2026-12-26.md#japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles) <span class="carte-meta">26 déc.</span>
 - [Ukraine : une trêve de Noël globalement respectée](../2026/12/2026-12-25.md#ukraine-une-treve-de-noel-globalement-respectee) <span class="carte-meta">25 déc.</span>
 - [Estonie : retour à l'aviation de combat avec six chasseurs légers](../2026/12/2026-12-25.md#estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers) <span class="carte-meta">25 déc.</span>
 - [Armée de l'Air et de l'Espace : le Reaper pourra redécoller d'un terrain de déroutement](../2026/12/2026-12-25.md#armee-de-lair-et-de-lespace-le-reaper-pourra-redecoller-dun-terrain-de-deroutement) <span class="carte-meta">25 déc.</span>

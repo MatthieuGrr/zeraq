@@ -8,12 +8,15 @@ search:
 
 # Afrique
 
-60 actus sur ce thème · [tous les thèmes](../tags.md)
+63 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : un nouveau front ouvert depuis l'Éthiopie](../2026/12/2026-12-26.md#soudan-un-nouveau-front-ouvert-depuis-lethiopie) <span class="carte-meta">26 déc.</span>
+- [Tchad : lourdes pertes face à Boko Haram dans le lac Tchad](../2026/12/2026-12-26.md#tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad) <span class="carte-meta">26 déc.</span>
+- [L'Algérie fait du Niger sa porte d'entrée au Sahel](../2026/12/2026-12-26.md#lalgerie-fait-du-niger-sa-porte-dentree-au-sahel) <span class="carte-meta">26 déc.</span>
 - [Nigeria : la candidature d'Atiku Abubakar invalidée en appel](../2026/12/2026-12-25.md#nigeria-la-candidature-datiku-abubakar-invalidee-en-appel) <span class="carte-meta">25 déc.</span>
 - [Sahel : l'AES rejette les offres de coopération européennes](../2026/12/2026-12-24.md#sahel-laes-rejette-les-offres-de-cooperation-europeennes) <span class="carte-meta">24 déc.</span>
 - [Tchad : un haut responsable de la lutte antijihadiste arrêté](../2026/12/2026-12-24.md#tchad-un-haut-responsable-de-la-lutte-antijihadiste-arrete) <span class="carte-meta">24 déc.</span>
