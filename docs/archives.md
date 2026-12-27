@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-44 veilles et 408 actus, de la plus récente à la plus ancienne.
+45 veilles et 417 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">9 actus</span>  
+Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth · Cuba : les États-Unis massent des ravitailleurs en Floride · Serbie : une présidentielle pour achever l'après-Vucic · Arabie saoudite : un missile houthi fait deux morts à Riyad · Finlande : l'objet abattu était un missile russe Kh-101 · Santé des armées : se préparer à des centaines de blessés · Lutte anti-drones : l'AID retient six projets pour protéger le… · Frégates de l'US Navy : un chantier turc se met sur les rangs · Russie : 286 000 conscrits appelés en 2027
 
 [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">9 actus</span>  
 Ukraine : la Russie reprend ses frappes après la première trêve de… · Soudan : un nouveau front ouvert depuis l'Éthiopie · Koweït : une milice irakienne pro-iranienne revendique une attaque… · Tchad : lourdes pertes face à Boko Haram dans le lac Tchad · L'Algérie fait du Niger sa porte d'entrée au Sahel · Finlande : l'engin abattu était « très probablement » un missile… · Japon : budget de défense record et sous-marins lanceurs de missiles · L'UE finance corvettes et drones de surface européens · US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6

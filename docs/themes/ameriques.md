@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-71 actus sur ce thème · [tous les thèmes](../tags.md)
+73 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : les États-Unis massent des ravitailleurs en Floride](../2026/12/2026-12-27.md#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride) <span class="carte-meta">27 déc.</span>
+- [Frégates de l'US Navy : un chantier turc se met sur les rangs](../2026/12/2026-12-27.md#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs) <span class="carte-meta">27 déc.</span>
 - [Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine](../2026/12/2026-12-26.md#koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine) <span class="carte-meta">26 déc.</span>
 - [US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6](../2026/12/2026-12-26.md#us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6) <span class="carte-meta">26 déc.</span>
 - [Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu](../2026/12/2026-12-24.md#ukraine-premiere-nuit-de-treve-de-noel-mais-zaporijia-sous-le-feu) <span class="carte-meta">24 déc.</span>

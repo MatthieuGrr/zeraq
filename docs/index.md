@@ -15,111 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-26.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-27.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 26 décembre 2026](2026/12/2026-12-26.md) { .jour }
+## [Dimanche 27 décembre 2026](2026/12/2026-12-27.md) { .jour }
 
 **9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année { #ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee data-fav="2026/12/2026-12-26/#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee" }
+### Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth { #liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth data-fav="2026/12/2026-12-27/#liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth" }
 
-La première des trois trêves négociées pour les fêtes a expiré, et la Russie a aussitôt repris ses frappes sur l'Ukraine. À Kyiv, l'administration militaire fait état d'au moins 11 blessés ; selon le maire Vitali Klitschko, une « infrastructure » a été touchée, provoquant des coupures d'eau dans une grande partie de la capitale. Ces trêves partielles, saluées par Washington comme un pas vers la paix, restent fragiles et sans mécanisme de vérification.
+L'armée israélienne a frappé samedi 26 décembre un appartement à Dohat al-Hoss, juste au sud de Beyrouth, visant Bilal Abou Issa, chef d'état-major du Hezbollah. Le mouvement a confirmé sa mort dans la nuit : âgé de 55 ans, entré dans ses rangs au milieu des années 1980, il en dirigeait la branche militaire depuis 2025. C'est la frappe israélienne la plus proche de la capitale libanaise depuis l'arrivée au pouvoir de Gadi Eisenkot le 10 décembre, alors que le Hezbollah a repris ses blocages autour de l'aéroport de Beyrouth.
 
-[Le Monde](https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : un nouveau front ouvert depuis l'Éthiopie { #soudan-un-nouveau-front-ouvert-depuis-lethiopie data-fav="2026/12/2026-12-26/#soudan-un-nouveau-front-ouvert-depuis-lethiopie" }
+### Cuba : les États-Unis massent des ravitailleurs en Floride { #cuba-les-etats-unis-massent-des-ravitailleurs-en-floride data-fav="2026/12/2026-12-27/#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride" }
 
-L'armée soudanaise affirme avoir repoussé le 25 décembre une attaque des paramilitaires des Forces de soutien rapide (FSR) contre l'État de Qadarif, lancée depuis le territoire éthiopien et appuyée par des dizaines de drones kamikazes. Khartoum, qui y voit « une annonce de guerre de l'Éthiopie », a demandé une réunion d'urgence du Conseil de sécurité de l'ONU et saisi l'Union africaine, l'Igad et la Ligue arabe ; l'artillerie soudanaise a déjà visé des positions FSR dans la ville éthiopienne de Metema. L'attaque survient quelques heures après l'engagement d'Abiy Ahmed à ne pas laisser son territoire servir de base, et fait craindre une régionalisation du conflit dans la Corne de l'Afrique.
+Près de 20 avions ravitailleurs KC-135 et KC-46A venus de tout le pays ont rejoint en 24 heures la base de MacDill (Tampa) et l'aéroport Cecil (Jacksonville), d'après les données de suivi des vols. Un navire américain, l'USS Hershel « Woody » Williams, a aussi été observé le 24 décembre au large des côtes cubaines. Ces mouvements alimentent les spéculations sur une opération militaire, après que Donald Trump a annoncé « quelque chose de très spectaculaire » à Cuba.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine { #koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine data-fav="2026/12/2026-12-26/#koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine" }
+### Serbie : une présidentielle pour achever l'après-Vucic { #serbie-une-presidentielle-pour-achever-lapres-vucic data-fav="2026/12/2026-12-27/#serbie-une-presidentielle-pour-achever-lapres-vucic" }
 
-Les Kataeb Hezbollah ont revendiqué l'attaque de drones menée le 24 décembre contre une base américaine au Koweït, présentée comme une riposte à la frappe qui a tué lundi, dans le sud de l'Irak, un de leurs dirigeants et trois membres des Gardiens de la révolution, attribuée par la presse américaine à l'armée des États-Unis. La veille, les Gardiens de la révolution avaient eux-mêmes revendiqué une frappe contre une batterie Patriot américaine au Koweït. Koweït a condamné des attaques lancées depuis le territoire irakien et exhorté Bagdad à les empêcher.
+Les Serbes votent ce dimanche 27 décembre, après la démission d'Aleksandar Vucic juste avant les législatives du 25 octobre, remportées largement par la Liste étudiante, mouvement anticorruption né des manifestations de masse. Son candidat, le professeur Radomir Saisic, est crédité de 76 % des voix face au socialiste Ivica Dacic et à l'homme d'affaires Bogoljub Karic ; le SNS de Vucic ne présente personne. La participation sera le principal enjeu de ce scrutin, avant la formation d'un nouveau gouvernement attendue en janvier.
 
-[ici.radio-canada.ca](https://ici.radio-canada.ca/article/info/2309591/kataeb-hezbollah-irak-iran-attaque-koweit){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Tchad : lourdes pertes face à Boko Haram dans le lac Tchad { #tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad data-fav="2026/12/2026-12-26/#tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad" }
+### Arabie saoudite : un missile houthi fait deux morts à Riyad { #arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad data-fav="2026/12/2026-12-27/#arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad" }
 
-Une patrouille de l'armée tchadienne a été attaquée le 24 décembre par Boko Haram près de la frontière nigérienne ; un responsable militaire cité par l'AFP fait état de 24 soldats tués et 114 blessés, dont le commandant du secteur 2 de la Force mixte multinationale. Le lac Tchad, zone de marécages entre Nigeria, Cameroun, Niger et Tchad, est un bastion djihadiste (Boko Haram et État islamique en Afrique de l'Ouest) depuis 2009. Emmanuel Macron a condamné l'attaque : Paris et N'Djamena ont renoué à la mi-décembre un partenariat militaire, près de deux ans après le départ forcé des forces françaises.
+Deux femmes ont été tuées et 24 personnes blessées samedi à Riyad par la chute de débris après l'interception d'un missile de croisière tiré par les Houthis. C'est la première attaque meurtrière sur la capitale depuis la frappe contre son aéroport en octobre (14 morts). Depuis la reprise des hostilités au Yémen cet été, Riyad bombarde les Houthis, qui ripostent contre des infrastructures énergétiques, des aéroports et des tours du royaume.
 
-[Le Monde](https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'Algérie fait du Niger sa porte d'entrée au Sahel { #lalgerie-fait-du-niger-sa-porte-dentree-au-sahel data-fav="2026/12/2026-12-26/#lalgerie-fait-du-niger-sa-porte-dentree-au-sahel" }
+### Finlande : l'objet abattu était un missile russe Kh-101 { #finlande-lobjet-abattu-etait-un-missile-russe-kh-101 data-fav="2026/12/2026-12-27/#finlande-lobjet-abattu-etait-un-missile-russe-kh-101" }
 
-Le chef d'état-major algérien, le général Saïd Chengriha, a été reçu le 25 décembre à Niamey par le chef de la junte, le général Tiani ; les deux pays ont décidé de renforcer leur coopération militaire et énergétique, Alger se disant prêt à fournir du matériel militaire. La visite intervient deux mois après l'autorisation par le Parlement algérien d'envoyer des troupes au Niger, premier déploiement extérieur depuis 1973. Brouillée avec le Mali, l'Algérie mise sur ses 950 km de frontière commune avec le Niger pour peser au Sahel et surveiller les abords de la Libye.
+L'« objet » abattu le 23 décembre par un F/A-18 Hornet finlandais avec un AIM-120 AMRAAM près de Pihtipudas était « très probablement » un missile de croisière Kh-101, armé, et non un drone. Venu du lac Ladoga, il a franchi la frontière à Parikkala en ligne droite, en direction du dépôt de munitions d'Haapajärvi. Le président Alexander Stubb exclut un acte délibéré visant la Finlande, ce qui explique en partie pourquoi Helsinki n'a pas invoqué l'article 5 de l'OTAN.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/26/pourquoi-la-finlande-na-t-elle-pas-invoque-larticle-5-apres-lintrusion-dun-missile-russe/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Finlande : l'engin abattu était « très probablement » un missile russe Kh-101 { #finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101 data-fav="2026/12/2026-12-26/#finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101" }
+### Santé des armées : se préparer à des centaines de blessés { #sante-des-armees-se-preparer-a-des-centaines-de-blesses data-fav="2026/12/2026-12-27/#sante-des-armees-se-preparer-a-des-centaines-de-blesses" }
 
-Le président Alexander Stubb a indiqué le 25 décembre que l'objet abattu le 23 au-dessus du centre du pays était très probablement un missile de croisière russe Kh-101 chargé d'explosifs, tout en estimant qu'il ne s'agissait pas d'une action délibérée contre la Finlande. Suivi pendant 35 minutes par des F/A-18 Hornet, il a été détruit au-dessus d'une zone inhabitée près de Pihtipudas ; l'ambassadeur russe a été convoqué. C'est la première fois qu'un membre de l'OTAN abat un missile de croisière russe dans son espace aérien, après les deux missiles tombés récemment en Pologne.
+Le Service de santé des armées revoit sa doctrine pour la haute intensité : « raisonner en centaines de blessés, et non plus en petits groupes de cinq ou dix », selon son directeur, le médecin général des armées Jacques Margery. Sur un champ de bataille rendu « transparent » par les drones, les structures médicales devront aussi se protéger et se déplacer vite. Un appel d'offres lancé le 24 décembre vise 200 modules MEDEVAC « Unikit » permettant de transformer des bus ou des trains civils en moyens d'évacuation.
 
-[information.tv5monde.com](https://information.tv5monde.com/international/un-missile-de-croisiere-russe-envoye-deliberement-ce-que-lon-sait-sur-lengin-volant-intercepte-au-dessus-de-la-finlande-2850355){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Japon : budget de défense record et sous-marins lanceurs de missiles { #japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles data-fav="2026/12/2026-12-26/#japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles" }
+### Lutte anti-drones : l'AID retient six projets pour protéger le fantassin { #lutte-anti-drones-laid-retient-six-projets-pour-proteger-le-fantassin data-fav="2026/12/2026-12-27/#lutte-anti-drones-laid-retient-six-projets-pour-proteger-le-fantassin" }
 
-Le gouvernement de Sanae Takaichi a adopté le 25 décembre un projet de budget de défense de 13 390 milliards de yens (82,7 milliards de dollars) pour 2027, en hausse de 48 % et au-delà de 10 000 milliards pour la première fois. Il finance la base industrielle de trois futurs sous-marins dotés de lanceurs verticaux (VLS) pour missiles à distance de sécurité, plus grands que les actuels, dont la tête de série serait mise en chantier en 2031 ; le choix d'une propulsion nucléaire doit être tranché en 2027. Un missile hypersonique à statoréacteur lancé depuis ces sous-marins est aussi lancé, tandis que les nouvelles frégates FFM et les patrouilleurs Sakura sont reportés.
+L'appel à projets EPERVIER de l'Agence de l'innovation de défense, lancé en octobre 2025 pour détecter ou neutraliser à moins de 1 km les drones FPV (y compris filoguidés par fibre optique), a reçu environ 80 propositions. Six seront expérimentées au premier semestre 2027 : un réseau de radars millimétriques issus de l'automobile pour la détection, et cinq solutions de neutralisation, dont un drone intercepteur lancé depuis l'arme du fantassin et un dispositif à filaments lestés bloquant les hélices. L'armée de Terre a déjà reçu 400 fusils Benelli antidrones en septembre.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'UE finance corvettes et drones de surface européens { #lue-finance-corvettes-et-drones-de-surface-europeens data-fav="2026/12/2026-12-26/#lue-finance-corvettes-et-drones-de-surface-europeens" }
+### Frégates de l'US Navy : un chantier turc se met sur les rangs { #fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs data-fav="2026/12/2026-12-27/#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs" }
 
-Le Fonds européen de la défense soutient trois programmes navals : la corvette européenne de patrouille (EPC), coordonnée par l'Italie avec des industriels de six pays, dont Naval Group, Fincantieri et Navantia, signataires à Euronaval d'un accord pour une deuxième phase orientée vers une version plus combattante ; le drone de surface semi-autonome Euroguard (95 M€, dix pays, démonstrateur estonien de 335 t, 10 jours d'autonomie) ; et ARROW, hydroptère autonome piloté par la France. Ces projets répondent aux activités hybrides russes en Atlantique Nord, Baltique et Méditerranée et aux leçons de la mer Rouge.
+Le chantier turc DESAN (Tuzla, groupe Kaptanoğlu) et l'américain East Coast Repair & Fabrication ont signé un protocole d'accord pour viser un futur contrat de frégates de l'US Navy. Les deux premiers navires seraient construits en Turquie, avant un transfert de la production vers un chantier américain dans lequel DESAN investirait. Ni le modèle de frégate ni le montant n'ont été précisés : la démarche illustre la recherche par Washington de capacités de construction navale à l'étranger.
 
-[USNI News](https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [marine](themes/marine.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6 { #us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6 data-fav="2026/12/2026-12-26/#us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6" }
+### Russie : 286 000 conscrits appelés en 2027 { #russie-286-000-conscrits-appeles-en-2027 data-fav="2026/12/2026-12-27/#russie-286-000-conscrits-appeles-en-2027" }
 
-Le destroyer USS Pinckney, en modernisation à San Diego depuis octobre, voit ses antennes AN/SPY-1D remplacées par le radar AN/SPY-6(V)4, une première pour cette classe. Après la suite de guerre électronique SEWIP Block III reçue en 2023, il devient le prototype du programme « DDG MOD 2.0 » destiné à prolonger la pertinence des Flight IIA face aux menaces aériennes et balistiques.
+Vladimir Poutine a signé un décret fixant à 286 000 le nombre d'appelés au service militaire en 2027, le deuxième plus haut niveau depuis 2022 après les 295 000 de 2025. Les hommes de 18 à 30 ans peuvent désormais être convoqués toute l'année, et non plus seulement lors des deux campagnes de printemps et d'automne. Le Kremlin a signé cinq décrets d'augmentation des effectifs de l'armée cette année, tout en démentant toute mobilisation générale.
 
-[The War Zone](https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +127,13 @@ Le destroyer USS Pinckney, en modernisation à San Diego depuis octobre, voit se
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année
+    - Soudan : un nouveau front ouvert depuis l'Éthiopie
+    - Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base…
+    - *et 6 autres…*
 
 - [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -163,16 +170,9 @@ Le destroyer USS Pinckney, en modernisation à San Diego depuis octobre, voit se
     - Mer Rouge : les Houthis frappent un site gazier à Djeddah
     - *et 5 autres…*
 
-- [**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - Mer Noire : trois navires marchands frappés par des drones près des côtes roumaines
-    - Israël : Netanyahou mobilise la rue contre le gouvernement Eisenkot, Paris tente un dégel
-    - Serbie : Washington attribue à la Russie les explosions meurtrières dans une usine
-    - *et 6 autres…*
-
 </div>
 
-[Les 44 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 45 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

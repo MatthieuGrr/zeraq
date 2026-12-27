@@ -8,12 +8,19 @@ search:
 
 # défense
 
-177 actus sur ce thème · [tous les thèmes](../tags.md)
+184 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth](../2026/12/2026-12-27.md#liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth) <span class="carte-meta">27 déc.</span>
+- [Cuba : les États-Unis massent des ravitailleurs en Floride](../2026/12/2026-12-27.md#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride) <span class="carte-meta">27 déc.</span>
+- [Arabie saoudite : un missile houthi fait deux morts à Riyad](../2026/12/2026-12-27.md#arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad) <span class="carte-meta">27 déc.</span>
+- [Finlande : l'objet abattu était un missile russe Kh-101](../2026/12/2026-12-27.md#finlande-lobjet-abattu-etait-un-missile-russe-kh-101) <span class="carte-meta">27 déc.</span>
+- [Santé des armées : se préparer à des centaines de blessés](../2026/12/2026-12-27.md#sante-des-armees-se-preparer-a-des-centaines-de-blesses) <span class="carte-meta">27 déc.</span>
+- [Lutte anti-drones : l'AID retient six projets pour protéger le fantassin](../2026/12/2026-12-27.md#lutte-anti-drones-laid-retient-six-projets-pour-proteger-le-fantassin) <span class="carte-meta">27 déc.</span>
+- [Russie : 286 000 conscrits appelés en 2027](../2026/12/2026-12-27.md#russie-286-000-conscrits-appeles-en-2027) <span class="carte-meta">27 déc.</span>
 - [Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année](../2026/12/2026-12-26.md#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee) <span class="carte-meta">26 déc.</span>
 - [Soudan : un nouveau front ouvert depuis l'Éthiopie](../2026/12/2026-12-26.md#soudan-un-nouveau-front-ouvert-depuis-lethiopie) <span class="carte-meta">26 déc.</span>
 - [Tchad : lourdes pertes face à Boko Haram dans le lac Tchad](../2026/12/2026-12-26.md#tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad) <span class="carte-meta">26 déc.</span>

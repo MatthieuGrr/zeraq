@@ -8,12 +8,14 @@ search:
 
 # Russie-Ukraine
 
-80 actus sur ce thème · [tous les thèmes](../tags.md)
+82 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Finlande : l'objet abattu était un missile russe Kh-101](../2026/12/2026-12-27.md#finlande-lobjet-abattu-etait-un-missile-russe-kh-101) <span class="carte-meta">27 déc.</span>
+- [Russie : 286 000 conscrits appelés en 2027](../2026/12/2026-12-27.md#russie-286-000-conscrits-appeles-en-2027) <span class="carte-meta">27 déc.</span>
 - [Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année](../2026/12/2026-12-26.md#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee) <span class="carte-meta">26 déc.</span>
 - [Finlande : l'engin abattu était « très probablement » un missile russe Kh-101](../2026/12/2026-12-26.md#finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101) <span class="carte-meta">26 déc.</span>
 - [Ukraine : une trêve de Noël globalement respectée](../2026/12/2026-12-25.md#ukraine-une-treve-de-noel-globalement-respectee) <span class="carte-meta">25 déc.</span>

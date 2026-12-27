@@ -8,12 +8,13 @@ search:
 
 # marine
 
-152 actus sur ce thème · [tous les thèmes](../tags.md)
+153 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Frégates de l'US Navy : un chantier turc se met sur les rangs](../2026/12/2026-12-27.md#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs) <span class="carte-meta">27 déc.</span>
 - [Japon : budget de défense record et sous-marins lanceurs de missiles](../2026/12/2026-12-26.md#japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles) <span class="carte-meta">26 déc.</span>
 - [L'UE finance corvettes et drones de surface européens](../2026/12/2026-12-26.md#lue-finance-corvettes-et-drones-de-surface-europeens) <span class="carte-meta">26 déc.</span>
 - [US Navy : premier Arleigh Burke Flight IIA équipé du radar SPY-6](../2026/12/2026-12-26.md#us-navy-premier-arleigh-burke-flight-iia-equipe-du-radar-spy-6) <span class="carte-meta">26 déc.</span>
