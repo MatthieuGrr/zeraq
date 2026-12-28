@@ -8,12 +8,18 @@ search:
 
 # défense
 
-184 actus sur ce thème · [tous les thèmes](../tags.md)
+190 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : Washington divisé sur une éventuelle option militaire](../2026/12/2026-12-28.md#cuba-washington-divise-sur-une-eventuelle-option-militaire) <span class="carte-meta">28 déc.</span>
+- [Liban : le Hezbollah promet de poursuivre le combat](../2026/12/2026-12-28.md#liban-le-hezbollah-promet-de-poursuivre-le-combat) <span class="carte-meta">28 déc.</span>
+- [Tchad : au moins 56 soldats tués face à Boko Haram](../2026/12/2026-12-28.md#tchad-au-moins-56-soldats-tues-face-a-boko-haram) <span class="carte-meta">28 déc.</span>
+- [Guerre hybride : treize actions hostiles contre l'Europe en une semaine](../2026/12/2026-12-28.md#guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine) <span class="carte-meta">28 déc.</span>
+- [Santé des armées : VitalsIQ, un dossier numérique franco-néerlandais pour les blessés](../2026/12/2026-12-28.md#sante-des-armees-vitalsiq-un-dossier-numerique-franco-neerlandais-pour-les-blesses) <span class="carte-meta">28 déc.</span>
+- [Archives : Londres a envisagé le Rafale Marine en 2006](../2026/12/2026-12-28.md#archives-londres-a-envisage-le-rafale-marine-en-2006) <span class="carte-meta">28 déc.</span>
 - [Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth](../2026/12/2026-12-27.md#liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth) <span class="carte-meta">27 déc.</span>
 - [Cuba : les États-Unis massent des ravitailleurs en Floride](../2026/12/2026-12-27.md#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride) <span class="carte-meta">27 déc.</span>
 - [Arabie saoudite : un missile houthi fait deux morts à Riyad](../2026/12/2026-12-27.md#arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad) <span class="carte-meta">27 déc.</span>

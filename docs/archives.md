@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-45 veilles et 417 actus, de la plus récente à la plus ancienne.
+46 veilles et 427 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">10 actus</span>  
+Serbie : le candidat du mouvement étudiant élu président · Cuba : Washington divisé sur une éventuelle option militaire · L'UE cesse d'importer du GNL russe au 1er janvier · Liban : le Hezbollah promet de poursuivre le combat · Sahara occidental : la fin de la Minurso inquiète · Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun · Tchad : au moins 56 soldats tués face à Boko Haram · Guerre hybride : treize actions hostiles contre l'Europe en une… · Santé des armées : VitalsIQ, un dossier numérique franco-néerlandais… · Archives : Londres a envisagé le Rafale Marine en 2006
 
 [**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">9 actus</span>  
 Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth · Cuba : les États-Unis massent des ravitailleurs en Floride · Serbie : une présidentielle pour achever l'après-Vucic · Arabie saoudite : un missile houthi fait deux morts à Riyad · Finlande : l'objet abattu était un missile russe Kh-101 · Santé des armées : se préparer à des centaines de blessés · Lutte anti-drones : l'AID retient six projets pour protéger le… · Frégates de l'US Navy : un chantier turc se met sur les rangs · Russie : 286 000 conscrits appelés en 2027

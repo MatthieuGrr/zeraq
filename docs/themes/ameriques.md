@@ -8,12 +8,13 @@ search:
 
 # Amériques
 
-73 actus sur ce thème · [tous les thèmes](../tags.md)
+74 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : Washington divisé sur une éventuelle option militaire](../2026/12/2026-12-28.md#cuba-washington-divise-sur-une-eventuelle-option-militaire) <span class="carte-meta">28 déc.</span>
 - [Cuba : les États-Unis massent des ravitailleurs en Floride](../2026/12/2026-12-27.md#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride) <span class="carte-meta">27 déc.</span>
 - [Frégates de l'US Navy : un chantier turc se met sur les rangs](../2026/12/2026-12-27.md#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs) <span class="carte-meta">27 déc.</span>
 - [Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine](../2026/12/2026-12-26.md#koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine) <span class="carte-meta">26 déc.</span>

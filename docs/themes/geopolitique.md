@@ -8,12 +8,13 @@ search:
 
 # géopolitique
 
-3 actus sur ce thème · [tous les thèmes](../tags.md)
+4 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Serbie : le candidat du mouvement étudiant élu président](../2026/12/2026-12-28.md#serbie-le-candidat-du-mouvement-etudiant-elu-president) <span class="carte-meta">28 déc.</span>
 - [ONU : toujours pas de successeur à António Guterres](../2026/12/2026-12-17.md#onu-toujours-pas-de-successeur-a-antonio-guterres) <span class="carte-meta">17 déc.</span>
 
 ## Novembre 2026

@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-63 actus sur ce thème · [tous les thèmes](../tags.md)
+65 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Sahara occidental : la fin de la Minurso inquiète](../2026/12/2026-12-28.md#sahara-occidental-la-fin-de-la-minurso-inquiete) <span class="carte-meta">28 déc.</span>
+- [Tchad : au moins 56 soldats tués face à Boko Haram](../2026/12/2026-12-28.md#tchad-au-moins-56-soldats-tues-face-a-boko-haram) <span class="carte-meta">28 déc.</span>
 - [Soudan : un nouveau front ouvert depuis l'Éthiopie](../2026/12/2026-12-26.md#soudan-un-nouveau-front-ouvert-depuis-lethiopie) <span class="carte-meta">26 déc.</span>
 - [Tchad : lourdes pertes face à Boko Haram dans le lac Tchad](../2026/12/2026-12-26.md#tchad-lourdes-pertes-face-a-boko-haram-dans-le-lac-tchad) <span class="carte-meta">26 déc.</span>
 - [L'Algérie fait du Niger sa porte d'entrée au Sahel](../2026/12/2026-12-26.md#lalgerie-fait-du-niger-sa-porte-dentree-au-sahel) <span class="carte-meta">26 déc.</span>

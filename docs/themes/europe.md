@@ -8,12 +8,13 @@ search:
 
 # Europe
 
-65 actus sur ce thème · [tous les thèmes](../tags.md)
+66 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [L'UE cesse d'importer du GNL russe au 1er janvier](../2026/12/2026-12-28.md#lue-cesse-dimporter-du-gnl-russe-au-1er-janvier) <span class="carte-meta">28 déc.</span>
 - [Serbie : une présidentielle pour achever l'après-Vucic](../2026/12/2026-12-27.md#serbie-une-presidentielle-pour-achever-lapres-vucic) <span class="carte-meta">27 déc.</span>
 - [L'UE finance corvettes et drones de surface européens](../2026/12/2026-12-26.md#lue-finance-corvettes-et-drones-de-surface-europeens) <span class="carte-meta">26 déc.</span>
 - [Estonie : retour à l'aviation de combat avec six chasseurs légers](../2026/12/2026-12-25.md#estonie-retour-a-laviation-de-combat-avec-six-chasseurs-legers) <span class="carte-meta">25 déc.</span>

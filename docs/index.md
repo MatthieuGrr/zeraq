@@ -15,111 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-27.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-28.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 27 décembre 2026](2026/12/2026-12-27.md) { .jour }
+## [Lundi 28 décembre 2026](2026/12/2026-12-28.md) { .jour }
 
-**9 actus** · 4 min de lecture
+**10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth { #liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth data-fav="2026/12/2026-12-27/#liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth" }
+### Serbie : le candidat du mouvement étudiant élu président { #serbie-le-candidat-du-mouvement-etudiant-elu-president data-fav="2026/12/2026-12-28/#serbie-le-candidat-du-mouvement-etudiant-elu-president" }
 
-L'armée israélienne a frappé samedi 26 décembre un appartement à Dohat al-Hoss, juste au sud de Beyrouth, visant Bilal Abou Issa, chef d'état-major du Hezbollah. Le mouvement a confirmé sa mort dans la nuit : âgé de 55 ans, entré dans ses rangs au milieu des années 1980, il en dirigeait la branche militaire depuis 2025. C'est la frappe israélienne la plus proche de la capitale libanaise depuis l'arrivée au pouvoir de Gadi Eisenkot le 10 décembre, alors que le Hezbollah a repris ses blocages autour de l'aéroport de Beyrouth.
+Radomir Saicic, professeur de chimie novice en politique et candidat porté par le mouvement étudiant, a remporté la présidentielle serbe avec 84,75 % des voix, selon des résultats quasi définitifs de la Commission électorale. La participation est restée faible, autour de 33 %. Ce scrutin sans suspense était présenté comme un premier test électoral pour le mouvement étudiant né de la contestation du pouvoir en place.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cuba : les États-Unis massent des ravitailleurs en Floride { #cuba-les-etats-unis-massent-des-ravitailleurs-en-floride data-fav="2026/12/2026-12-27/#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride" }
+### Cuba : Washington divisé sur une éventuelle option militaire { #cuba-washington-divise-sur-une-eventuelle-option-militaire data-fav="2026/12/2026-12-28/#cuba-washington-divise-sur-une-eventuelle-option-militaire" }
 
-Près de 20 avions ravitailleurs KC-135 et KC-46A venus de tout le pays ont rejoint en 24 heures la base de MacDill (Tampa) et l'aéroport Cecil (Jacksonville), d'après les données de suivi des vols. Un navire américain, l'USS Hershel « Woody » Williams, a aussi été observé le 24 décembre au large des côtes cubaines. Ces mouvements alimentent les spéculations sur une opération militaire, après que Donald Trump a annoncé « quelque chose de très spectaculaire » à Cuba.
+Des élus américains, dont le sénateur démocrate Cory Booker, s'opposent publiquement à une offensive contre Cuba, alors que Donald Trump entretient le doute et que les États-Unis ont repositionné une vingtaine d'avions ravitailleurs en Floride. Selon le Wall Street Journal, cité par Le Grand Continent, la Maison-Blanche étudie les moyens d'accroître la pression sur l'île, y compris par la force. Le secrétaire d'État Marco Rubio, pourtant artisan des sanctions et du blocus pétrolier, a exprimé de fortes réserves sur un recours à la force sans objectif défini ni stratégie de sortie.
 
-[RFI](https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/27/marco-rubio-fait-savoir-quil-ne-veut-pas-dune-guerre-a-cuba/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Serbie : une présidentielle pour achever l'après-Vucic { #serbie-une-presidentielle-pour-achever-lapres-vucic data-fav="2026/12/2026-12-27/#serbie-une-presidentielle-pour-achever-lapres-vucic" }
+### L'UE cesse d'importer du GNL russe au 1er janvier { #lue-cesse-dimporter-du-gnl-russe-au-1er-janvier data-fav="2026/12/2026-12-28/#lue-cesse-dimporter-du-gnl-russe-au-1er-janvier" }
 
-Les Serbes votent ce dimanche 27 décembre, après la démission d'Aleksandar Vucic juste avant les législatives du 25 octobre, remportées largement par la Liste étudiante, mouvement anticorruption né des manifestations de masse. Son candidat, le professeur Radomir Saisic, est crédité de 76 % des voix face au socialiste Ivica Dacic et à l'homme d'affaires Bogoljub Karic ; le SNS de Vucic ne présente personne. La participation sera le principal enjeu de ce scrutin, avant la formation d'un nouveau gouvernement attendue en janvier.
+À partir du 1er janvier 2027, l'Union européenne n'importera plus de gaz naturel liquéfié russe. Les cargaisons devraient être redirigées vers l'Asie, sur un marché déjà perturbé par la guerre au Moyen-Orient. TotalEnergies, qui détient 20 % du projet Yamal LNG, compte écouler sa part vers des pays tiers.
 
-[RFI](https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag }
+[Le Monde](https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Arabie saoudite : un missile houthi fait deux morts à Riyad { #arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad data-fav="2026/12/2026-12-27/#arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad" }
+### Liban : le Hezbollah promet de poursuivre le combat { #liban-le-hezbollah-promet-de-poursuivre-le-combat data-fav="2026/12/2026-12-28/#liban-le-hezbollah-promet-de-poursuivre-le-combat" }
 
-Deux femmes ont été tuées et 24 personnes blessées samedi à Riyad par la chute de débris après l'interception d'un missile de croisière tiré par les Houthis. C'est la première attaque meurtrière sur la capitale depuis la frappe contre son aéroport en octobre (14 morts). Depuis la reprise des hostilités au Yémen cet été, Riyad bombarde les Houthis, qui ripostent contre des infrastructures énergétiques, des aéroports et des tours du royaume.
+Après la mort de son chef militaire Bilal Abou Issa, tué samedi 26 décembre par une frappe israélienne au sud de Beyrouth, le Hezbollah a juré de continuer la lutte. Dimanche soir, après les funérailles, des partisans du mouvement pro-iranien ont de nouveau bloqué d'importants axes de la capitale libanaise. Israël a parallèlement bombardé l'est du Liban.
 
-[RFI](https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Finlande : l'objet abattu était un missile russe Kh-101 { #finlande-lobjet-abattu-etait-un-missile-russe-kh-101 data-fav="2026/12/2026-12-27/#finlande-lobjet-abattu-etait-un-missile-russe-kh-101" }
+### Sahara occidental : la fin de la Minurso inquiète { #sahara-occidental-la-fin-de-la-minurso-inquiete data-fav="2026/12/2026-12-28/#sahara-occidental-la-fin-de-la-minurso-inquiete" }
 
-L'« objet » abattu le 23 décembre par un F/A-18 Hornet finlandais avec un AIM-120 AMRAAM près de Pihtipudas était « très probablement » un missile de croisière Kh-101, armé, et non un drone. Venu du lac Ladoga, il a franchi la frontière à Parikkala en ligne droite, en direction du dépôt de munitions d'Haapajärvi. Le président Alexander Stubb exclut un acte délibéré visant la Finlande, ce qui explique en partie pourquoi Helsinki n'a pas invoqué l'article 5 de l'OTAN.
+Depuis le 31 octobre, la ligne de démarcation entre le Maroc et le Front Polisario n'est plus surveillée par la Minurso, la mission de l'ONU présente depuis 35 ans, dont le retrait doit s'achever d'ici au 31 janvier. Des affrontements de faible intensité se poursuivent ; le Polisario a décrété une mobilisation générale et le Maroc aurait renforcé son dispositif sécuritaire.
 
-[Zone Militaire](https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/26/pourquoi-la-finlande-na-t-elle-pas-invoque-larticle-5-apres-lintrusion-dun-missile-russe/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261228-sahara-occidental-%C3%A0-la%C3%A2youne-la-fin-du-mandat-de-la-minurso-suscite-des-inqui%C3%A9tudes){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261227-sahara-occidental-quelles-cons%C3%A9quences-%C3%A9conomiques-apr%C3%A8s-le-retrait-de-la-mission-onusienne){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Santé des armées : se préparer à des centaines de blessés { #sante-des-armees-se-preparer-a-des-centaines-de-blesses data-fav="2026/12/2026-12-27/#sante-des-armees-se-preparer-a-des-centaines-de-blesses" }
+### Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun { #taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun data-fav="2026/12/2026-12-28/#taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun" }
 
-Le Service de santé des armées revoit sa doctrine pour la haute intensité : « raisonner en centaines de blessés, et non plus en petits groupes de cinq ou dix », selon son directeur, le médecin général des armées Jacques Margery. Sur un champ de bataille rendu « transparent » par les drones, les structures médicales devront aussi se protéger et se déplacer vite. Un appel d'offres lancé le 24 décembre vise 200 modules MEDEVAC « Unikit » permettant de transformer des bus ou des trains civils en moyens d'évacuation.
+Le chantier CSBC a annoncé que le Hai Kun (SS-711), premier sous-marin de conception nationale taïwanaise, a terminé ses essais en plongée à faible profondeur et réalisé le 24 décembre son premier essai en plongée profonde. Prévue fin novembre 2025, sa livraison accuse plus d'un an de retard, avec une pénalité d'environ 6 000 dollars par jour. La marine taïwanaise ne dispose que de quatre sous-marins anciens, dont deux Hai Lung d'origine néerlandaise acquis dans les années 1980.
 
-[Zone Militaire](https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Lutte anti-drones : l'AID retient six projets pour protéger le fantassin { #lutte-anti-drones-laid-retient-six-projets-pour-proteger-le-fantassin data-fav="2026/12/2026-12-27/#lutte-anti-drones-laid-retient-six-projets-pour-proteger-le-fantassin" }
+### Tchad : au moins 56 soldats tués face à Boko Haram { #tchad-au-moins-56-soldats-tues-face-a-boko-haram data-fav="2026/12/2026-12-28/#tchad-au-moins-56-soldats-tues-face-a-boko-haram" }
 
-L'appel à projets EPERVIER de l'Agence de l'innovation de défense, lancé en octobre 2025 pour détecter ou neutraliser à moins de 1 km les drones FPV (y compris filoguidés par fibre optique), a reçu environ 80 propositions. Six seront expérimentées au premier semestre 2027 : un réseau de radars millimétriques issus de l'automobile pour la détection, et cinq solutions de neutralisation, dont un drone intercepteur lancé depuis l'arme du fantassin et un dispositif à filaments lestés bloquant les hélices. L'armée de Terre a déjà reçu 400 fusils Benelli antidrones en septembre.
+Les combats du 24 décembre contre Boko Haram dans la province du Lac ont fait au moins 56 morts et 145 blessés parmi les forces tchadiennes, l'un des plus lourds bilans depuis l'attaque de Bohoma en 2020. L'armée revendique 200 jihadistes tués et le président Mahamat Idriss Déby a promis de poursuivre l'opération, mais des questions demeurent sur le déroulé des combats.
 
-[Zone Militaire](https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261228-tchad-comment-expliquer-les-lourdes-pertes-de-l-arm%C3%A9e-lors-de-l-attaque-de-boko-haram){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Frégates de l'US Navy : un chantier turc se met sur les rangs { #fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs data-fav="2026/12/2026-12-27/#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs" }
+### Guerre hybride : treize actions hostiles contre l'Europe en une semaine { #guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine data-fav="2026/12/2026-12-28/#guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine" }
 
-Le chantier turc DESAN (Tuzla, groupe Kaptanoğlu) et l'américain East Coast Repair & Fabrication ont signé un protocole d'accord pour viser un futur contrat de frégates de l'US Navy. Les deux premiers navires seraient construits en Turquie, avant un transfert de la production vers un chantier américain dans lequel DESAN investirait. Ni le modèle de frégate ni le montant n'ont été précisés : la démarche illustre la recherche par Washington de capacités de construction navale à l'étranger.
+Du 19 au 25 décembre, l'Observatoire de la guerre politique du Grand Continent a recensé 13 actions hostiles visant l'Europe, dont huit attribuées ou suspectées russes : six incidents aériens, quatre sabotages, deux ingérences et une frappe de drones contre des navires. Quatre visaient des sites liés à la défense ou à l'aide à l'Ukraine, comme le missile Kh-101 abattu en Finlande à environ 40 km du dépôt de munitions de Haapajärvi. En parallèle, les pays frontaliers de la Russie et de la Biélorussie doublent leurs clôtures de fossés antichars et d'obstacles.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/27/la-russie-vise-lindustrie-de-defense-europeenne-et-laide-militaire-a-lukraine/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Russie : 286 000 conscrits appelés en 2027 { #russie-286-000-conscrits-appeles-en-2027 data-fav="2026/12/2026-12-27/#russie-286-000-conscrits-appeles-en-2027" }
+### Santé des armées : VitalsIQ, un dossier numérique franco-néerlandais pour les blessés { #sante-des-armees-vitalsiq-un-dossier-numerique-franco-neerlandais-pour-les-blesses data-fav="2026/12/2026-12-28/#sante-des-armees-vitalsiq-un-dossier-numerique-franco-neerlandais-pour-les-blesses" }
 
-Vladimir Poutine a signé un décret fixant à 286 000 le nombre d'appelés au service militaire en 2027, le deuxième plus haut niveau depuis 2022 après les 295 000 de 2025. Les hommes de 18 à 30 ans peuvent désormais être convoqués toute l'année, et non plus seulement lors des deux campagnes de printemps et d'automne. Le Kremlin a signé cinq décrets d'augmentation des effectifs de l'armée cette année, tout en démentant toute mobilisation générale.
+La France et les Pays-Bas ont signé un accord de coopération sur VitalsIQ, une application développée par Offroad Apps pour remplacer les fiches médicales papier des combattants blessés. Le Service de santé des armées anticipe qu'en haute intensité, l'évacuation rapide ne sera plus garantie : il faudra soigner plus longtemps près du front, d'où l'importance de suivre précisément l'état de chaque blessé.
 
-[RFI](https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Archives : Londres a envisagé le Rafale Marine en 2006 { #archives-londres-a-envisage-le-rafale-marine-en-2006 data-fav="2026/12/2026-12-28/#archives-londres-a-envisage-le-rafale-marine-en-2006" }
+
+Des archives britanniques publiées le 17 décembre montrent que le Royaume-Uni a étudié l'achat de Rafale M à l'époque de la coopération franco-britannique sur les porte-avions (programme CVF et projet français PA2, mémorandum du 6 mars 2006). Paris finançait alors une version CATOBAR, avec catapultes et brins d'arrêt, tandis que la Royal Navy affichait une préférence pour le tremplin, finalement retenue avec le F-35B.
+
+[Zone Militaire](https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +138,13 @@ Vladimir Poutine a signé un décret fixant à 286 000 le nombre d'appelés au s
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth
+    - Cuba : les États-Unis massent des ravitailleurs en Floride
+    - Serbie : une présidentielle pour achever l'après-Vucic
+    - *et 6 autres…*
 
 - [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -163,16 +181,9 @@ Vladimir Poutine a signé un décret fixant à 286 000 le nombre d'appelés au s
     - Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne
     - *et 6 autres…*
 
-- [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">8 actus · 4 min</span>
-
-    - Ukraine : nouvelles frappes contre le pont de Crimée
-    - Liban : le Hezbollah défie l'État, Macron auprès de la Finul
-    - Mer Rouge : les Houthis frappent un site gazier à Djeddah
-    - *et 5 autres…*
-
 </div>
 
-[Les 45 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 46 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

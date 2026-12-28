@@ -8,12 +8,14 @@ search:
 
 # marine
 
-153 actus sur ce thème · [tous les thèmes](../tags.md)
+155 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun](../2026/12/2026-12-28.md#taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun) <span class="carte-meta">28 déc.</span>
+- [Archives : Londres a envisagé le Rafale Marine en 2006](../2026/12/2026-12-28.md#archives-londres-a-envisage-le-rafale-marine-en-2006) <span class="carte-meta">28 déc.</span>
 - [Frégates de l'US Navy : un chantier turc se met sur les rangs](../2026/12/2026-12-27.md#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs) <span class="carte-meta">27 déc.</span>
 - [Japon : budget de défense record et sous-marins lanceurs de missiles](../2026/12/2026-12-26.md#japon-budget-de-defense-record-et-sous-marins-lanceurs-de-missiles) <span class="carte-meta">26 déc.</span>
 - [L'UE finance corvettes et drones de surface européens](../2026/12/2026-12-26.md#lue-finance-corvettes-et-drones-de-surface-europeens) <span class="carte-meta">26 déc.</span>

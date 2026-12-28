@@ -8,12 +8,14 @@ search:
 
 # Russie-Ukraine
 
-82 actus sur ce thème · [tous les thèmes](../tags.md)
+84 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [L'UE cesse d'importer du GNL russe au 1er janvier](../2026/12/2026-12-28.md#lue-cesse-dimporter-du-gnl-russe-au-1er-janvier) <span class="carte-meta">28 déc.</span>
+- [Guerre hybride : treize actions hostiles contre l'Europe en une semaine](../2026/12/2026-12-28.md#guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine) <span class="carte-meta">28 déc.</span>
 - [Finlande : l'objet abattu était un missile russe Kh-101](../2026/12/2026-12-27.md#finlande-lobjet-abattu-etait-un-missile-russe-kh-101) <span class="carte-meta">27 déc.</span>
 - [Russie : 286 000 conscrits appelés en 2027](../2026/12/2026-12-27.md#russie-286-000-conscrits-appeles-en-2027) <span class="carte-meta">27 déc.</span>
 - [Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année](../2026/12/2026-12-26.md#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee) <span class="carte-meta">26 déc.</span>
