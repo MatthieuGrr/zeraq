@@ -8,12 +8,15 @@ search:
 
 # Afrique
 
-65 actus sur ce thème · [tous les thèmes](../tags.md)
+68 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur »](../2026/12/2026-12-29.md#soudan-khartoum-qualifie-lethiopie-d-etat-agresseur) <span class="carte-meta">29 déc.</span>
+- [Libye : Saddam Haftar investi à la tête de l'armée de l'Est](../2026/12/2026-12-29.md#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest) <span class="carte-meta">29 déc.</span>
+- [Sahel : Alger joue les médiateurs entre le Tchad et le Niger](../2026/12/2026-12-29.md#sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger) <span class="carte-meta">29 déc.</span>
 - [Sahara occidental : la fin de la Minurso inquiète](../2026/12/2026-12-28.md#sahara-occidental-la-fin-de-la-minurso-inquiete) <span class="carte-meta">28 déc.</span>
 - [Tchad : au moins 56 soldats tués face à Boko Haram](../2026/12/2026-12-28.md#tchad-au-moins-56-soldats-tues-face-a-boko-haram) <span class="carte-meta">28 déc.</span>
 - [Soudan : un nouveau front ouvert depuis l'Éthiopie](../2026/12/2026-12-26.md#soudan-un-nouveau-front-ouvert-depuis-lethiopie) <span class="carte-meta">26 déc.</span>

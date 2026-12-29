@@ -15,122 +15,100 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-28.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Lundi 28 décembre 2026](2026/12/2026-12-28.md) { .jour }
+## [Mardi 29 décembre 2026](2026/12/2026-12-29.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**8 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Serbie : le candidat du mouvement étudiant élu président { #serbie-le-candidat-du-mouvement-etudiant-elu-president data-fav="2026/12/2026-12-28/#serbie-le-candidat-du-mouvement-etudiant-elu-president" }
+### Frappes américaines sur Cuba : Washington quasi isolé { #frappes-americaines-sur-cuba-washington-quasi-isole data-fav="2026/12/2026-12-29/#frappes-americaines-sur-cuba-washington-quasi-isole" }
 
-Radomir Saicic, professeur de chimie novice en politique et candidat porté par le mouvement étudiant, a remporté la présidentielle serbe avec 84,75 % des voix, selon des résultats quasi définitifs de la Commission électorale. La participation est restée faible, autour de 33 %. Ce scrutin sans suspense était présenté comme un premier test électoral pour le mouvement étudiant né de la contestation du pouvoir en place.
+Dans la nuit du 27 au 28 décembre, les États-Unis ont bombardé des installations militaires et navales du port de La Havane, présentées comme le cœur d'un programme cubain de drones et de missiles. Cuba devient le deuxième pays d'Amérique latine frappé par Washington cette année, après le Venezuela en janvier. Selon le recensement du Grand Continent, seuls quatre États soutiennent ouvertement l'opération (Argentine, Colombie, Albanie, Kosovo), 21 la condamnent et 40 appellent à la retenue. Paris, Berlin et Londres ont invoqué le droit international sans condamner explicitement, tandis que Moscou et Pékin ont dénoncé l'attaque.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html){ .src target="_blank" rel="noopener" } [géopolitique](themes/geopolitique.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/28/apres-les-frappes-sur-cuba-les-etats-unis-de-trump-se-retrouvent-presque-seuls-au-monde/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cuba : Washington divisé sur une éventuelle option militaire { #cuba-washington-divise-sur-une-eventuelle-option-militaire data-fav="2026/12/2026-12-28/#cuba-washington-divise-sur-une-eventuelle-option-militaire" }
+### Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur » { #soudan-khartoum-qualifie-lethiopie-d-etat-agresseur data-fav="2026/12/2026-12-29/#soudan-khartoum-qualifie-lethiopie-d-etat-agresseur" }
 
-Des élus américains, dont le sénateur démocrate Cory Booker, s'opposent publiquement à une offensive contre Cuba, alors que Donald Trump entretient le doute et que les États-Unis ont repositionné une vingtaine d'avions ravitailleurs en Floride. Selon le Wall Street Journal, cité par Le Grand Continent, la Maison-Blanche étudie les moyens d'accroître la pression sur l'île, y compris par la force. Le secrétaire d'État Marco Rubio, pourtant artisan des sanctions et du blocus pétrolier, a exprimé de fortes réserves sur un recours à la force sans objectif défini ni stratégie de sortie.
+Des combats ont éclaté le 25 décembre dans l'État de Gedaref, à la frontière éthiopienne, provoquant la fuite de milliers de civils. Le gouvernement soudanais accuse Addis-Abeba d'avoir laissé les Forces de soutien rapide (FSR) s'entraîner sur son sol et lancer l'offensive depuis son territoire, et a rappelé son ambassadeur. Le secrétaire général de l'ONU a réclamé l'arrêt immédiat des attaques transfrontalières et mis en garde contre une régionalisation de la guerre, qui dure depuis avril 2023.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/27/marco-rubio-fait-savoir-quil-ne-veut-pas-dune-guerre-a-cuba/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261229-soudan-khartoum-qualifie-l-%C3%A9thiopie-d-%C3%A9tat-agresseur-des-milliers-de-d%C3%A9plac%C3%A9s-dans-l-%C3%A9tat-de-gedaref){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'UE cesse d'importer du GNL russe au 1er janvier { #lue-cesse-dimporter-du-gnl-russe-au-1er-janvier data-fav="2026/12/2026-12-28/#lue-cesse-dimporter-du-gnl-russe-au-1er-janvier" }
+### Libye : Saddam Haftar investi à la tête de l'armée de l'Est { #libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest data-fav="2026/12/2026-12-29/#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest" }
 
-À partir du 1er janvier 2027, l'Union européenne n'importera plus de gaz naturel liquéfié russe. Les cargaisons devraient être redirigées vers l'Asie, sur un marché déjà perturbé par la guerre au Moyen-Orient. TotalEnergies, qui détient 20 % du projet Yamal LNG, compte écouler sa part vers des pays tiers.
+Saddam Haftar, fils du maréchal Khalifa Haftar, a prêté serment le 28 décembre devant le Parlement comme commandant en chef de l'Armée nationale libyenne (ANL). Il s'est engagé à soutenir le plan américain de réunification de l'exécutif, qui prévoit de le placer à la tête du Conseil présidentiel tout en maintenant le Premier ministre Abdelhamid Dbeibah. Washington cherche ainsi à réunir les camps de l'Est et de l'Ouest, face à l'influence russe et européenne dans le pays.
 
-[Le Monde](https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261228-l-investiture-de-saddam-haftar-au-commandement-de-l-anl-annonce-une-nouvelle-p%C3%A9riode-en-libye){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Liban : le Hezbollah promet de poursuivre le combat { #liban-le-hezbollah-promet-de-poursuivre-le-combat data-fav="2026/12/2026-12-28/#liban-le-hezbollah-promet-de-poursuivre-le-combat" }
+### Sahel : Alger joue les médiateurs entre le Tchad et le Niger { #sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger data-fav="2026/12/2026-12-29/#sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger" }
 
-Après la mort de son chef militaire Bilal Abou Issa, tué samedi 26 décembre par une frappe israélienne au sud de Beyrouth, le Hezbollah a juré de continuer la lutte. Dimanche soir, après les funérailles, des partisans du mouvement pro-iranien ont de nouveau bloqué d'importants axes de la capitale libanaise. Israël a parallèlement bombardé l'est du Liban.
+Après l'attaque de Boko Haram dans la province du lac qui a tué 56 soldats tchadiens, N'Djamena avait affirmé que les jihadistes venaient du Niger. L'Algérie a réuni jusqu'au 27 décembre les chefs de la diplomatie des deux pays, en présence du président Tebboune, pour apaiser la tension, également nourrie par l'expulsion de la communauté arabe Mahamid par Niamey. Alger cherche à peser davantage dans la sécurité régionale.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Sahara occidental : la fin de la Minurso inquiète { #sahara-occidental-la-fin-de-la-minurso-inquiete data-fav="2026/12/2026-12-28/#sahara-occidental-la-fin-de-la-minurso-inquiete" }
+### Cuba : 32 bombes larguées par des F-35A sur le port de La Havane { #cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane data-fav="2026/12/2026-12-29/#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane" }
 
-Depuis le 31 octobre, la ligne de démarcation entre le Maroc et le Front Polisario n'est plus surveillée par la Minurso, la mission de l'ONU présente depuis 35 ans, dont le retrait doit s'achever d'ici au 31 janvier. Des affrontements de faible intensité se poursuivent ; le Polisario a décrété une mobilisation générale et le Maroc aurait renforcé son dispositif sécuritaire.
+Selon le Pentagone, le raid conduit par le commandement Sud (SOUTHCOM) visait un site de production et d'essai de drones aériens et navals ; 32 bombes ont été larguées par des F-35A, probablement partis de Floride. L'opération avait été précédée du déploiement de 22 ravitailleurs KC-46A et KC-135 en Floride. Le général Dan Caine a cité aussi la défense de la base de Guantanamo et la préparation d'une éventuelle évacuation de l'ambassade. Donald Trump n'exclut pas de nouvelles frappes, tandis que La Havane a expulsé les diplomates américains et dément toute menace.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261228-sahara-occidental-%C3%A0-la%C3%A2youne-la-fin-du-mandat-de-la-minurso-suscite-des-inqui%C3%A9tudes){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261227-sahara-occidental-quelles-cons%C3%A9quences-%C3%A9conomiques-apr%C3%A8s-le-retrait-de-la-mission-onusienne){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun { #taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun data-fav="2026/12/2026-12-28/#taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun" }
+### Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow { #royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow data-fav="2026/12/2026-12-29/#royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow" }
 
-Le chantier CSBC a annoncé que le Hai Kun (SS-711), premier sous-marin de conception nationale taïwanaise, a terminé ses essais en plongée à faible profondeur et réalisé le 24 décembre son premier essai en plongée profonde. Prévue fin novembre 2025, sa livraison accuse plus d'un an de retard, avec une pénalité d'environ 6 000 dollars par jour. La marine taïwanaise ne dispose que de quatre sous-marins anciens, dont deux Hai Lung d'origine néerlandaise acquis dans les années 1980.
+Le 26 décembre, un compartiment de la HMS Glasgow, tête de série des huit frégates anti-sous-marines Type 26, a été inondé au chantier BAE Systems de Scotstoun ; les pompiers ont pompé environ 1,80 m d'eau. Une enquête du ministère de la Défense et de BAE est ouverte ; la cause reste inconnue. La frégate, déjà visée par un sabotage de câbles en 2023, doit faire ses essais à la mer en 2027 pour une livraison en 2028, un calendrier crucial alors que les dernières Type 23 vieillissent.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/28/une-enquete-a-ete-ouverte-apres-un-nouvel-incident-survenu-a-bord-de-la-fregate-britannique-hms-glasgow/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Tchad : au moins 56 soldats tués face à Boko Haram { #tchad-au-moins-56-soldats-tues-face-a-boko-haram data-fav="2026/12/2026-12-28/#tchad-au-moins-56-soldats-tues-face-a-boko-haram" }
+### Philippines : la marine s'exerce au mouillage de mines { #philippines-la-marine-sexerce-au-mouillage-de-mines data-fav="2026/12/2026-12-29/#philippines-la-marine-sexerce-au-mouillage-de-mines" }
 
-Les combats du 24 décembre contre Boko Haram dans la province du Lac ont fait au moins 56 morts et 145 blessés parmi les forces tchadiennes, l'un des plus lourds bilans depuis l'attaque de Bohoma en 2020. L'armée revendique 200 jihadistes tués et le président Mahamat Idriss Déby a promis de poursuivre l'opération, mais des questions demeurent sur le déroulé des combats.
+Du 1er au 4 décembre, le groupe de guerre des mines de la marine philippine a mouillé des mines factices depuis le BRP Waray au large de Subic Bay, lors de l'exercice PAGBUBUKLOD (1 000 personnels). C'est une première pour Manille, seule marine de la première chaîne d'îles sans capacité de minage, alors que le Japon et Taïwan en font un pilier du déni d'accès face à la Chine. Les mines compléteraient les missiles côtiers BrahMos dans la stratégie de défense archipélagique.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261228-tchad-comment-expliquer-les-lourdes-pertes-de-l-arm%C3%A9e-lors-de-l-attaque-de-boko-haram){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Guerre hybride : treize actions hostiles contre l'Europe en une semaine { #guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine data-fav="2026/12/2026-12-28/#guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine" }
+### Le Bangladesh choisit le J-10CE chinois { #le-bangladesh-choisit-le-j-10ce-chinois data-fav="2026/12/2026-12-29/#le-bangladesh-choisit-le-j-10ce-chinois" }
 
-Du 19 au 25 décembre, l'Observatoire de la guerre politique du Grand Continent a recensé 13 actions hostiles visant l'Europe, dont huit attribuées ou suspectées russes : six incidents aériens, quatre sabotages, deux ingérences et une frappe de drones contre des navires. Quatre visaient des sites liés à la défense ou à l'aide à l'Ukraine, comme le missile Kh-101 abattu en Finlande à environ 40 km du dépôt de munitions de Haapajärvi. En parallèle, les pays frontaliers de la Russie et de la Biélorussie doublent leurs clôtures de fossés antichars et d'obstacles.
+Dacca a signé le 24 décembre un accord intergouvernemental avec Pékin pour 20 chasseurs Chengdu J-10CE, pour environ 2,3 milliards de dollars incluant armement, maintenance et formation, avec des livraisons dès 2027. L'Eurofighter de Leonardo, qui avait obtenu une lettre d'intention en 2025, est écarté ; le Rafale, un temps favori, ne l'était plus depuis la crise politique de 2024. Le Bangladesh devient le troisième client export de l'appareil après le Pakistan et l'Ouzbékistan.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/27/la-russie-vise-lindustrie-de-defense-europeenne-et-laide-militaire-a-lukraine/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Santé des armées : VitalsIQ, un dossier numérique franco-néerlandais pour les blessés { #sante-des-armees-vitalsiq-un-dossier-numerique-franco-neerlandais-pour-les-blesses data-fav="2026/12/2026-12-28/#sante-des-armees-vitalsiq-un-dossier-numerique-franco-neerlandais-pour-les-blesses" }
-
-La France et les Pays-Bas ont signé un accord de coopération sur VitalsIQ, une application développée par Offroad Apps pour remplacer les fiches médicales papier des combattants blessés. Le Service de santé des armées anticipe qu'en haute intensité, l'évacuation rapide ne sera plus garantie : il faudra soigner plus longtemps près du front, d'où l'importance de suivre précisément l'état de chaque blessé.
-
-[Zone Militaire](https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Archives : Londres a envisagé le Rafale Marine en 2006 { #archives-londres-a-envisage-le-rafale-marine-en-2006 data-fav="2026/12/2026-12-28/#archives-londres-a-envisage-le-rafale-marine-en-2006" }
-
-Des archives britanniques publiées le 17 décembre montrent que le Royaume-Uni a étudié l'achat de Rafale M à l'époque de la coopération franco-britannique sur les porte-avions (programme CVF et projet français PA2, mémorandum du 6 mars 2006). Paris finançait alors une version CATOBAR, avec catapultes et brins d'arrêt, tandis que la Royal Navy affichait une préférence pour le tremplin, finalement retenue avec le F-35B.
-
-[Zone Militaire](https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +116,13 @@ Des archives britanniques publiées le 17 décembre montrent que le Royaume-Uni 
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Serbie : le candidat du mouvement étudiant élu président
+    - Cuba : Washington divisé sur une éventuelle option militaire
+    - L'UE cesse d'importer du GNL russe au 1er janvier
+    - *et 7 autres…*
 
 - [**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">9 actus · 4 min</span>
 
@@ -174,16 +159,9 @@ Des archives britanniques publiées le 17 décembre montrent que le Royaume-Uni 
     - Le pont de Crimée de nouveau frappé, cinquième attaque en un mois
     - *et 7 autres…*
 
-- [**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - Liban : Macron plaide pour une « nouvelle mission multinationale » après la Finul
-    - ONU : Catherine Pollard proposée pour l'intérim d'Antonio Guterres
-    - Libye : Saddam Haftar prend la tête de l'Armée nationale libyenne
-    - *et 6 autres…*
-
 </div>
 
-[Les 46 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 47 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

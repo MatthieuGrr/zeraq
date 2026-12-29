@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-46 veilles et 427 actus, de la plus récente à la plus ancienne.
+47 veilles et 435 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 29 décembre 2026**](2026/12/2026-12-29.md) <span class="carte-meta">8 actus</span>  
+Frappes américaines sur Cuba : Washington quasi isolé · Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur » · Libye : Saddam Haftar investi à la tête de l'armée de l'Est · Sahel : Alger joue les médiateurs entre le Tchad et le Niger · Cuba : 32 bombes larguées par des F-35A sur le port de La Havane · Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow · Philippines : la marine s'exerce au mouillage de mines · Le Bangladesh choisit le J-10CE chinois
 
 [**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">10 actus</span>  
 Serbie : le candidat du mouvement étudiant élu président · Cuba : Washington divisé sur une éventuelle option militaire · L'UE cesse d'importer du GNL russe au 1er janvier · Liban : le Hezbollah promet de poursuivre le combat · Sahara occidental : la fin de la Minurso inquiète · Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun · Tchad : au moins 56 soldats tués face à Boko Haram · Guerre hybride : treize actions hostiles contre l'Europe en une… · Santé des armées : VitalsIQ, un dossier numérique franco-néerlandais… · Archives : Londres a envisagé le Rafale Marine en 2006

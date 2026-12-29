@@ -8,12 +8,13 @@ search:
 
 # Amériques
 
-74 actus sur ce thème · [tous les thèmes](../tags.md)
+75 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Frappes américaines sur Cuba : Washington quasi isolé](../2026/12/2026-12-29.md#frappes-americaines-sur-cuba-washington-quasi-isole) <span class="carte-meta">29 déc.</span>
 - [Cuba : Washington divisé sur une éventuelle option militaire](../2026/12/2026-12-28.md#cuba-washington-divise-sur-une-eventuelle-option-militaire) <span class="carte-meta">28 déc.</span>
 - [Cuba : les États-Unis massent des ravitailleurs en Floride](../2026/12/2026-12-27.md#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride) <span class="carte-meta">27 déc.</span>
 - [Frégates de l'US Navy : un chantier turc se met sur les rangs](../2026/12/2026-12-27.md#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs) <span class="carte-meta">27 déc.</span>

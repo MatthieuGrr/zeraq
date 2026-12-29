@@ -8,12 +8,15 @@ search:
 
 # marine
 
-155 actus sur ce thème · [tous les thèmes](../tags.md)
+158 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : 32 bombes larguées par des F-35A sur le port de La Havane](../2026/12/2026-12-29.md#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane) <span class="carte-meta">29 déc.</span>
+- [Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow](../2026/12/2026-12-29.md#royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow) <span class="carte-meta">29 déc.</span>
+- [Philippines : la marine s'exerce au mouillage de mines](../2026/12/2026-12-29.md#philippines-la-marine-sexerce-au-mouillage-de-mines) <span class="carte-meta">29 déc.</span>
 - [Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun](../2026/12/2026-12-28.md#taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun) <span class="carte-meta">28 déc.</span>
 - [Archives : Londres a envisagé le Rafale Marine en 2006](../2026/12/2026-12-28.md#archives-londres-a-envisage-le-rafale-marine-en-2006) <span class="carte-meta">28 déc.</span>
 - [Frégates de l'US Navy : un chantier turc se met sur les rangs](../2026/12/2026-12-27.md#fregates-de-lus-navy-un-chantier-turc-se-met-sur-les-rangs) <span class="carte-meta">27 déc.</span>

@@ -8,12 +8,16 @@ search:
 
 # défense
 
-190 actus sur ce thème · [tous les thèmes](../tags.md)
+194 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Frappes américaines sur Cuba : Washington quasi isolé](../2026/12/2026-12-29.md#frappes-americaines-sur-cuba-washington-quasi-isole) <span class="carte-meta">29 déc.</span>
+- [Libye : Saddam Haftar investi à la tête de l'armée de l'Est](../2026/12/2026-12-29.md#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest) <span class="carte-meta">29 déc.</span>
+- [Cuba : 32 bombes larguées par des F-35A sur le port de La Havane](../2026/12/2026-12-29.md#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane) <span class="carte-meta">29 déc.</span>
+- [Le Bangladesh choisit le J-10CE chinois](../2026/12/2026-12-29.md#le-bangladesh-choisit-le-j-10ce-chinois) <span class="carte-meta">29 déc.</span>
 - [Cuba : Washington divisé sur une éventuelle option militaire](../2026/12/2026-12-28.md#cuba-washington-divise-sur-une-eventuelle-option-militaire) <span class="carte-meta">28 déc.</span>
 - [Liban : le Hezbollah promet de poursuivre le combat](../2026/12/2026-12-28.md#liban-le-hezbollah-promet-de-poursuivre-le-combat) <span class="carte-meta">28 déc.</span>
 - [Tchad : au moins 56 soldats tués face à Boko Haram](../2026/12/2026-12-28.md#tchad-au-moins-56-soldats-tues-face-a-boko-haram) <span class="carte-meta">28 déc.</span>
