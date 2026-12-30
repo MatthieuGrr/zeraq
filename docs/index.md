@@ -15,100 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 29 décembre 2026](2026/12/2026-12-29.md) { .jour }
+## [Mercredi 30 décembre 2026](2026/12/2026-12-30.md) { .jour }
 
-**8 actus** · 3 min de lecture
+**10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Frappes américaines sur Cuba : Washington quasi isolé { #frappes-americaines-sur-cuba-washington-quasi-isole data-fav="2026/12/2026-12-29/#frappes-americaines-sur-cuba-washington-quasi-isole" }
+### Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane { #cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane data-fav="2026/12/2026-12-30/#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane" }
 
-Dans la nuit du 27 au 28 décembre, les États-Unis ont bombardé des installations militaires et navales du port de La Havane, présentées comme le cœur d'un programme cubain de drones et de missiles. Cuba devient le deuxième pays d'Amérique latine frappé par Washington cette année, après le Venezuela en janvier. Selon le recensement du Grand Continent, seuls quatre États soutiennent ouvertement l'opération (Argentine, Colombie, Albanie, Kosovo), 21 la condamnent et 40 appellent à la retenue. Paris, Berlin et Londres ont invoqué le droit international sans condamner explicitement, tandis que Moscou et Pékin ont dénoncé l'attaque.
+Réuni en urgence mardi 29 décembre à la demande de La Havane, par l'intermédiaire de la Chine et de la Russie, le Conseil de sécurité de l'ONU a entendu les États-Unis justifier leurs frappes du 28 décembre contre l'île ; Le Monde y voit un « remake » peu crédible de la crise des missiles de 1962. Dans la nuit, Donald Trump a jugé « extrêmement bonnes » les discussions que son secrétaire d'État Marco Rubio mène en permanence avec des responsables cubains, à qui il a exposé les « conditions » américaines.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/28/apres-les-frappes-sur-cuba-les-etats-unis-de-trump-se-retrouvent-presque-seuls-au-monde/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur » { #soudan-khartoum-qualifie-lethiopie-d-etat-agresseur data-fav="2026/12/2026-12-29/#soudan-khartoum-qualifie-lethiopie-d-etat-agresseur" }
+### Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux { #frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux data-fav="2026/12/2026-12-30/#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux" }
 
-Des combats ont éclaté le 25 décembre dans l'État de Gedaref, à la frontière éthiopienne, provoquant la fuite de milliers de civils. Le gouvernement soudanais accuse Addis-Abeba d'avoir laissé les Forces de soutien rapide (FSR) s'entraîner sur son sol et lancer l'offensive depuis son territoire, et a rappelé son ambassadeur. Le secrétaire général de l'ONU a réclamé l'arrêt immédiat des attaques transfrontalières et mis en garde contre une régionalisation de la guerre, qui dure depuis avril 2023.
+Le Grand Continent a recensé les réactions de 104 États : seuls trois (Argentine, Colombie, Albanie) soutiennent les frappes, 28 les condamnent ou les jugent contraires au droit international (dont la France) et 61 appellent à la retenue. Le Canada et l'Australie, qui avaient soutenu la guerre contre l'Iran en février, demandent cette fois la retenue. Aux États-Unis, un sondage YouGov donne 52 % d'opposants et 26 % de soutiens ; même chez les républicains, 46 % ne soutiennent pas l'opération.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261229-soudan-khartoum-qualifie-l-%C3%A9thiopie-d-%C3%A9tat-agresseur-des-milliers-de-d%C3%A9plac%C3%A9s-dans-l-%C3%A9tat-de-gedaref){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/29/cuba-cartographie-exclusive-des-reactions-internationales-aux-frappes-de-trump/){ .src target="_blank" rel="noopener" } [Le Grand Continent (2)](https://legrandcontinent.eu/fr/2026/12/29/une-majorite-damericains-soppose-aux-frappes-de-trump-contre-cuba/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Libye : Saddam Haftar investi à la tête de l'armée de l'Est { #libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest data-fav="2026/12/2026-12-29/#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest" }
+### Soudan : la Ligue arabe condamne l'« agression éthiopienne » { #soudan-la-ligue-arabe-condamne-l-agression-ethiopienne data-fav="2026/12/2026-12-30/#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne" }
 
-Saddam Haftar, fils du maréchal Khalifa Haftar, a prêté serment le 28 décembre devant le Parlement comme commandant en chef de l'Armée nationale libyenne (ANL). Il s'est engagé à soutenir le plan américain de réunification de l'exécutif, qui prévoit de le placer à la tête du Conseil présidentiel tout en maintenant le Premier ministre Abdelhamid Dbeibah. Washington cherche ainsi à réunir les camps de l'Est et de l'Ouest, face à l'influence russe et européenne dans le pays.
+Réunie en session extraordinaire le 29 décembre sous présidence tunisienne, la Ligue arabe a condamné à l'unanimité l'« agression éthiopienne » contre le Soudan : Khartoum accuse les paramilitaires des Forces de soutien rapide (FSR) d'avoir lancé le 25 décembre une offensive dans l'est du pays depuis le territoire éthiopien. Signe du soutien régional à l'armée soudanaise, le chef de la diplomatie libyenne (gouvernement de Tripoli) s'est rendu à Khartoum, une première depuis le début de la guerre en avril 2023.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261228-l-investiture-de-saddam-haftar-au-commandement-de-l-anl-annonce-une-nouvelle-p%C3%A9riode-en-libye){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261230-soudan-le-chef-de-la-diplomatie-libyenne-en-visite-%C3%A0-khartoum-une-premi%C3%A8re-depuis-2023){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Sahel : Alger joue les médiateurs entre le Tchad et le Niger { #sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger data-fav="2026/12/2026-12-29/#sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger" }
+### Congo-Brazzaville : deux figures de l'opposition graciées { #congo-brazzaville-deux-figures-de-lopposition-graciees data-fav="2026/12/2026-12-30/#congo-brazzaville-deux-figures-de-lopposition-graciees" }
 
-Après l'attaque de Boko Haram dans la province du lac qui a tué 56 soldats tchadiens, N'Djamena avait affirmé que les jihadistes venaient du Niger. L'Algérie a réuni jusqu'au 27 décembre les chefs de la diplomatie des deux pays, en présence du président Tebboune, pour apaiser la tension, également nourrie par l'expulsion de la communauté arabe Mahamid par Niamey. Alger cherche à peser davantage dans la sécurité régionale.
+Le général Jean-Marie Michel Mokoko, ancien chef d'état-major, et l'ex-ministre André Okombi Salissa ont été libérés après une grâce du président Denis Sassou-Nguesso. Tous deux candidats à la présidentielle de 2016, ils avaient été condamnés en 2018 et 2019 à vingt ans de prison et étaient détenus depuis 2016-2017.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cuba : 32 bombes larguées par des F-35A sur le port de La Havane { #cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane data-fav="2026/12/2026-12-29/#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane" }
+### Cameroun : douze soldats tués par l'Iswap { #cameroun-douze-soldats-tues-par-liswap data-fav="2026/12/2026-12-30/#cameroun-douze-soldats-tues-par-liswap" }
 
-Selon le Pentagone, le raid conduit par le commandement Sud (SOUTHCOM) visait un site de production et d'essai de drones aériens et navals ; 32 bombes ont été larguées par des F-35A, probablement partis de Floride. L'opération avait été précédée du déploiement de 22 ravitailleurs KC-46A et KC-135 en Floride. Le général Dan Caine a cité aussi la défense de la base de Guantanamo et la préparation d'une éventuelle évacuation de l'ambassade. Donald Trump n'exclut pas de nouvelles frappes, tandis que La Havane a expulsé les diplomates américains et dément toute menace.
+Douze militaires camerounais de la force mixte du bassin du lac Tchad (Nigeria, Tchad, Cameroun) ont été tués samedi dans une attaque attribuée à l'État islamique en Afrique de l'Ouest (Iswap), a annoncé le 29 décembre le ministère de la Défense. L'attaque survient quelques jours après les lourdes pertes de l'armée tchadienne face à Boko Haram.
 
-[Zone Militaire](https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane/){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow { #royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow data-fav="2026/12/2026-12-29/#royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow" }
+### Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ? { #canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd data-fav="2026/12/2026-12-30/#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd" }
 
-Le 26 décembre, un compartiment de la HMS Glasgow, tête de série des huit frégates anti-sous-marines Type 26, a été inondé au chantier BAE Systems de Scotstoun ; les pompiers ont pompé environ 1,80 m d'eau. Une enquête du ministère de la Défense et de BAE est ouverte ; la cause reste inconnue. La frégate, déjà visée par un sabotage de câbles en 2023, doit faire ses essais à la mer en 2027 pour une livraison en 2028, un calendrier crucial alors que les dernières Type 23 vieillissent.
+Dérivés de la frégate britannique Type 26 (7 800 t, 151 m), les quinze destroyers canadiens doivent emporter le système AEGIS et son radar SPY-7, 24 cellules MK41 et un canon de 127 mm. Alors que la construction du premier, le NCSM Fraser, a commencé, le commandant de la Marine royale canadienne a reconnu que la conception pourrait évoluer, la coque étant jugée trop juste pour l'ensemble des équipements. Le contrat des trois premières unités (22,2 milliards de dollars canadiens) vise une mise en service entre 2032 et 2036.
 
-[Zone Militaire](https://www.opex360.com/2026/12/28/une-enquete-a-ete-ouverte-apres-un-nouvel-incident-survenu-a-bord-de-la-fregate-britannique-hms-glasgow/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Philippines : la marine s'exerce au mouillage de mines { #philippines-la-marine-sexerce-au-mouillage-de-mines data-fav="2026/12/2026-12-29/#philippines-la-marine-sexerce-au-mouillage-de-mines" }
+### La Havane : le chantier naval visé par 32 bombes guidées { #la-havane-le-chantier-naval-vise-par-32-bombes-guidees data-fav="2026/12/2026-12-30/#la-havane-le-chantier-naval-vise-par-32-bombes-guidees" }
 
-Du 1er au 4 décembre, le groupe de guerre des mines de la marine philippine a mouillé des mines factices depuis le BRP Waray au large de Subic Bay, lors de l'exercice PAGBUBUKLOD (1 000 personnels). C'est une première pour Manille, seule marine de la première chaîne d'îles sans capacité de minage, alors que le Japon et Taïwan en font un pilier du déni d'accès face à la Chine. Les mines compléteraient les missiles côtiers BrahMos dans la stratégie de défense archipélagique.
+Des images satellites montrent les dégâts sur la Granma Military Industrial Company, dans le quartier de Casablanca face à la vieille Havane, frappée par des F-35 avec 32 bombes planantes GBU-39 Small Diameter Bomb tirées jusqu'à environ 80 km. Ce site assure l'entretien de la marine cubaine ; Washington affirme qu'il servait à produire des drones d'attaque. Plusieurs bâtiments sont détruits, mais les effets restent très localisés.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le Bangladesh choisit le J-10CE chinois { #le-bangladesh-choisit-le-j-10ce-chinois data-fav="2026/12/2026-12-29/#le-bangladesh-choisit-le-j-10ce-chinois" }
+### Japon : budget de défense record de 82 milliards de dollars { #japon-budget-de-defense-record-de-82-milliards-de-dollars data-fav="2026/12/2026-12-30/#japon-budget-de-defense-record-de-82-milliards-de-dollars" }
 
-Dacca a signé le 24 décembre un accord intergouvernemental avec Pékin pour 20 chasseurs Chengdu J-10CE, pour environ 2,3 milliards de dollars incluant armement, maintenance et formation, avec des livraisons dès 2027. L'Eurofighter de Leonardo, qui avait obtenu une lettre d'intention en 2025, est écarté ; le Rafale, un temps favori, ne l'était plus depuis la crise politique de 2024. Le Bangladesh devient le troisième client export de l'appareil après le Pakistan et l'Ouzbékistan.
+Le gouvernement japonais a approuvé un budget de défense de 13 390 milliards de yens (82,2 milliards de dollars) pour l'exercice 2027, première année d'un plan quinquennal de 66 300 milliards de yens. Les priorités : drones, missiles à distance de sécurité de production nationale, défense aérienne et antimissile intégrée, aide à la décision par l'IA. Le vote du Parlement est une formalité vu la majorité de la coalition au pouvoir.
 
-[Zone Militaire](https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [défense](themes/defense.md){ .tag }
+[USNI News](https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Groenland : le Danemark crée une unité de « Rangers » { #groenland-le-danemark-cree-une-unite-de-rangers data-fav="2026/12/2026-12-30/#groenland-le-danemark-cree-une-unite-de-rangers" }
+
+Sur le modèle des Rangers canadiens, Copenhague lance un projet pilote d'unité de réservistes locaux (pêcheurs, éleveurs, trappeurs) basée à Tasiilaq, dans l'est du Groenland, avec le groenlandais pour langue de travail. Elle sera chargée de surveiller et signaler les activités inhabituelles, de recueillir du renseignement et d'appuyer le sauvetage, renforçant la présence danoise dans un Arctique disputé.
+
+[Zone Militaire](https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Danemark : deux embarcations rapides pour ses forces spéciales navales { #danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales data-fav="2026/12/2026-12-30/#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales" }
+
+Le chantier américain ReconCraft livrera au Danemark deux Combatant Craft Medium (38,9 millions de dollars, plus une en option) dans le cadre des ventes militaires à l'étranger (FMS). Ces bateaux rapides, en service dans les forces spéciales de l'US Navy depuis 2015, servent à infiltrer et exfiltrer des commandos en mer et en zone côtière ; livraison prévue d'ici décembre 2030.
+
+[Naval News](https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -116,6 +138,13 @@ Dacca a signé le 24 décembre un accord intergouvernemental avec Pékin pour 20
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 29 décembre 2026**](2026/12/2026-12-29.md) <span class="carte-meta">8 actus · 3 min</span>
+
+    - Frappes américaines sur Cuba : Washington quasi isolé
+    - Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur »
+    - Libye : Saddam Haftar investi à la tête de l'armée de l'Est
+    - *et 5 autres…*
 
 - [**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -152,16 +181,9 @@ Dacca a signé le 24 décembre un accord intergouvernemental avec Pékin pour 20
     - Sahel : l'AES rejette les offres de coopération européennes
     - *et 7 autres…*
 
-- [**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Pyongyang menace de cibler le Japon après sa nouvelle stratégie de sécurité
-    - Première rencontre Eisenkot-Trump : « pas de plan immédiat » contre l'Iran
-    - Le pont de Crimée de nouveau frappé, cinquième attaque en un mois
-    - *et 7 autres…*
-
 </div>
 
-[Les 47 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 48 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

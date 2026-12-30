@@ -8,12 +8,17 @@ search:
 
 # Amériques
 
-75 actus sur ce thème · [tous les thèmes](../tags.md)
+80 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane](../2026/12/2026-12-30.md#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane) <span class="carte-meta">30 déc.</span>
+- [Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux](../2026/12/2026-12-30.md#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux) <span class="carte-meta">30 déc.</span>
+- [Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ?](../2026/12/2026-12-30.md#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd) <span class="carte-meta">30 déc.</span>
+- [Groenland : le Danemark crée une unité de « Rangers »](../2026/12/2026-12-30.md#groenland-le-danemark-cree-une-unite-de-rangers) <span class="carte-meta">30 déc.</span>
+- [Danemark : deux embarcations rapides pour ses forces spéciales navales](../2026/12/2026-12-30.md#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales) <span class="carte-meta">30 déc.</span>
 - [Frappes américaines sur Cuba : Washington quasi isolé](../2026/12/2026-12-29.md#frappes-americaines-sur-cuba-washington-quasi-isole) <span class="carte-meta">29 déc.</span>
 - [Cuba : Washington divisé sur une éventuelle option militaire](../2026/12/2026-12-28.md#cuba-washington-divise-sur-une-eventuelle-option-militaire) <span class="carte-meta">28 déc.</span>
 - [Cuba : les États-Unis massent des ravitailleurs en Floride](../2026/12/2026-12-27.md#cuba-les-etats-unis-massent-des-ravitailleurs-en-floride) <span class="carte-meta">27 déc.</span>

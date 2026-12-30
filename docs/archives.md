@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-47 veilles et 435 actus, de la plus récente à la plus ancienne.
+48 veilles et 445 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 30 décembre 2026**](2026/12/2026-12-30.md) <span class="carte-meta">10 actus</span>  
+Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane · Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux · Soudan : la Ligue arabe condamne l'« agression éthiopienne » · Congo-Brazzaville : deux figures de l'opposition graciées · Cameroun : douze soldats tués par l'Iswap · Canada : le futur destroyer de la classe Fleuves et rivières trop… · La Havane : le chantier naval visé par 32 bombes guidées · Japon : budget de défense record de 82 milliards de dollars · Groenland : le Danemark crée une unité de « Rangers » · Danemark : deux embarcations rapides pour ses forces spéciales navales
 
 [**Mardi 29 décembre 2026**](2026/12/2026-12-29.md) <span class="carte-meta">8 actus</span>  
 Frappes américaines sur Cuba : Washington quasi isolé · Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur » · Libye : Saddam Haftar investi à la tête de l'armée de l'Est · Sahel : Alger joue les médiateurs entre le Tchad et le Niger · Cuba : 32 bombes larguées par des F-35A sur le port de La Havane · Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow · Philippines : la marine s'exerce au mouillage de mines · Le Bangladesh choisit le J-10CE chinois

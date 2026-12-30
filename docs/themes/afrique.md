@@ -8,12 +8,15 @@ search:
 
 # Afrique
 
-68 actus sur ce thème · [tous les thèmes](../tags.md)
+71 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : la Ligue arabe condamne l'« agression éthiopienne »](../2026/12/2026-12-30.md#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne) <span class="carte-meta">30 déc.</span>
+- [Congo-Brazzaville : deux figures de l'opposition graciées](../2026/12/2026-12-30.md#congo-brazzaville-deux-figures-de-lopposition-graciees) <span class="carte-meta">30 déc.</span>
+- [Cameroun : douze soldats tués par l'Iswap](../2026/12/2026-12-30.md#cameroun-douze-soldats-tues-par-liswap) <span class="carte-meta">30 déc.</span>
 - [Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur »](../2026/12/2026-12-29.md#soudan-khartoum-qualifie-lethiopie-d-etat-agresseur) <span class="carte-meta">29 déc.</span>
 - [Libye : Saddam Haftar investi à la tête de l'armée de l'Est](../2026/12/2026-12-29.md#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest) <span class="carte-meta">29 déc.</span>
 - [Sahel : Alger joue les médiateurs entre le Tchad et le Niger](../2026/12/2026-12-29.md#sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger) <span class="carte-meta">29 déc.</span>

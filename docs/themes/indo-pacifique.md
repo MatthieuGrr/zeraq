@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-48 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Japon : budget de défense record de 82 milliards de dollars](../2026/12/2026-12-30.md#japon-budget-de-defense-record-de-82-milliards-de-dollars) <span class="carte-meta">30 déc.</span>
 - [Philippines : la marine s'exerce au mouillage de mines](../2026/12/2026-12-29.md#philippines-la-marine-sexerce-au-mouillage-de-mines) <span class="carte-meta">29 déc.</span>
 - [Le Bangladesh choisit le J-10CE chinois](../2026/12/2026-12-29.md#le-bangladesh-choisit-le-j-10ce-chinois) <span class="carte-meta">29 déc.</span>
 - [Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun](../2026/12/2026-12-28.md#taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun) <span class="carte-meta">28 déc.</span>

@@ -8,12 +8,18 @@ search:
 
 # défense
 
-194 actus sur ce thème · [tous les thèmes](../tags.md)
+200 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane](../2026/12/2026-12-30.md#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane) <span class="carte-meta">30 déc.</span>
+- [Soudan : la Ligue arabe condamne l'« agression éthiopienne »](../2026/12/2026-12-30.md#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne) <span class="carte-meta">30 déc.</span>
+- [Cameroun : douze soldats tués par l'Iswap](../2026/12/2026-12-30.md#cameroun-douze-soldats-tues-par-liswap) <span class="carte-meta">30 déc.</span>
+- [La Havane : le chantier naval visé par 32 bombes guidées](../2026/12/2026-12-30.md#la-havane-le-chantier-naval-vise-par-32-bombes-guidees) <span class="carte-meta">30 déc.</span>
+- [Japon : budget de défense record de 82 milliards de dollars](../2026/12/2026-12-30.md#japon-budget-de-defense-record-de-82-milliards-de-dollars) <span class="carte-meta">30 déc.</span>
+- [Groenland : le Danemark crée une unité de « Rangers »](../2026/12/2026-12-30.md#groenland-le-danemark-cree-une-unite-de-rangers) <span class="carte-meta">30 déc.</span>
 - [Frappes américaines sur Cuba : Washington quasi isolé](../2026/12/2026-12-29.md#frappes-americaines-sur-cuba-washington-quasi-isole) <span class="carte-meta">29 déc.</span>
 - [Libye : Saddam Haftar investi à la tête de l'armée de l'Est](../2026/12/2026-12-29.md#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest) <span class="carte-meta">29 déc.</span>
 - [Cuba : 32 bombes larguées par des F-35A sur le port de La Havane](../2026/12/2026-12-29.md#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane) <span class="carte-meta">29 déc.</span>

@@ -8,12 +8,15 @@ search:
 
 # marine
 
-158 actus sur ce thème · [tous les thèmes](../tags.md)
+161 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ?](../2026/12/2026-12-30.md#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd) <span class="carte-meta">30 déc.</span>
+- [La Havane : le chantier naval visé par 32 bombes guidées](../2026/12/2026-12-30.md#la-havane-le-chantier-naval-vise-par-32-bombes-guidees) <span class="carte-meta">30 déc.</span>
+- [Danemark : deux embarcations rapides pour ses forces spéciales navales](../2026/12/2026-12-30.md#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales) <span class="carte-meta">30 déc.</span>
 - [Cuba : 32 bombes larguées par des F-35A sur le port de La Havane](../2026/12/2026-12-29.md#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane) <span class="carte-meta">29 déc.</span>
 - [Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow](../2026/12/2026-12-29.md#royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow) <span class="carte-meta">29 déc.</span>
 - [Philippines : la marine s'exerce au mouillage de mines](../2026/12/2026-12-29.md#philippines-la-marine-sexerce-au-mouillage-de-mines) <span class="carte-meta">29 déc.</span>
