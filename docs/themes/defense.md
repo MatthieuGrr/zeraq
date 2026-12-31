@@ -8,12 +8,17 @@ search:
 
 # défense
 
-200 actus sur ce thème · [tous les thèmes](../tags.md)
+205 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : la deuxième trêve de fin d'année est entrée en vigueur](../2026/12/2026-12-31.md#ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur) <span class="carte-meta">31 déc.</span>
+- [L'Italie suspend ses livraisons d'armes à l'Ukraine](../2026/12/2026-12-31.md#litalie-suspend-ses-livraisons-darmes-a-lukraine) <span class="carte-meta">31 déc.</span>
+- [Soudan : l'armée détaille l'offensive des FSR sur Qadarif, venue d'Éthiopie](../2026/12/2026-12-31.md#soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie) <span class="carte-meta">31 déc.</span>
+- [Le chef d'état-major de l'armée de l'Air plaide pour intercepter les missiles russes au-dessus de l'Ukraine](../2026/12/2026-12-31.md#le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine) <span class="carte-meta">31 déc.</span>
+- [La Turquie annonce le départ de ses S-400 russes, condition de son retour vers le F-35](../2026/12/2026-12-31.md#la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35) <span class="carte-meta">31 déc.</span>
 - [Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane](../2026/12/2026-12-30.md#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane) <span class="carte-meta">30 déc.</span>
 - [Soudan : la Ligue arabe condamne l'« agression éthiopienne »](../2026/12/2026-12-30.md#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne) <span class="carte-meta">30 déc.</span>
 - [Cameroun : douze soldats tués par l'Iswap](../2026/12/2026-12-30.md#cameroun-douze-soldats-tues-par-liswap) <span class="carte-meta">30 déc.</span>

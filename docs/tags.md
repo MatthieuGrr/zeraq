@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[marine <small>161</small>](#marine){ .tag } [défense <small>200</small>](#defense){ .tag } [dissuasion <small>12</small>](#dissuasion){ .tag } [industrie <small>26</small>](#industrie){ .tag } [Europe <small>67</small>](#europe){ .tag } [Russie-Ukraine <small>84</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>68</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>49</small>](#indo-pacifique){ .tag } [Afrique <small>71</small>](#afrique){ .tag } [Amériques <small>80</small>](#ameriques){ .tag } [cyber <small>3</small>](#cyber){ .tag } [géopolitique <small>4</small>](#geopolitique){ .tag }
+[marine <small>164</small>](#marine){ .tag } [défense <small>205</small>](#defense){ .tag } [dissuasion <small>12</small>](#dissuasion){ .tag } [industrie <small>26</small>](#industrie){ .tag } [Europe <small>67</small>](#europe){ .tag } [Russie-Ukraine <small>88</small>](#russie-ukraine){ .tag } [Moyen-Orient <small>69</small>](#moyen-orient){ .tag } [Indo-Pacifique <small>50</small>](#indo-pacifique){ .tag } [Afrique <small>73</small>](#afrique){ .tag } [Amériques <small>82</small>](#ameriques){ .tag } [cyber <small>3</small>](#cyber){ .tag } [géopolitique <small>4</small>](#geopolitique){ .tag }
 { .veille-tags }
 
 ## marine { #marine }
 
+- [Pentagone : la marine chinoise étudie un chasseur embarqué de 6e génération](2026/12/2026-12-31.md#pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation) <span class="carte-meta">31 déc.</span>
+- [Cuba : une base flottante de l'US Navy prépositionnée pour une éventuelle évacuation](2026/12/2026-12-31.md#cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation) <span class="carte-meta">31 déc.</span>
+- [L'US Navy veut une torpille planante larguée à distance de sécurité](2026/12/2026-12-31.md#lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite) <span class="carte-meta">31 déc.</span>
 - [Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ?](2026/12/2026-12-30.md#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd) <span class="carte-meta">30 déc.</span>
 - [La Havane : le chantier naval visé par 32 bombes guidées](2026/12/2026-12-30.md#la-havane-le-chantier-naval-vise-par-32-bombes-guidees) <span class="carte-meta">30 déc.</span>
 - [Danemark : deux embarcations rapides pour ses forces spéciales navales](2026/12/2026-12-30.md#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales) <span class="carte-meta">30 déc.</span>
-- [Cuba : 32 bombes larguées par des F-35A sur le port de La Havane](2026/12/2026-12-29.md#cuba-32-bombes-larguees-par-des-f-35a-sur-le-port-de-la-havane) <span class="carte-meta">29 déc.</span>
-- [Royaume-Uni : voie d'eau à bord de la frégate HMS Glasgow](2026/12/2026-12-29.md#royaume-uni-voie-deau-a-bord-de-la-fregate-hms-glasgow) <span class="carte-meta">29 déc.</span>
-- [Philippines : la marine s'exerce au mouillage de mines](2026/12/2026-12-29.md#philippines-la-marine-sexerce-au-mouillage-de-mines) <span class="carte-meta">29 déc.</span>
 
-[Les 161 actus « marine » →](themes/marine.md){ .lien-suite }
+[Les 164 actus « marine » →](themes/marine.md){ .lien-suite }
 
 ## défense { #defense }
 
+- [Ukraine : la deuxième trêve de fin d'année est entrée en vigueur](2026/12/2026-12-31.md#ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur) <span class="carte-meta">31 déc.</span>
+- [L'Italie suspend ses livraisons d'armes à l'Ukraine](2026/12/2026-12-31.md#litalie-suspend-ses-livraisons-darmes-a-lukraine) <span class="carte-meta">31 déc.</span>
+- [Soudan : l'armée détaille l'offensive des FSR sur Qadarif, venue d'Éthiopie](2026/12/2026-12-31.md#soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie) <span class="carte-meta">31 déc.</span>
+- [Le chef d'état-major de l'armée de l'Air plaide pour intercepter les missiles russes au-dessus de l'Ukraine](2026/12/2026-12-31.md#le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine) <span class="carte-meta">31 déc.</span>
+- [La Turquie annonce le départ de ses S-400 russes, condition de son retour vers le F-35](2026/12/2026-12-31.md#la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35) <span class="carte-meta">31 déc.</span>
 - [Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane](2026/12/2026-12-30.md#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane) <span class="carte-meta">30 déc.</span>
-- [Soudan : la Ligue arabe condamne l'« agression éthiopienne »](2026/12/2026-12-30.md#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne) <span class="carte-meta">30 déc.</span>
-- [Cameroun : douze soldats tués par l'Iswap](2026/12/2026-12-30.md#cameroun-douze-soldats-tues-par-liswap) <span class="carte-meta">30 déc.</span>
-- [La Havane : le chantier naval visé par 32 bombes guidées](2026/12/2026-12-30.md#la-havane-le-chantier-naval-vise-par-32-bombes-guidees) <span class="carte-meta">30 déc.</span>
-- [Japon : budget de défense record de 82 milliards de dollars](2026/12/2026-12-30.md#japon-budget-de-defense-record-de-82-milliards-de-dollars) <span class="carte-meta">30 déc.</span>
-- [Groenland : le Danemark crée une unité de « Rangers »](2026/12/2026-12-30.md#groenland-le-danemark-cree-une-unite-de-rangers) <span class="carte-meta">30 déc.</span>
 
-[Les 200 actus « défense » →](themes/defense.md){ .lien-suite }
+[Les 205 actus « défense » →](themes/defense.md){ .lien-suite }
 
 ## dissuasion { #dissuasion }
 
@@ -71,58 +71,58 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## Russie-Ukraine { #russie-ukraine }
 
+- [Ukraine : la deuxième trêve de fin d'année est entrée en vigueur](2026/12/2026-12-31.md#ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur) <span class="carte-meta">31 déc.</span>
+- [L'Italie suspend ses livraisons d'armes à l'Ukraine](2026/12/2026-12-31.md#litalie-suspend-ses-livraisons-darmes-a-lukraine) <span class="carte-meta">31 déc.</span>
+- [Le chef d'état-major de l'armée de l'Air plaide pour intercepter les missiles russes au-dessus de l'Ukraine](2026/12/2026-12-31.md#le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine) <span class="carte-meta">31 déc.</span>
+- [La Turquie annonce le départ de ses S-400 russes, condition de son retour vers le F-35](2026/12/2026-12-31.md#la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35) <span class="carte-meta">31 déc.</span>
 - [L'UE cesse d'importer du GNL russe au 1er janvier](2026/12/2026-12-28.md#lue-cesse-dimporter-du-gnl-russe-au-1er-janvier) <span class="carte-meta">28 déc.</span>
 - [Guerre hybride : treize actions hostiles contre l'Europe en une semaine](2026/12/2026-12-28.md#guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine) <span class="carte-meta">28 déc.</span>
-- [Finlande : l'objet abattu était un missile russe Kh-101](2026/12/2026-12-27.md#finlande-lobjet-abattu-etait-un-missile-russe-kh-101) <span class="carte-meta">27 déc.</span>
-- [Russie : 286 000 conscrits appelés en 2027](2026/12/2026-12-27.md#russie-286-000-conscrits-appeles-en-2027) <span class="carte-meta">27 déc.</span>
-- [Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année](2026/12/2026-12-26.md#ukraine-la-russie-reprend-ses-frappes-apres-la-premiere-treve-de-fin-dannee) <span class="carte-meta">26 déc.</span>
-- [Finlande : l'engin abattu était « très probablement » un missile russe Kh-101](2026/12/2026-12-26.md#finlande-lengin-abattu-etait-tres-probablement-un-missile-russe-kh-101) <span class="carte-meta">26 déc.</span>
 
-[Les 84 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
+[Les 88 actus « Russie-Ukraine » →](themes/russie-ukraine.md){ .lien-suite }
 
 ## Moyen-Orient { #moyen-orient }
 
+- [Gaza : le « cessez-le-feu » reste meurtrier malgré le changement de gouvernement israélien](2026/12/2026-12-31.md#gaza-le-cessez-le-feu-reste-meurtrier-malgre-le-changement-de-gouvernement-israelien) <span class="carte-meta">31 déc.</span>
 - [Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux](2026/12/2026-12-30.md#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux) <span class="carte-meta">30 déc.</span>
 - [Liban : le Hezbollah promet de poursuivre le combat](2026/12/2026-12-28.md#liban-le-hezbollah-promet-de-poursuivre-le-combat) <span class="carte-meta">28 déc.</span>
 - [Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth](2026/12/2026-12-27.md#liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth) <span class="carte-meta">27 déc.</span>
 - [Arabie saoudite : un missile houthi fait deux morts à Riyad](2026/12/2026-12-27.md#arabie-saoudite-un-missile-houthi-fait-deux-morts-a-riyad) <span class="carte-meta">27 déc.</span>
 - [Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine](2026/12/2026-12-26.md#koweit-une-milice-irakienne-pro-iranienne-revendique-une-attaque-contre-une-base-americaine) <span class="carte-meta">26 déc.</span>
-- [Yémen : les Houthis resserrent l'étau sur Taëz](2026/12/2026-12-25.md#yemen-les-houthis-resserrent-letau-sur-taez) <span class="carte-meta">25 déc.</span>
 
-[Les 68 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
+[Les 69 actus « Moyen-Orient » →](themes/moyen-orient.md){ .lien-suite }
 
 ## Indo-Pacifique { #indo-pacifique }
 
+- [Pentagone : la marine chinoise étudie un chasseur embarqué de 6e génération](2026/12/2026-12-31.md#pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation) <span class="carte-meta">31 déc.</span>
 - [Japon : budget de défense record de 82 milliards de dollars](2026/12/2026-12-30.md#japon-budget-de-defense-record-de-82-milliards-de-dollars) <span class="carte-meta">30 déc.</span>
 - [Philippines : la marine s'exerce au mouillage de mines](2026/12/2026-12-29.md#philippines-la-marine-sexerce-au-mouillage-de-mines) <span class="carte-meta">29 déc.</span>
 - [Le Bangladesh choisit le J-10CE chinois](2026/12/2026-12-29.md#le-bangladesh-choisit-le-j-10ce-chinois) <span class="carte-meta">29 déc.</span>
 - [Taïwan : premier essai en plongée profonde pour le sous-marin Hai Kun](2026/12/2026-12-28.md#taiwan-premier-essai-en-plongee-profonde-pour-le-sous-marin-hai-kun) <span class="carte-meta">28 déc.</span>
 - [Japon : Raytheon veut placer le radar SPY-6 sur les navires japonais](2026/12/2026-12-25.md#japon-raytheon-veut-placer-le-radar-spy-6-sur-les-navires-japonais) <span class="carte-meta">25 déc.</span>
-- [Washington et Pékin prolongent leur trêve douanière jusqu'en juillet](2026/12/2026-12-24.md#washington-et-pekin-prolongent-leur-treve-douaniere-jusquen-juillet) <span class="carte-meta">24 déc.</span>
 
-[Les 49 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
+[Les 50 actus « Indo-Pacifique » →](themes/indo-pacifique.md){ .lien-suite }
 
 ## Afrique { #afrique }
 
+- [Soudan : l'armée détaille l'offensive des FSR sur Qadarif, venue d'Éthiopie](2026/12/2026-12-31.md#soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie) <span class="carte-meta">31 déc.</span>
+- [Niger : des dizaines de milliers d'Arabes mahamid expulsés vers le Tchad et le Nigeria](2026/12/2026-12-31.md#niger-des-dizaines-de-milliers-darabes-mahamid-expulses-vers-le-tchad-et-le-nigeria) <span class="carte-meta">31 déc.</span>
 - [Soudan : la Ligue arabe condamne l'« agression éthiopienne »](2026/12/2026-12-30.md#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne) <span class="carte-meta">30 déc.</span>
 - [Congo-Brazzaville : deux figures de l'opposition graciées](2026/12/2026-12-30.md#congo-brazzaville-deux-figures-de-lopposition-graciees) <span class="carte-meta">30 déc.</span>
 - [Cameroun : douze soldats tués par l'Iswap](2026/12/2026-12-30.md#cameroun-douze-soldats-tues-par-liswap) <span class="carte-meta">30 déc.</span>
 - [Soudan : Khartoum qualifie l'Éthiopie d'« État agresseur »](2026/12/2026-12-29.md#soudan-khartoum-qualifie-lethiopie-d-etat-agresseur) <span class="carte-meta">29 déc.</span>
-- [Libye : Saddam Haftar investi à la tête de l'armée de l'Est](2026/12/2026-12-29.md#libye-saddam-haftar-investi-a-la-tete-de-larmee-de-lest) <span class="carte-meta">29 déc.</span>
-- [Sahel : Alger joue les médiateurs entre le Tchad et le Niger](2026/12/2026-12-29.md#sahel-alger-joue-les-mediateurs-entre-le-tchad-et-le-niger) <span class="carte-meta">29 déc.</span>
 
-[Les 71 actus « Afrique » →](themes/afrique.md){ .lien-suite }
+[Les 73 actus « Afrique » →](themes/afrique.md){ .lien-suite }
 
 ## Amériques { #ameriques }
 
+- [Cuba : une base flottante de l'US Navy prépositionnée pour une éventuelle évacuation](2026/12/2026-12-31.md#cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation) <span class="carte-meta">31 déc.</span>
+- [L'US Navy veut une torpille planante larguée à distance de sécurité](2026/12/2026-12-31.md#lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite) <span class="carte-meta">31 déc.</span>
 - [Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane](2026/12/2026-12-30.md#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane) <span class="carte-meta">30 déc.</span>
 - [Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux](2026/12/2026-12-30.md#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux) <span class="carte-meta">30 déc.</span>
 - [Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ?](2026/12/2026-12-30.md#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd) <span class="carte-meta">30 déc.</span>
 - [Groenland : le Danemark crée une unité de « Rangers »](2026/12/2026-12-30.md#groenland-le-danemark-cree-une-unite-de-rangers) <span class="carte-meta">30 déc.</span>
-- [Danemark : deux embarcations rapides pour ses forces spéciales navales](2026/12/2026-12-30.md#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales) <span class="carte-meta">30 déc.</span>
-- [Frappes américaines sur Cuba : Washington quasi isolé](2026/12/2026-12-29.md#frappes-americaines-sur-cuba-washington-quasi-isole) <span class="carte-meta">29 déc.</span>
 
-[Les 80 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
+[Les 82 actus « Amériques » →](themes/ameriques.md){ .lien-suite }
 
 ## cyber { #cyber }
 

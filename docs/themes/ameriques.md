@@ -8,12 +8,14 @@ search:
 
 # Amériques
 
-80 actus sur ce thème · [tous les thèmes](../tags.md)
+82 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cuba : une base flottante de l'US Navy prépositionnée pour une éventuelle évacuation](../2026/12/2026-12-31.md#cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation) <span class="carte-meta">31 déc.</span>
+- [L'US Navy veut une torpille planante larguée à distance de sécurité](../2026/12/2026-12-31.md#lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite) <span class="carte-meta">31 déc.</span>
 - [Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane](../2026/12/2026-12-30.md#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane) <span class="carte-meta">30 déc.</span>
 - [Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux](../2026/12/2026-12-30.md#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux) <span class="carte-meta">30 déc.</span>
 - [Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ?](../2026/12/2026-12-30.md#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd) <span class="carte-meta">30 déc.</span>

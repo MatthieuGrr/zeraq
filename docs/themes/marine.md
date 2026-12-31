@@ -8,12 +8,15 @@ search:
 
 # marine
 
-161 actus sur ce thème · [tous les thèmes](../tags.md)
+164 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pentagone : la marine chinoise étudie un chasseur embarqué de 6e génération](../2026/12/2026-12-31.md#pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation) <span class="carte-meta">31 déc.</span>
+- [Cuba : une base flottante de l'US Navy prépositionnée pour une éventuelle évacuation](../2026/12/2026-12-31.md#cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation) <span class="carte-meta">31 déc.</span>
+- [L'US Navy veut une torpille planante larguée à distance de sécurité](../2026/12/2026-12-31.md#lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite) <span class="carte-meta">31 déc.</span>
 - [Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ?](../2026/12/2026-12-30.md#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd) <span class="carte-meta">30 déc.</span>
 - [La Havane : le chantier naval visé par 32 bombes guidées](../2026/12/2026-12-30.md#la-havane-le-chantier-naval-vise-par-32-bombes-guidees) <span class="carte-meta">30 déc.</span>
 - [Danemark : deux embarcations rapides pour ses forces spéciales navales](../2026/12/2026-12-30.md#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales) <span class="carte-meta">30 déc.</span>

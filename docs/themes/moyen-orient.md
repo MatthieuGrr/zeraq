@@ -8,12 +8,13 @@ search:
 
 # Moyen-Orient
 
-68 actus sur ce thème · [tous les thèmes](../tags.md)
+69 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Gaza : le « cessez-le-feu » reste meurtrier malgré le changement de gouvernement israélien](../2026/12/2026-12-31.md#gaza-le-cessez-le-feu-reste-meurtrier-malgre-le-changement-de-gouvernement-israelien) <span class="carte-meta">31 déc.</span>
 - [Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux](../2026/12/2026-12-30.md#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux) <span class="carte-meta">30 déc.</span>
 - [Liban : le Hezbollah promet de poursuivre le combat](../2026/12/2026-12-28.md#liban-le-hezbollah-promet-de-poursuivre-le-combat) <span class="carte-meta">28 déc.</span>
 - [Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth](../2026/12/2026-12-27.md#liban-israel-tue-le-chef-militaire-du-hezbollah-pres-de-beyrouth) <span class="carte-meta">27 déc.</span>

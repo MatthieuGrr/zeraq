@@ -15,122 +15,122 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-31.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mercredi 30 décembre 2026](2026/12/2026-12-30.md) { .jour }
+## [Jeudi 31 décembre 2026](2026/12/2026-12-31.md) { .jour }
 
 **10 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane { #cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane data-fav="2026/12/2026-12-30/#cuba-washington-sexplique-a-lonu-rubio-negocie-avec-la-havane" }
+### Ukraine : la deuxième trêve de fin d'année est entrée en vigueur { #ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur data-fav="2026/12/2026-12-31/#ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur" }
 
-Réuni en urgence mardi 29 décembre à la demande de La Havane, par l'intermédiaire de la Chine et de la Russie, le Conseil de sécurité de l'ONU a entendu les États-Unis justifier leurs frappes du 28 décembre contre l'île ; Le Monde y voit un « remake » peu crédible de la crise des missiles de 1962. Dans la nuit, Donald Trump a jugé « extrêmement bonnes » les discussions que son secrétaire d'État Marco Rubio mène en permanence avec des responsables cubains, à qui il a exposé les « conditions » américaines.
+Un cessez-le-feu de 48 heures, le deuxième des trois négociés sous l'égide des États-Unis pour les fêtes, est entré en vigueur mercredi 30 décembre à 22h01 (heure de Paris). Selon l'état-major ukrainien, il couvre tout le territoire et la mer Noire. Lors de la première trêve (23-25 décembre), Moscou avait suspendu ses frappes à longue portée sur les villes, mais 175 affrontements ont eu lieu sur le front et l'armée russe a employé plus de 8 000 drones. Juste avant, du 22 au 23 décembre, elle avait tiré 76 missiles et environ 240 drones sur Kiev et d'autres grandes villes. Une troisième pause est prévue pour le Noël orthodoxe, du 5 au 7 janvier.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html){ .src target="_blank" rel="noopener" } [Le Monde (2)](https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux { #frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux data-fav="2026/12/2026-12-30/#frappes-sur-cuba-les-etats-unis-isoles-a-letranger-comme-chez-eux" }
+### L'Italie suspend ses livraisons d'armes à l'Ukraine { #litalie-suspend-ses-livraisons-darmes-a-lukraine data-fav="2026/12/2026-12-31/#litalie-suspend-ses-livraisons-darmes-a-lukraine" }
 
-Le Grand Continent a recensé les réactions de 104 États : seuls trois (Argentine, Colombie, Albanie) soutiennent les frappes, 28 les condamnent ou les jugent contraires au droit international (dont la France) et 61 appellent à la retenue. Le Canada et l'Australie, qui avaient soutenu la guerre contre l'Iran en février, demandent cette fois la retenue. Aux États-Unis, un sondage YouGov donne 52 % d'opposants et 26 % de soutiens ; même chez les républicains, 46 % ne soutiennent pas l'opération.
+Sous la pression de ses partenaires de coalition et d'une opinion de plus en plus sceptique, Giorgia Meloni a accepté de suspendre les livraisons d'armes à l'armée ukrainienne jusqu'aux élections législatives prévues au printemps ou à l'automne 2027. Un grand pays de l'UE et du G7 se retire ainsi du soutien militaire à Kiev en pleine séquence de trêves négociées par Washington.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/29/cuba-cartographie-exclusive-des-reactions-internationales-aux-frappes-de-trump/){ .src target="_blank" rel="noopener" } [Le Grand Continent (2)](https://legrandcontinent.eu/fr/2026/12/29/une-majorite-damericains-soppose-aux-frappes-de-trump-contre-cuba/){ .src target="_blank" rel="noopener" } [Amériques](themes/ameriques.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : la Ligue arabe condamne l'« agression éthiopienne » { #soudan-la-ligue-arabe-condamne-l-agression-ethiopienne data-fav="2026/12/2026-12-30/#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne" }
+### Gaza : le « cessez-le-feu » reste meurtrier malgré le changement de gouvernement israélien { #gaza-le-cessez-le-feu-reste-meurtrier-malgre-le-changement-de-gouvernement-israelien data-fav="2026/12/2026-12-31/#gaza-le-cessez-le-feu-reste-meurtrier-malgre-le-changement-de-gouvernement-israelien" }
 
-Réunie en session extraordinaire le 29 décembre sous présidence tunisienne, la Ligue arabe a condamné à l'unanimité l'« agression éthiopienne » contre le Soudan : Khartoum accuse les paramilitaires des Forces de soutien rapide (FSR) d'avoir lancé le 25 décembre une offensive dans l'est du pays depuis le territoire éthiopien. Signe du soutien régional à l'armée soudanaise, le chef de la diplomatie libyenne (gouvernement de Tripoli) s'est rendu à Khartoum, une première depuis le début de la guerre en avril 2023.
+Les frappes et les tirs mortels se poursuivent dans l'enclave depuis l'investiture, le 10 décembre, de Gadi Eisenkot, successeur de Benyamin Nétanyahou à la tête du gouvernement. Plus de 75 000 Palestiniens ont été tués depuis le 7 octobre 2023. La presse étrangère reste interdite d'accès à Gaza par les autorités israéliennes.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne){ .src target="_blank" rel="noopener" } [RFI (2)](https://www.rfi.fr/fr/afrique/20261230-soudan-le-chef-de-la-diplomatie-libyenne-en-visite-%C3%A0-khartoum-une-premi%C3%A8re-depuis-2023){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Congo-Brazzaville : deux figures de l'opposition graciées { #congo-brazzaville-deux-figures-de-lopposition-graciees data-fav="2026/12/2026-12-30/#congo-brazzaville-deux-figures-de-lopposition-graciees" }
+### Soudan : l'armée détaille l'offensive des FSR sur Qadarif, venue d'Éthiopie { #soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie data-fav="2026/12/2026-12-31/#soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie" }
 
-Le général Jean-Marie Michel Mokoko, ancien chef d'état-major, et l'ex-ministre André Okombi Salissa ont été libérés après une grâce du président Denis Sassou-Nguesso. Tous deux candidats à la présidentielle de 2016, ils avaient été condamnés en 2018 et 2019 à vingt ans de prison et étaient détenus depuis 2016-2017.
+Selon l'armée soudanaise, environ 10 000 combattants des Forces de soutien rapide, à bord de 800 véhicules et appuyés par quelque 120 drones, ont attaqué l'État de Qadarif (est) le 25 décembre ; 710 d'entre eux auraient été tués ou blessés. Des images satellites analysées par l'AFP montrent environ 10 hectares brûlés à Gallabat et des traces de destruction à Metema, côté éthiopien. Khartoum accuse Addis-Abeba d'avoir servi de base arrière, une accusation qui alimente la crise régionale.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261231-soudan-des-images-satellites-t%C3%A9moignent-de-l-ampleur-de-l-attaque-des-fsr-%C3%A0-qadarif){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cameroun : douze soldats tués par l'Iswap { #cameroun-douze-soldats-tues-par-liswap data-fav="2026/12/2026-12-30/#cameroun-douze-soldats-tues-par-liswap" }
+### Niger : des dizaines de milliers d'Arabes mahamid expulsés vers le Tchad et le Nigeria { #niger-des-dizaines-de-milliers-darabes-mahamid-expulses-vers-le-tchad-et-le-nigeria data-fav="2026/12/2026-12-31/#niger-des-dizaines-de-milliers-darabes-mahamid-expulses-vers-le-tchad-et-le-nigeria" }
 
-Douze militaires camerounais de la force mixte du bassin du lac Tchad (Nigeria, Tchad, Cameroun) ont été tués samedi dans une attaque attribuée à l'État islamique en Afrique de l'Ouest (Iswap), a annoncé le 29 décembre le ministère de la Défense. L'attaque survient quelques jours après les lourdes pertes de l'armée tchadienne face à Boko Haram.
+Installés au Niger depuis les années 1970, ces nomades sont désormais considérés par Niamey comme des ressortissants tchadiens indésirables et sommés de quitter le pays avant le 31 décembre. Certains ont vu leurs papiers confisqués et risquent de devenir apatrides. Ces expulsions interviennent dans une zone sahélienne déjà déstabilisée par les attaques jihadistes autour du lac Tchad.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[Le Monde](https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Canada : le futur destroyer de la classe Fleuves et rivières trop lourd ? { #canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd data-fav="2026/12/2026-12-30/#canada-le-futur-destroyer-de-la-classe-fleuves-et-rivieres-trop-lourd" }
+### Le chef d'état-major de l'armée de l'Air plaide pour intercepter les missiles russes au-dessus de l'Ukraine { #le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine data-fav="2026/12/2026-12-31/#le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine" }
 
-Dérivés de la frégate britannique Type 26 (7 800 t, 151 m), les quinze destroyers canadiens doivent emporter le système AEGIS et son radar SPY-7, 24 cellules MK41 et un canon de 127 mm. Alors que la construction du premier, le NCSM Fraser, a commencé, le commandant de la Marine royale canadienne a reconnu que la conception pourrait évoluer, la coque étant jugée trop juste pour l'ensemble des équipements. Le contrat des trois premières unités (22,2 milliards de dollars canadiens) vise une mise en service entre 2032 et 2036.
+Dans Le Figaro, le général Jérôme Bellanger estime que, face à un missile « à quelques nautiques de la frontière polonaise » et dont le cap converge vers un pays allié, l'OTAN « devrait s'autoriser à l'intercepter ». Les modes d'action et règles d'engagement sont « à l'étude », tout en évitant « tout risque d'escalade ». La Pologne réclame ce droit depuis la chute de trois missiles Kh-101 sur son sol le 20 novembre ; l'Allemagne y est réticente, les États-Unis n'y voient pas d'objection.
 
-[Zone Militaire](https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/30/pour-proteger-lotan-le-general-bellanger-plaide-pour-linterception-des-missiles-russes-au-dessus-de-lukraine/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Havane : le chantier naval visé par 32 bombes guidées { #la-havane-le-chantier-naval-vise-par-32-bombes-guidees data-fav="2026/12/2026-12-30/#la-havane-le-chantier-naval-vise-par-32-bombes-guidees" }
+### La Turquie annonce le départ de ses S-400 russes, condition de son retour vers le F-35 { #la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35 data-fav="2026/12/2026-12-31/#la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35" }
 
-Des images satellites montrent les dégâts sur la Granma Military Industrial Company, dans le quartier de Casablanca face à la vieille Havane, frappée par des F-35 avec 32 bombes planantes GBU-39 Small Diameter Bomb tirées jusqu'à environ 80 km. Ce site assure l'entretien de la marine cubaine ; Washington affirme qu'il servait à produire des drones d'attaque. Plusieurs bâtiments sont détruits, mais les effets restent très localisés.
+Le ministère turc de la Défense affirme que ses systèmes de défense aérienne S-400 ont quitté le pays, sans préciser leur destination ; Moscou dit que la question a été discutée avec Ankara. L'achat de ces systèmes avait valu à la Turquie d'être exclue du programme F-35 en 2019. Donald Trump avait indiqué ce mois-ci qu'Ankara avait accepté de « faire le nécessaire » pour obtenir l'avion.
 
-[The War Zone](https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Breaking Defense](https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Japon : budget de défense record de 82 milliards de dollars { #japon-budget-de-defense-record-de-82-milliards-de-dollars data-fav="2026/12/2026-12-30/#japon-budget-de-defense-record-de-82-milliards-de-dollars" }
+### Pentagone : la marine chinoise étudie un chasseur embarqué de 6e génération { #pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation data-fav="2026/12/2026-12-31/#pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation" }
 
-Le gouvernement japonais a approuvé un budget de défense de 13 390 milliards de yens (82,2 milliards de dollars) pour l'exercice 2027, première année d'un plan quinquennal de 66 300 milliards de yens. Les priorités : drones, missiles à distance de sécurité de production nationale, défense aérienne et antimissile intégrée, aide à la décision par l'IA. Le vote du Parlement est une formalité vu la majorité de la coalition au pouvoir.
+Le rapport annuel du Pentagone sur la puissance militaire chinoise indique que l'APL a poursuivi en 2025 les essais de plusieurs prototypes de chasseurs de 6e génération, dont un trimoteur (le « J-36 »), et que la marine étudie une version navale. Le rapport souligne aussi l'avancement du quatrième porte-avions chinois, très probablement le premier à propulsion nucléaire, signe de l'effort de projection de puissance navale de Pékin.
 
-[USNI News](https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[The War Zone](https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report){ .src target="_blank" rel="noopener" } [USNI News](https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Groenland : le Danemark crée une unité de « Rangers » { #groenland-le-danemark-cree-une-unite-de-rangers data-fav="2026/12/2026-12-30/#groenland-le-danemark-cree-une-unite-de-rangers" }
+### Cuba : une base flottante de l'US Navy prépositionnée pour une éventuelle évacuation { #cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation data-fav="2026/12/2026-12-31/#cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation" }
 
-Sur le modèle des Rangers canadiens, Copenhague lance un projet pilote d'unité de réservistes locaux (pêcheurs, éleveurs, trappeurs) basée à Tasiilaq, dans l'est du Groenland, avec le groenlandais pour langue de travail. Elle sera chargée de surveiller et signaler les activités inhabituelles, de recueillir du renseignement et d'appuyer le sauvetage, renforçant la présence danoise dans un Arctique disputé.
+Après les frappes américaines du 28 décembre, La Havane a rompu ses relations diplomatiques et ordonné le départ des diplomates américains. L'Expeditionary Sea Base USS Hershel "Woody" Williams (240 m), repérée au large de Cuba avec des hélicoptères MH-60M des forces spéciales et UH-1Y des Marines, pourrait servir à une évacuation de l'ambassade. Ces navires disposent d'un grand pont d'envol, d'un hangar et d'un pont de mission modulable pour drones, embarcations et moyens médicaux.
 
-[Zone Militaire](https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Danemark : deux embarcations rapides pour ses forces spéciales navales { #danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales data-fav="2026/12/2026-12-30/#danemark-deux-embarcations-rapides-pour-ses-forces-speciales-navales" }
+### L'US Navy veut une torpille planante larguée à distance de sécurité { #lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite data-fav="2026/12/2026-12-31/#lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite" }
 
-Le chantier américain ReconCraft livrera au Danemark deux Combatant Craft Medium (38,9 millions de dollars, plus une en option) dans le cadre des ventes militaires à l'étranger (FMS). Ces bateaux rapides, en service dans les forces spéciales de l'US Navy depuis 2015, servent à infiltrer et exfiltrer des commandos en mer et en zone côtière ; livraison prévue d'ici décembre 2030.
+La NAVAIR étudie le Silent Anvil Air-Launched Torpedo, une munition planante non propulsée de la classe 250 livres, au format de la bombe GBU-39, pour attaquer « discrètement » des sous-marins à distance. L'objectif est d'élargir la lutte anti-sous-marine aux avions et drones embarqués sur porte-avions, face aux menaces sous-marines en zone littorale ; la portée est laissée à l'appréciation des industriels.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +138,13 @@ Le chantier américain ReconCraft livrera au Danemark deux Combatant Craft Mediu
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mercredi 30 décembre 2026**](2026/12/2026-12-30.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Cuba : Washington s'explique à l'ONU, Rubio négocie avec La Havane
+    - Frappes sur Cuba : les États-Unis isolés, à l'étranger comme chez eux
+    - Soudan : la Ligue arabe condamne l'« agression éthiopienne »
+    - *et 7 autres…*
 
 - [**Mardi 29 décembre 2026**](2026/12/2026-12-29.md) <span class="carte-meta">8 actus · 3 min</span>
 
@@ -174,16 +181,9 @@ Le chantier américain ReconCraft livrera au Danemark deux Combatant Craft Mediu
     - Macron somme Téhéran de cesser ses « actions hostiles » contre la France
     - *et 6 autres…*
 
-- [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">10 actus · 4 min</span>
-
-    - Ukraine : première nuit de trêve de Noël, mais Zaporijia sous le feu
-    - Washington et Pékin prolongent leur trêve douanière jusqu'en juillet
-    - Sahel : l'AES rejette les offres de coopération européennes
-    - *et 7 autres…*
-
 </div>
 
-[Les 48 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 49 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

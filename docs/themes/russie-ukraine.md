@@ -8,12 +8,16 @@ search:
 
 # Russie-Ukraine
 
-84 actus sur ce thème · [tous les thèmes](../tags.md)
+88 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ukraine : la deuxième trêve de fin d'année est entrée en vigueur](../2026/12/2026-12-31.md#ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur) <span class="carte-meta">31 déc.</span>
+- [L'Italie suspend ses livraisons d'armes à l'Ukraine](../2026/12/2026-12-31.md#litalie-suspend-ses-livraisons-darmes-a-lukraine) <span class="carte-meta">31 déc.</span>
+- [Le chef d'état-major de l'armée de l'Air plaide pour intercepter les missiles russes au-dessus de l'Ukraine](../2026/12/2026-12-31.md#le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine) <span class="carte-meta">31 déc.</span>
+- [La Turquie annonce le départ de ses S-400 russes, condition de son retour vers le F-35](../2026/12/2026-12-31.md#la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35) <span class="carte-meta">31 déc.</span>
 - [L'UE cesse d'importer du GNL russe au 1er janvier](../2026/12/2026-12-28.md#lue-cesse-dimporter-du-gnl-russe-au-1er-janvier) <span class="carte-meta">28 déc.</span>
 - [Guerre hybride : treize actions hostiles contre l'Europe en une semaine](../2026/12/2026-12-28.md#guerre-hybride-treize-actions-hostiles-contre-leurope-en-une-semaine) <span class="carte-meta">28 déc.</span>
 - [Finlande : l'objet abattu était un missile russe Kh-101](../2026/12/2026-12-27.md#finlande-lobjet-abattu-etait-un-missile-russe-kh-101) <span class="carte-meta">27 déc.</span>

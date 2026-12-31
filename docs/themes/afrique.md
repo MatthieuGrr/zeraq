@@ -8,12 +8,14 @@ search:
 
 # Afrique
 
-71 actus sur ce thème · [tous les thèmes](../tags.md)
+73 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Soudan : l'armée détaille l'offensive des FSR sur Qadarif, venue d'Éthiopie](../2026/12/2026-12-31.md#soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie) <span class="carte-meta">31 déc.</span>
+- [Niger : des dizaines de milliers d'Arabes mahamid expulsés vers le Tchad et le Nigeria](../2026/12/2026-12-31.md#niger-des-dizaines-de-milliers-darabes-mahamid-expulses-vers-le-tchad-et-le-nigeria) <span class="carte-meta">31 déc.</span>
 - [Soudan : la Ligue arabe condamne l'« agression éthiopienne »](../2026/12/2026-12-30.md#soudan-la-ligue-arabe-condamne-l-agression-ethiopienne) <span class="carte-meta">30 déc.</span>
 - [Congo-Brazzaville : deux figures de l'opposition graciées](../2026/12/2026-12-30.md#congo-brazzaville-deux-figures-de-lopposition-graciees) <span class="carte-meta">30 déc.</span>
 - [Cameroun : douze soldats tués par l'Iswap](../2026/12/2026-12-30.md#cameroun-douze-soldats-tues-par-liswap) <span class="carte-meta">30 déc.</span>

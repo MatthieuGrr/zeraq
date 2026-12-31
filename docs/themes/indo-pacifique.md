@@ -8,12 +8,13 @@ search:
 
 # Indo-Pacifique
 
-49 actus sur ce thème · [tous les thèmes](../tags.md)
+50 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pentagone : la marine chinoise étudie un chasseur embarqué de 6e génération](../2026/12/2026-12-31.md#pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation) <span class="carte-meta">31 déc.</span>
 - [Japon : budget de défense record de 82 milliards de dollars](../2026/12/2026-12-30.md#japon-budget-de-defense-record-de-82-milliards-de-dollars) <span class="carte-meta">30 déc.</span>
 - [Philippines : la marine s'exerce au mouillage de mines](../2026/12/2026-12-29.md#philippines-la-marine-sexerce-au-mouillage-de-mines) <span class="carte-meta">29 déc.</span>
 - [Le Bangladesh choisit le J-10CE chinois](../2026/12/2026-12-29.md#le-bangladesh-choisit-le-j-10ce-chinois) <span class="carte-meta">29 déc.</span>
