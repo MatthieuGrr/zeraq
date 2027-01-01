@@ -8,9 +8,14 @@ search:
 
 # Amériques
 
-82 actus sur ce thème · [tous les thèmes](../tags.md)
+84 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [Iran : Washington envisage une nouvelle vague de frappes](../2027/01/2027-01-01.md#iran-washington-envisage-une-nouvelle-vague-de-frappes) <span class="carte-meta">1er janv.</span>
+- [Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes](../2027/01/2027-01-01.md#irak-bagdad-veut-reprendre-le-controle-des-milices-pro-iraniennes) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

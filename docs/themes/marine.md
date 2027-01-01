@@ -8,9 +8,15 @@ search:
 
 # marine
 
-164 actus sur ce thème · [tous les thèmes](../tags.md)
+167 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque défaillante](../2027/01/2027-01-01.md#royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante) <span class="carte-meta">1er janv.</span>
+- [Japon : des drones à la place de navires, d'hélicoptères et d'avions de chasse](../2027/01/2027-01-01.md#japon-des-drones-a-la-place-de-navires-dhelicopteres-et-davions-de-chasse) <span class="carte-meta">1er janv.</span>
+- [Pacifique : des F-35B des Marines armés de missiles antinavires LRASM au Japon](../2027/01/2027-01-01.md#pacifique-des-f-35b-des-marines-armes-de-missiles-antinavires-lrasm-au-japon) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

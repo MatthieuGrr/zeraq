@@ -6,8 +6,17 @@ hide:
 
 # Archives
 
-49 veilles et 455 actus, de la plus récente à la plus ancienne.
+50 veilles et 464 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
+
+## Janvier 2027
+
+<div class="archives" markdown>
+
+[**Vendredi 1er janvier 2027**](2027/01/2027-01-01.md) <span class="carte-meta">9 actus</span>  
+Iran : Washington envisage une nouvelle vague de frappes · Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne · Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes · RDC : un mois de « pause humanitaire » entre Kinshasa et le FRN… · Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à… · Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque… · Japon : des drones à la place de navires, d'hélicoptères et d'avions… · Pacifique : des F-35B des Marines armés de missiles antinavires… · Armée de Terre : Renault Trucks remporte les futurs porte-blindés
+
+</div>
 
 ## Décembre 2026
 

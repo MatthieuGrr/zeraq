@@ -8,9 +8,14 @@ search:
 
 # Russie-Ukraine
 
-88 actus sur ce thème · [tous les thèmes](../tags.md)
+90 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne](../2027/01/2027-01-01.md#finlande-poutine-sexcuse-pour-le-missile-mais-nie-pour-la-pologne) <span class="carte-meta">1er janv.</span>
+- [Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à El-Fasher](../2027/01/2027-01-01.md#soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

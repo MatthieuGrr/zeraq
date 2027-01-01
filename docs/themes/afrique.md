@@ -8,9 +8,14 @@ search:
 
 # Afrique
 
-73 actus sur ce thème · [tous les thèmes](../tags.md)
+75 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [RDC : un mois de « pause humanitaire » entre Kinshasa et le FRN (ex-M23)](../2027/01/2027-01-01.md#rdc-un-mois-de-pause-humanitaire-entre-kinshasa-et-le-frn-ex-m23) <span class="carte-meta">1er janv.</span>
+- [Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à El-Fasher](../2027/01/2027-01-01.md#soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

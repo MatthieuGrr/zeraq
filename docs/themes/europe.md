@@ -8,9 +8,13 @@ search:
 
 # Europe
 
-67 actus sur ce thème · [tous les thèmes](../tags.md)
+68 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque défaillante](../2027/01/2027-01-01.md#royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

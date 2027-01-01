@@ -8,9 +8,13 @@ search:
 
 # industrie
 
-26 actus sur ce thème · [tous les thèmes](../tags.md)
+27 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [Armée de Terre : Renault Trucks remporte les futurs porte-blindés](../2027/01/2027-01-01.md#armee-de-terre-renault-trucks-remporte-les-futurs-porte-blindes) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

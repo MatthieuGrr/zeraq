@@ -15,122 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-31.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2027/01/2027-01-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 31 décembre 2026](2026/12/2026-12-31.md) { .jour }
+## [Vendredi 1er janvier 2027](2027/01/2027-01-01.md) { .jour }
 
-**10 actus** · 4 min de lecture
+**9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Ukraine : la deuxième trêve de fin d'année est entrée en vigueur { #ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur data-fav="2026/12/2026-12-31/#ukraine-la-deuxieme-treve-de-fin-dannee-est-entree-en-vigueur" }
+### Iran : Washington envisage une nouvelle vague de frappes { #iran-washington-envisage-une-nouvelle-vague-de-frappes data-fav="2027/01/2027-01-01/#iran-washington-envisage-une-nouvelle-vague-de-frappes" }
 
-Un cessez-le-feu de 48 heures, le deuxième des trois négociés sous l'égide des États-Unis pour les fêtes, est entré en vigueur mercredi 30 décembre à 22h01 (heure de Paris). Selon l'état-major ukrainien, il couvre tout le territoire et la mer Noire. Lors de la première trêve (23-25 décembre), Moscou avait suspendu ses frappes à longue portée sur les villes, mais 175 affrontements ont eu lieu sur le front et l'armée russe a employé plus de 8 000 drones. Juste avant, du 22 au 23 décembre, elle avait tiré 76 missiles et environ 240 drones sur Kiev et d'autres grandes villes. Une troisième pause est prévue pour le Noël orthodoxe, du 5 au 7 janvier.
+Selon le New York Times, Donald Trump envisage sérieusement de reprendre des frappes d'ampleur contre l'Iran. Il est agacé par les attaques qui continuent contre la navigation dans le détroit d'Ormuz et par le silence de Téhéran face à ses ouvertures diplomatiques. Le président dit n'avoir « encore rien décidé ». Le ministre iranien des Affaires étrangères, Abbas Araghchi, juge pourtant le risque d'escalade désormais supérieur aux chances de négocier. Selon un haut responsable de Tsahal, le nouveau gouvernement israélien de Gadi Eisenkot est plus prudent que celui de Netanyahou, mais Israël serait « presque certainement » impliqué. Le Pentagone révise aussi ses plans en cas de riposte cubaine après les frappes du 28 décembre sur La Havane.
 
-[Le Grand Continent](https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie/){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'Italie suspend ses livraisons d'armes à l'Ukraine { #litalie-suspend-ses-livraisons-darmes-a-lukraine data-fav="2026/12/2026-12-31/#litalie-suspend-ses-livraisons-darmes-a-lukraine" }
+### Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne { #finlande-poutine-sexcuse-pour-le-missile-mais-nie-pour-la-pologne data-fav="2027/01/2027-01-01/#finlande-poutine-sexcuse-pour-le-missile-mais-nie-pour-la-pologne" }
 
-Sous la pression de ses partenaires de coalition et d'une opinion de plus en plus sceptique, Giorgia Meloni a accepté de suspendre les livraisons d'armes à l'armée ukrainienne jusqu'aux élections législatives prévues au printemps ou à l'automne 2027. Un grand pays de l'UE et du G7 se retire ainsi du soutien militaire à Kiev en pleine séquence de trêves négociées par Washington.
+Vladimir Poutine a présenté ses excuses au président finlandais Alexander Stubb après le passage d'un missile dans l'espace aérien finlandais. Dans le même temps, il nie l'origine russe d'un drone écrasé en Pologne. Le Premier ministre polonais Donald Tusk y voit une manœuvre pour « diviser les membres de l'Alliance atlantique » en traitant différemment deux alliés frontaliers de la Russie.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Gaza : le « cessez-le-feu » reste meurtrier malgré le changement de gouvernement israélien { #gaza-le-cessez-le-feu-reste-meurtrier-malgre-le-changement-de-gouvernement-israelien data-fav="2026/12/2026-12-31/#gaza-le-cessez-le-feu-reste-meurtrier-malgre-le-changement-de-gouvernement-israelien" }
+### Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes { #irak-bagdad-veut-reprendre-le-controle-des-milices-pro-iraniennes data-fav="2027/01/2027-01-01/#irak-bagdad-veut-reprendre-le-controle-des-milices-pro-iraniennes" }
 
-Les frappes et les tirs mortels se poursuivent dans l'enclave depuis l'investiture, le 10 décembre, de Gadi Eisenkot, successeur de Benyamin Nétanyahou à la tête du gouvernement. Plus de 75 000 Palestiniens ont été tués depuis le 7 octobre 2023. La presse étrangère reste interdite d'accès à Gaza par les autorités israéliennes.
+Soutenu par Washington, le Premier ministre irakien Ali Al-Zaidi multiplie les mesures pour placer les factions armées chiites sous l'autorité de l'État. Ces groupes liés à l'Iran sont profondément ancrés dans l'appareil d'État et résistent fortement au désarmement. Dans un contexte de fortes tensions entre Washington et Téhéran, l'Irak cherche à ne pas devenir un terrain d'affrontement.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag }
+[Le Monde](https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : l'armée détaille l'offensive des FSR sur Qadarif, venue d'Éthiopie { #soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie data-fav="2026/12/2026-12-31/#soudan-larmee-detaille-loffensive-des-fsr-sur-qadarif-venue-dethiopie" }
+### RDC : un mois de « pause humanitaire » entre Kinshasa et le FRN (ex-M23) { #rdc-un-mois-de-pause-humanitaire-entre-kinshasa-et-le-frn-ex-m23 data-fav="2027/01/2027-01-01/#rdc-un-mois-de-pause-humanitaire-entre-kinshasa-et-le-frn-ex-m23" }
 
-Selon l'armée soudanaise, environ 10 000 combattants des Forces de soutien rapide, à bord de 800 véhicules et appuyés par quelque 120 drones, ont attaqué l'État de Qadarif (est) le 25 décembre ; 710 d'entre eux auraient été tués ou blessés. Des images satellites analysées par l'AFP montrent environ 10 hectares brûlés à Gallabat et des traces de destruction à Metema, côté éthiopien. Khartoum accuse Addis-Abeba d'avoir servi de base arrière, une accusation qui alimente la crise régionale.
+Le gouvernement congolais et le Front pour la refondation de la nation (FRN, ex-M23) ont annoncé une trêve d'un mois, renouvelable. Elle est entrée en vigueur le 31 décembre à 22 h (heure locale). Les hostilités doivent cesser « sur tous les fronts actifs » et l'aide humanitaire doit pouvoir circuler, notamment dans la plaine de la Ruzizi, face à Uvira, que le FRN menaçait de prendre. Selon l'Ocha (le bureau humanitaire de l'ONU), plus de 150 000 personnes ont été déplacées au Sud-Kivu depuis fin novembre.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261231-soudan-des-images-satellites-t%C3%A9moignent-de-l-ampleur-de-l-attaque-des-fsr-%C3%A0-qadarif){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Niger : des dizaines de milliers d'Arabes mahamid expulsés vers le Tchad et le Nigeria { #niger-des-dizaines-de-milliers-darabes-mahamid-expulses-vers-le-tchad-et-le-nigeria data-fav="2026/12/2026-12-31/#niger-des-dizaines-de-milliers-darabes-mahamid-expulses-vers-le-tchad-et-le-nigeria" }
+### Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à El-Fasher { #soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher data-fav="2027/01/2027-01-01/#soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher" }
 
-Installés au Niger depuis les années 1970, ces nomades sont désormais considérés par Niamey comme des ressortissants tchadiens indésirables et sommés de quitter le pays avant le 31 décembre. Certains ont vu leurs papiers confisqués et risquent de devenir apatrides. Ces expulsions interviennent dans une zone sahélienne déjà déstabilisée par les attaques jihadistes autour du lac Tchad.
+Selon une enquête du Wall Street Journal, des soldats du renseignement militaire ukrainien (HUR) auraient soutenu les Forces de soutien rapide (FSR) pendant le siège d'El-Fasher en 2025. Ils auraient lancé des drones de reconnaissance et d'attaque sur la ville et formé des pilotes de drones des FSR. Présents au Soudan depuis 2023, ils devaient y contrer l'influence russe. Pourtant, la prise de la ville par les FSR a fait des milliers de morts civils selon l'ONU. Kiev n'a pas confirmé ces informations.
 
-[Le Monde](https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher){ .src target="_blank" rel="noopener" } [wsj.com](https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Afrique](themes/afrique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le chef d'état-major de l'armée de l'Air plaide pour intercepter les missiles russes au-dessus de l'Ukraine { #le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine data-fav="2026/12/2026-12-31/#le-chef-detat-major-de-larmee-de-lair-plaide-pour-intercepter-les-missiles-russes-au-dessus-de-lukraine" }
+### Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque défaillante { #royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante data-fav="2027/01/2027-01-01/#royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante" }
 
-Dans Le Figaro, le général Jérôme Bellanger estime que, face à un missile « à quelques nautiques de la frontière polonaise » et dont le cap converge vers un pays allié, l'OTAN « devrait s'autoriser à l'intercepter ». Les modes d'action et règles d'engagement sont « à l'étude », tout en évitant « tout risque d'escalade ». La Pologne réclame ce droit depuis la chute de trois missiles Kh-101 sur son sol le 20 novembre ; l'Allemagne y est réticente, les États-Unis n'y voient pas d'objection.
+Le 26 décembre, la tête de série des frégates anti-sous-marines Type 26 a subi une importante voie d'eau au chantier de Scotstoun, en Écosse. Selon The Times, l'eau de la Clyde est montée jusqu'à 2,5 m dans un compartiment machines. Les réparations pourraient coûter des dizaines de millions et retarder la livraison d'un an. La piste d'un sabotage est évoquée en interne : en 2023, une soixantaine de câbles avaient déjà été sectionnés à bord. Ce retard inquiète, car la Royal Navy pourrait manquer de frégates anti-sous-marines dès 2028 en raison de l'usure de ses Type 23.
 
-[Zone Militaire](https://www.opex360.com/2026/12/30/pour-proteger-lotan-le-general-bellanger-plaide-pour-linterception-des-missiles-russes-au-dessus-de-lukraine/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/31/la-fregate-hms-glasgow-aurait-frole-la-catastrophe-apres-avoir-pris-leau/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Turquie annonce le départ de ses S-400 russes, condition de son retour vers le F-35 { #la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35 data-fav="2026/12/2026-12-31/#la-turquie-annonce-le-depart-de-ses-s-400-russes-condition-de-son-retour-vers-le-f-35" }
+### Japon : des drones à la place de navires, d'hélicoptères et d'avions de chasse { #japon-des-drones-a-la-place-de-navires-dhelicopteres-et-davions-de-chasse data-fav="2027/01/2027-01-01/#japon-des-drones-a-la-place-de-navires-dhelicopteres-et-davions-de-chasse" }
 
-Le ministère turc de la Défense affirme que ses systèmes de défense aérienne S-400 ont quitté le pays, sans préciser leur destination ; Moscou dit que la question a été discutée avec Ankara. L'achat de ces systèmes avait valu à la Turquie d'être exclue du programme F-35 en 2019. Donald Trump avait indiqué ce mois-ci qu'Ankara avait accepté de « faire le nécessaire » pour obtenir l'avion.
+Tokyo a mis à jour ses stratégies de sécurité et de défense. Son budget de défense doit passer à 3 % du PIB sur 2027-2032, soit 382 milliards d'euros, avec une hausse d'environ 50 % dès 2027. Le plan mise sur une « dronisation » massive : 80 drones de combat collaboratifs au lieu de 30 chasseurs supplémentaires, 19 hélicoptères SH-60L au lieu d'environ 80, et des MQ-9B SeaGuardian pour compléter les avions de patrouille P-1. La flotte passera de 54 à 46 navires. En revanche, les deux « super destroyers » Aegis et les frégates Mogami sont confirmés.
 
-[Breaking Defense](https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/31/le-japon-estime-que-80-drones-de-combat-collaboratif-peuvent-remplacer-30-avions-de-chasse/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pentagone : la marine chinoise étudie un chasseur embarqué de 6e génération { #pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation data-fav="2026/12/2026-12-31/#pentagone-la-marine-chinoise-etudie-un-chasseur-embarque-de-6e-generation" }
+### Pacifique : des F-35B des Marines armés de missiles antinavires LRASM au Japon { #pacifique-des-f-35b-des-marines-armes-de-missiles-antinavires-lrasm-au-japon data-fav="2027/01/2027-01-01/#pacifique-des-f-35b-des-marines-armes-de-missiles-antinavires-lrasm-au-japon" }
 
-Le rapport annuel du Pentagone sur la puissance militaire chinoise indique que l'APL a poursuivi en 2025 les essais de plusieurs prototypes de chasseurs de 6e génération, dont un trimoteur (le « J-36 »), et que la marine étudie une version navale. Le rapport souligne aussi l'avancement du quatrième porte-avions chinois, très probablement le premier à propulsion nucléaire, signe de l'effort de projection de puissance navale de Pékin.
+Le 30 décembre, à Iwakuni, un F-35B de l'escadron VMFA-533 a été équipé de deux missiles antinavires furtifs AGM-158C LRASM. C'est la première fois que cette capacité est montrée publiquement dans le Pacifique occidental. Le LRASM porte une charge de près de 450 kg à environ 370 km (200 nautiques) contre des cibles navales en mouvement. Washington veut ainsi interdire les eaux de la « première chaîne d'îles » face à la marine chinoise.
 
-[The War Zone](https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report){ .src target="_blank" rel="noopener" } [USNI News](https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Indo-Pacifique](themes/indo-pacifique.md){ .tag }
+[Naval News](https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cuba : une base flottante de l'US Navy prépositionnée pour une éventuelle évacuation { #cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation data-fav="2026/12/2026-12-31/#cuba-une-base-flottante-de-lus-navy-prepositionnee-pour-une-eventuelle-evacuation" }
+### Armée de Terre : Renault Trucks remporte les futurs porte-blindés { #armee-de-terre-renault-trucks-remporte-les-futurs-porte-blindes data-fav="2027/01/2027-01-01/#armee-de-terre-renault-trucks-remporte-les-futurs-porte-blindes" }
 
-Après les frappes américaines du 28 décembre, La Havane a rompu ses relations diplomatiques et ordonné le départ des diplomates américains. L'Expeditionary Sea Base USS Hershel "Woody" Williams (240 m), repérée au large de Cuba avec des hélicoptères MH-60M des forces spéciales et UH-1Y des Marines, pourrait servir à une évacuation de l'ambassade. Ces navires disposent d'un grand pont d'envol, d'un hangar et d'un pont de mission modulable pour drones, embarcations et moyens médicaux.
+Renault Trucks Defense annonce avoir remporté l'appel d'offres de la DGA pour l'Ensemble porte-blindés de nouvelle génération (EPBNG). Ce programme comprend un tracteur, avec ou sans cabine blindée, et des semi-remorques routières et tout-chemin. Il doit assurer la projection à longue distance et la mobilité des blindés SCORPION, plus lourds et plus volumineux que leurs prédécesseurs. Le ministère des Armées n'a pas encore communiqué sur ce contrat.
 
-[The War Zone](https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### L'US Navy veut une torpille planante larguée à distance de sécurité { #lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite data-fav="2026/12/2026-12-31/#lus-navy-veut-une-torpille-planante-larguee-a-distance-de-securite" }
-
-La NAVAIR étudie le Silent Anvil Air-Launched Torpedo, une munition planante non propulsée de la classe 250 livres, au format de la bombe GBU-39, pour attaquer « discrètement » des sous-marins à distance. L'objectif est d'élargir la lutte anti-sous-marine aux avions et drones embarqués sur porte-avions, face aux menaces sous-marines en zone littorale ; la portée est laissée à l'appréciation des industriels.
-
-[Naval News](https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2026/12/31/renault-trucks-fournira-les-futurs-ensemble-porte-blindes-de-nouvelle-generation-a-larmee-de-terre/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -138,6 +127,13 @@ La NAVAIR étudie le Silent Anvil Air-Launched Torpedo, une munition planante no
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 31 décembre 2026**](2026/12/2026-12-31.md) <span class="carte-meta">10 actus · 4 min</span>
+
+    - Ukraine : la deuxième trêve de fin d'année est entrée en vigueur
+    - L'Italie suspend ses livraisons d'armes à l'Ukraine
+    - Gaza : le « cessez-le-feu » reste meurtrier malgré le changement de gouvernement israélien
+    - *et 7 autres…*
 
 - [**Mercredi 30 décembre 2026**](2026/12/2026-12-30.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -174,16 +170,9 @@ La NAVAIR étudie le Silent Anvil Air-Launched Torpedo, une munition planante no
     - Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base…
     - *et 6 autres…*
 
-- [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - Ukraine : une trêve de Noël globalement respectée
-    - Yémen : les Houthis resserrent l'étau sur Taëz
-    - Macron somme Téhéran de cesser ses « actions hostiles » contre la France
-    - *et 6 autres…*
-
 </div>
 
-[Les 49 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 50 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).
