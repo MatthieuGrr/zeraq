@@ -8,12 +8,15 @@ search:
 
 # Russie-Ukraine
 
-90 actus sur ce thème · [tous les thèmes](../tags.md)
+93 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Janvier 2027
 
+- [L'UE ne reçoit plus de GNL russe](../2027/01/2027-01-02.md#lue-ne-recoit-plus-de-gnl-russe) <span class="carte-meta">2 janv.</span>
+- [Ukraine : fin de la trêve du Nouvel An](../2027/01/2027-01-02.md#ukraine-fin-de-la-treve-du-nouvel-an) <span class="carte-meta">2 janv.</span>
+- [Geran 5 : des moteurs chinois dans les drones russes](../2027/01/2027-01-02.md#geran-5-des-moteurs-chinois-dans-les-drones-russes) <span class="carte-meta">2 janv.</span>
 - [Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne](../2027/01/2027-01-01.md#finlande-poutine-sexcuse-pour-le-missile-mais-nie-pour-la-pologne) <span class="carte-meta">1er janv.</span>
 - [Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à El-Fasher](../2027/01/2027-01-01.md#soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher) <span class="carte-meta">1er janv.</span>
 

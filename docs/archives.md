@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-50 veilles et 464 actus, de la plus récente à la plus ancienne.
+51 veilles et 473 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Janvier 2027
 
 <div class="archives" markdown>
+
+[**Samedi 2 janvier 2027**](2027/01/2027-01-02.md) <span class="carte-meta">9 actus</span>  
+Les États-Unis et Israël relancent la guerre contre l'Iran · L'UE ne reçoit plus de GNL russe · Ukraine : fin de la trêve du Nouvel An · La Lituanie préside le Conseil de l'UE avec la défense comme priorité · Ormuz : une bombe MOAB sur l'île iranienne de Farsi · L'Iran durcit le blocus d'Ormuz · Sous-marins : Naval Group face à Hanwha au Chili · Chine : la production d'ogives nucléaires ralentit · Geran 5 : des moteurs chinois dans les drones russes
 
 [**Vendredi 1er janvier 2027**](2027/01/2027-01-01.md) <span class="carte-meta">9 actus</span>  
 Iran : Washington envisage une nouvelle vague de frappes · Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne · Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes · RDC : un mois de « pause humanitaire » entre Kinshasa et le FRN… · Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à… · Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque… · Japon : des drones à la place de navires, d'hélicoptères et d'avions… · Pacifique : des F-35B des Marines armés de missiles antinavires… · Armée de Terre : Renault Trucks remporte les futurs porte-blindés

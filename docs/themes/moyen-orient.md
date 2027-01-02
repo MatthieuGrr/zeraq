@@ -8,12 +8,15 @@ search:
 
 # Moyen-Orient
 
-71 actus sur ce thème · [tous les thèmes](../tags.md)
+74 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Janvier 2027
 
+- [Les États-Unis et Israël relancent la guerre contre l'Iran](../2027/01/2027-01-02.md#les-etats-unis-et-israel-relancent-la-guerre-contre-liran) <span class="carte-meta">2 janv.</span>
+- [Ormuz : une bombe MOAB sur l'île iranienne de Farsi](../2027/01/2027-01-02.md#ormuz-une-bombe-moab-sur-lile-iranienne-de-farsi) <span class="carte-meta">2 janv.</span>
+- [L'Iran durcit le blocus d'Ormuz](../2027/01/2027-01-02.md#liran-durcit-le-blocus-dormuz) <span class="carte-meta">2 janv.</span>
 - [Iran : Washington envisage une nouvelle vague de frappes](../2027/01/2027-01-01.md#iran-washington-envisage-une-nouvelle-vague-de-frappes) <span class="carte-meta">1er janv.</span>
 - [Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes](../2027/01/2027-01-01.md#irak-bagdad-veut-reprendre-le-controle-des-milices-pro-iraniennes) <span class="carte-meta">1er janv.</span>
 

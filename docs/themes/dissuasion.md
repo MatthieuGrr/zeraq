@@ -8,9 +8,13 @@ search:
 
 # dissuasion
 
-12 actus sur ce thème · [tous les thèmes](../tags.md)
+13 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [Chine : la production d'ogives nucléaires ralentit](../2027/01/2027-01-02.md#chine-la-production-dogives-nucleaires-ralentit) <span class="carte-meta">2 janv.</span>
 
 ## Décembre 2026
 

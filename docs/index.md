@@ -15,111 +15,111 @@ search:
 *Zeraq*, le quart de minuit à quatre heures, celui qui demande le plus d'attention : chaque matin, l'essentiel en géopolitique, défense et affaires maritimes, résumé en quelques lignes et toujours sourcé.
 { .hero-baseline }
 
-[Lire la veille du jour](2027/01/2027-01-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2027/01/2027-01-02.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 1er janvier 2027](2027/01/2027-01-01.md) { .jour }
+## [Samedi 2 janvier 2027](2027/01/2027-01-02.md) { .jour }
 
 **9 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Iran : Washington envisage une nouvelle vague de frappes { #iran-washington-envisage-une-nouvelle-vague-de-frappes data-fav="2027/01/2027-01-01/#iran-washington-envisage-une-nouvelle-vague-de-frappes" }
+### Les États-Unis et Israël relancent la guerre contre l'Iran { #les-etats-unis-et-israel-relancent-la-guerre-contre-liran data-fav="2027/01/2027-01-02/#les-etats-unis-et-israel-relancent-la-guerre-contre-liran" }
 
-Selon le New York Times, Donald Trump envisage sérieusement de reprendre des frappes d'ampleur contre l'Iran. Il est agacé par les attaques qui continuent contre la navigation dans le détroit d'Ormuz et par le silence de Téhéran face à ses ouvertures diplomatiques. Le président dit n'avoir « encore rien décidé ». Le ministre iranien des Affaires étrangères, Abbas Araghchi, juge pourtant le risque d'escalade désormais supérieur aux chances de négocier. Selon un haut responsable de Tsahal, le nouveau gouvernement israélien de Gadi Eisenkot est plus prudent que celui de Netanyahou, mais Israël serait « presque certainement » impliqué. Le Pentagone révise aussi ses plans en cas de riposte cubaine après les frappes du 28 décembre sur La Havane.
+Dans la nuit du 1er au 2 janvier, Washington et Israël ont mené des frappes conjointes sur l'Iran : des explosions ont été signalées à Téhéran, Machhad et Ispahan. Donald Trump a affirmé au New York Times avoir visé le Guide suprême Mojtaba Khamenei et prévenu que les frappes allaient « durer encore longtemps » ; Téhéran dit que le site nucléaire de Fordo a été touché et l'ancien négociateur nucléaire Saïd Jalili a été tué. Les Gardiens de la Révolution ont riposté par des missiles et des drones sur Israël, le Koweït, les Émirats, le Qatar et l'Arabie saoudite, et l'espace aérien régional se ferme peu à peu. Selon Axios, l'offensive a été lancée moins de 48 heures avant l'installation du nouveau Congrès à majorité démocrate.
 
-[The War Zone](https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan){ .src target="_blank" rel="noopener" } [The War Zone](https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne { #finlande-poutine-sexcuse-pour-le-missile-mais-nie-pour-la-pologne data-fav="2027/01/2027-01-01/#finlande-poutine-sexcuse-pour-le-missile-mais-nie-pour-la-pologne" }
+### L'UE ne reçoit plus de GNL russe { #lue-ne-recoit-plus-de-gnl-russe data-fav="2027/01/2027-01-02/#lue-ne-recoit-plus-de-gnl-russe" }
 
-Vladimir Poutine a présenté ses excuses au président finlandais Alexander Stubb après le passage d'un missile dans l'espace aérien finlandais. Dans le même temps, il nie l'origine russe d'un drone écrasé en Pologne. Le Premier ministre polonais Donald Tusk y voit une manœuvre pour « diviser les membres de l'Alliance atlantique » en traitant différemment deux alliés frontaliers de la Russie.
+Depuis le 1er janvier, l'Union européenne n'importe plus de gaz naturel liquéfié russe : les terminaux européens ferment leurs portes au GNL du complexe arctique de Yamal, livré au titre des derniers contrats de long terme. En 2026, le gaz russe représentait encore 13 % des importations de gaz de l'UE. Il ne reste que le gazoduc TurkStream, qui alimente la Hongrie et la Slovaquie et doit lui aussi être interdit à l'automne. Ce sevrage renforce la dépendance européenne au GNL américain.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [Russie-Ukraine](themes/russie-ukraine.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes { #irak-bagdad-veut-reprendre-le-controle-des-milices-pro-iraniennes data-fav="2027/01/2027-01-01/#irak-bagdad-veut-reprendre-le-controle-des-milices-pro-iraniennes" }
+### Ukraine : fin de la trêve du Nouvel An { #ukraine-fin-de-la-treve-du-nouvel-an data-fav="2027/01/2027-01-02/#ukraine-fin-de-la-treve-du-nouvel-an" }
 
-Soutenu par Washington, le Premier ministre irakien Ali Al-Zaidi multiplie les mesures pour placer les factions armées chiites sous l'autorité de l'État. Ces groupes liés à l'Iran sont profondément ancrés dans l'appareil d'État et résistent fortement au désarmement. Dans un contexte de fortes tensions entre Washington et Téhéran, l'Irak cherche à ne pas devenir un terrain d'affrontement.
+La deuxième trêve de 48 heures des fêtes, entrée en vigueur le 30 décembre au soir, a pris fin vendredi soir. Elle a globalement tenu, sans missiles ni attaques massives de drones selon Kiev, mais chaque camp accuse l'autre de milliers de violations : 5 726 côté russe selon l'état-major ukrainien (six civils tués), 4 007 côté ukrainien selon Moscou. La guerre entame sa cinquième année sans négociation de paix en vue.
 
-[Le Monde](https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RDC : un mois de « pause humanitaire » entre Kinshasa et le FRN (ex-M23) { #rdc-un-mois-de-pause-humanitaire-entre-kinshasa-et-le-frn-ex-m23 data-fav="2027/01/2027-01-01/#rdc-un-mois-de-pause-humanitaire-entre-kinshasa-et-le-frn-ex-m23" }
+### La Lituanie préside le Conseil de l'UE avec la défense comme priorité { #la-lituanie-preside-le-conseil-de-lue-avec-la-defense-comme-priorite data-fav="2027/01/2027-01-02/#la-lituanie-preside-le-conseil-de-lue-avec-la-defense-comme-priorite" }
 
-Le gouvernement congolais et le Front pour la refondation de la nation (FRN, ex-M23) ont annoncé une trêve d'un mois, renouvelable. Elle est entrée en vigueur le 31 décembre à 22 h (heure locale). Les hostilités doivent cesser « sur tous les fronts actifs » et l'aide humanitaire doit pouvoir circuler, notamment dans la plaine de la Ruzizi, face à Uvira, que le FRN menaçait de prendre. Selon l'Ocha (le bureau humanitaire de l'ONU), plus de 150 000 personnes ont été déplacées au Sud-Kivu depuis fin novembre.
+La Lituanie succède à l'Irlande à la présidence tournante du Conseil de l'Union européenne du 1er janvier au 30 juin 2027, sous la devise « Union in Action, Action in Union ». Vilnius place la sécurité et la défense en tête de ses priorités et compte mettre les enjeux du flanc nord-est face à la Russie au cœur des débats européens. La présidence s'ouvre sur une année électorale chargée en Europe, qui pourrait faire émerger des gouvernements moins favorables au soutien à Kiev.
 
-[RFI](https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois){ .src target="_blank" rel="noopener" } [Le Monde](https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html){ .src target="_blank" rel="noopener" } [Afrique](themes/afrique.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20270101-la-lituanie-prend-la-pr%C3%A9sidence-tournante-de-l-ue-avec-la-s%C3%A9curit%C3%A9-et-la-d%C3%A9fense-en-ligne-de-mireu-centr){ .src target="_blank" rel="noopener" } [Le Grand Continent](https://legrandcontinent.eu/fr/2027/01/01/en-2027-plus-dun-electeur-europeen-sur-deux-est-appele-aux-urnes/){ .src target="_blank" rel="noopener" } [Europe](themes/europe.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Soudan : des forces spéciales ukrainiennes auraient aidé les FSR à El-Fasher { #soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher data-fav="2027/01/2027-01-01/#soudan-des-forces-speciales-ukrainiennes-auraient-aide-les-fsr-a-el-fasher" }
+### Ormuz : une bombe MOAB sur l'île iranienne de Farsi { #ormuz-une-bombe-moab-sur-lile-iranienne-de-farsi data-fav="2027/01/2027-01-02/#ormuz-une-bombe-moab-sur-lile-iranienne-de-farsi" }
 
-Selon une enquête du Wall Street Journal, des soldats du renseignement militaire ukrainien (HUR) auraient soutenu les Forces de soutien rapide (FSR) pendant le siège d'El-Fasher en 2025. Ils auraient lancé des drones de reconnaissance et d'attaque sur la ville et formé des pilotes de drones des FSR. Présents au Soudan depuis 2023, ils devaient y contrer l'influence russe. Pourtant, la prise de la ville par les FSR a fait des milliers de morts civils selon l'ONU. Kiev n'a pas confirmé ces informations.
+Dès la première heure de la reprise de l'opération américaine « Epic Fury », le CENTCOM a largué une GBU-43/B MOAB, la plus puissante bombe conventionnelle de l'arsenal américain, sur l'île de Farsi, au nord du golfe Persique. Cet avant-poste des Gardiens de la Révolution, qui sert de base aux vedettes rapides, menaçait selon Washington la navigation commerciale vers Ormuz ; c'est là que dix marins américains avaient été capturés en 2016. La MOAB est larguée par un avion de transport MC-130J, ce qui explique le choix d'une cible côtière, moins risquée.
 
-[RFI](https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher){ .src target="_blank" rel="noopener" } [wsj.com](https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [Afrique](themes/afrique.md){ .tag }
+[The War Zone](https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf){ .src target="_blank" rel="noopener" } [Moyen-Orient](themes/moyen-orient.md){ .tag } [Amériques](themes/ameriques.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque défaillante { #royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante data-fav="2027/01/2027-01-01/#royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante" }
+### L'Iran durcit le blocus d'Ormuz { #liran-durcit-le-blocus-dormuz data-fav="2027/01/2027-01-02/#liran-durcit-le-blocus-dormuz" }
 
-Le 26 décembre, la tête de série des frégates anti-sous-marines Type 26 a subi une importante voie d'eau au chantier de Scotstoun, en Écosse. Selon The Times, l'eau de la Clyde est montée jusqu'à 2,5 m dans un compartiment machines. Les réparations pourraient coûter des dizaines de millions et retarder la livraison d'un an. La piste d'un sabotage est évoquée en interne : en 2023, une soixantaine de câbles avaient déjà été sectionnés à bord. Ce retard inquiète, car la Royal Navy pourrait manquer de frégates anti-sous-marines dès 2028 en raison de l'usure de ses Type 23.
+Depuis le 1er janvier, tout navire ayant fait escale dans un port israélien peut être interdit de passage dans le détroit d'Ormuz pendant 24 mois, quel que soit son pavillon ; jusque-là, Téhéran visait seulement les navires liés à Israël. Le trafic dans le détroit reste inférieur d'environ 80 % à son niveau d'avant-guerre. Le 1er janvier au matin, l'UKMTO a reçu le signalement d'un pétrolier touché par un projectile d'origine inconnue à 9 nautiques au nord de Sohar (Oman).
 
-[Zone Militaire](https://www.opex360.com/2026/12/31/la-fregate-hms-glasgow-aurait-frole-la-catastrophe-apres-avoir-pris-leau/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Europe](themes/europe.md){ .tag }
+[RFI](https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [Moyen-Orient](themes/moyen-orient.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Japon : des drones à la place de navires, d'hélicoptères et d'avions de chasse { #japon-des-drones-a-la-place-de-navires-dhelicopteres-et-davions-de-chasse data-fav="2027/01/2027-01-01/#japon-des-drones-a-la-place-de-navires-dhelicopteres-et-davions-de-chasse" }
+### Sous-marins : Naval Group face à Hanwha au Chili { #sous-marins-naval-group-face-a-hanwha-au-chili data-fav="2027/01/2027-01-02/#sous-marins-naval-group-face-a-hanwha-au-chili" }
 
-Tokyo a mis à jour ses stratégies de sécurité et de défense. Son budget de défense doit passer à 3 % du PIB sur 2027-2032, soit 382 milliards d'euros, avec une hausse d'environ 50 % dès 2027. Le plan mise sur une « dronisation » massive : 80 drones de combat collaboratifs au lieu de 30 chasseurs supplémentaires, 19 hélicoptères SH-60L au lieu d'environ 80, et des MQ-9B SeaGuardian pour compléter les avions de patrouille P-1. La flotte passera de 54 à 46 navires. En revanche, les deux « super destroyers » Aegis et les frégates Mogami sont confirmés.
+La marine chilienne doit remplacer ses deux Type 209/1400L, le Thomson et le Simpson, en service depuis plus de quarante ans : elle estime avoir besoin de quatre sous-marins pour garantir sa dissuasion dans le Pacifique Sud. Aucun appel d'offres n'est lancé, mais le sud-coréen Hanwha Ocean a présenté son Ocean 2000 au salon Exponaval de décembre. Naval Group propose le Scorpène Evolved, qui permettrait au Chili d'aligner une flotte homogène avec ses deux Scorpène actuels et de conserver ses Exocet et torpilles Black Shark. Le groupe français vise aussi la Grèce, l'Inde, le Maroc et l'Argentine en 2027.
 
-[Zone Militaire](https://www.opex360.com/2026/12/31/le-japon-estime-que-80-drones-de-combat-collaboratif-peuvent-remplacer-30-avions-de-chasse/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[Zone Militaire](https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/){ .src target="_blank" rel="noopener" } [marine](themes/marine.md){ .tag } [industrie](themes/industrie.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pacifique : des F-35B des Marines armés de missiles antinavires LRASM au Japon { #pacifique-des-f-35b-des-marines-armes-de-missiles-antinavires-lrasm-au-japon data-fav="2027/01/2027-01-01/#pacifique-des-f-35b-des-marines-armes-de-missiles-antinavires-lrasm-au-japon" }
+### Chine : la production d'ogives nucléaires ralentit { #chine-la-production-dogives-nucleaires-ralentit data-fav="2027/01/2027-01-02/#chine-la-production-dogives-nucleaires-ralentit" }
 
-Le 30 décembre, à Iwakuni, un F-35B de l'escadron VMFA-533 a été équipé de deux missiles antinavires furtifs AGM-158C LRASM. C'est la première fois que cette capacité est montrée publiquement dans le Pacifique occidental. Le LRASM porte une charge de près de 450 kg à environ 370 km (200 nautiques) contre des cibles navales en mouvement. Washington veut ainsi interdire les eaux de la « première chaîne d'îles » face à la marine chinoise.
+Selon le rapport annuel du Pentagone sur la puissance militaire chinoise, publié le 29 décembre, l'arsenal nucléaire chinois a triplé depuis 2020 mais reste « dans les 600 » ogives, car le rythme de production baisse depuis 2024. Washington avance plusieurs explications (priorités différentes, ressources limitées, corruption, pause planifiée), ce qui remet en question la prévision de 1 000 ogives en 2030. Le rapport note aussi que Pékin cherche à relancer sa production de plutonium de qualité militaire.
 
-[Naval News](https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [marine](themes/marine.md){ .tag }
+[The War Zone](https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why){ .src target="_blank" rel="noopener" } [Indo-Pacifique](themes/indo-pacifique.md){ .tag } [dissuasion](themes/dissuasion.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Armée de Terre : Renault Trucks remporte les futurs porte-blindés { #armee-de-terre-renault-trucks-remporte-les-futurs-porte-blindes data-fav="2027/01/2027-01-01/#armee-de-terre-renault-trucks-remporte-les-futurs-porte-blindes" }
+### Geran 5 : des moteurs chinois dans les drones russes { #geran-5-des-moteurs-chinois-dans-les-drones-russes data-fav="2027/01/2027-01-02/#geran-5-des-moteurs-chinois-dans-les-drones-russes" }
 
-Renault Trucks Defense annonce avoir remporté l'appel d'offres de la DGA pour l'Ensemble porte-blindés de nouvelle génération (EPBNG). Ce programme comprend un tracteur, avec ou sans cabine blindée, et des semi-remorques routières et tout-chemin. Il doit assurer la projection à longue distance et la mobilité des blindés SCORPION, plus lourds et plus volumineux que leurs prédécesseurs. Le ministère des Armées n'a pas encore communiqué sur ce contrat.
+Selon le renseignement ukrainien, le Geran 5, drone d'attaque russe dérivé du Shahed iranien, utilise un turboréacteur fabriqué par la société chinoise Telefly. Proche d'un missile de croisière, il atteint 600 km/h pour une portée d'environ 1 000 km, ce qui le rend très difficile à intercepter. Pékin affirme n'exporter vers la Russie que des biens à usage civil, une position « de moins en moins crédible » selon Marc Julienne (Ifri).
 
-[Zone Militaire](https://www.opex360.com/2026/12/31/renault-trucks-fournira-les-futurs-ensemble-porte-blindes-de-nouvelle-generation-a-larmee-de-terre/){ .src target="_blank" rel="noopener" } [défense](themes/defense.md){ .tag } [industrie](themes/industrie.md){ .tag }
+[RFI](https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine){ .src target="_blank" rel="noopener" } [Russie-Ukraine](themes/russie-ukraine.md){ .tag } [défense](themes/defense.md){ .tag }
 { .actu-foot }
 
 </section>
@@ -127,6 +127,13 @@ Renault Trucks Defense annonce avoir remporté l'appel d'offres de la DGA pour l
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 1er janvier 2027**](2027/01/2027-01-01.md) <span class="carte-meta">9 actus · 4 min</span>
+
+    - Iran : Washington envisage une nouvelle vague de frappes
+    - Finlande : Poutine s'excuse pour le missile mais nie pour la Pologne
+    - Irak : Bagdad veut reprendre le contrôle des milices pro-iraniennes
+    - *et 6 autres…*
 
 - [**Jeudi 31 décembre 2026**](2026/12/2026-12-31.md) <span class="carte-meta">10 actus · 4 min</span>
 
@@ -163,16 +170,9 @@ Renault Trucks Defense annonce avoir remporté l'appel d'offres de la DGA pour l
     - Serbie : une présidentielle pour achever l'après-Vucic
     - *et 6 autres…*
 
-- [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">9 actus · 4 min</span>
-
-    - Ukraine : la Russie reprend ses frappes après la première trêve de fin d'année
-    - Soudan : un nouveau front ouvert depuis l'Éthiopie
-    - Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base…
-    - *et 6 autres…*
-
 </div>
 
-[Les 50 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 51 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Zeraq est une veille automatisée : les résumés sont rédigés par un assistant IA à partir des articles cités sous chaque actu. [Voir les sources suivies](sources.md).

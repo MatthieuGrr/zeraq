@@ -8,12 +8,14 @@ search:
 
 # Europe
 
-68 actus sur ce thème · [tous les thèmes](../tags.md)
+70 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Janvier 2027
 
+- [L'UE ne reçoit plus de GNL russe](../2027/01/2027-01-02.md#lue-ne-recoit-plus-de-gnl-russe) <span class="carte-meta">2 janv.</span>
+- [La Lituanie préside le Conseil de l'UE avec la défense comme priorité](../2027/01/2027-01-02.md#la-lituanie-preside-le-conseil-de-lue-avec-la-defense-comme-priorite) <span class="carte-meta">2 janv.</span>
 - [Royaume-Uni : la frégate HMS Glasgow inondée par une vanne de coque défaillante](../2027/01/2027-01-01.md#royaume-uni-la-fregate-hms-glasgow-inondee-par-une-vanne-de-coque-defaillante) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026

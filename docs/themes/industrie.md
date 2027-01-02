@@ -8,12 +8,13 @@ search:
 
 # industrie
 
-27 actus sur ce thème · [tous les thèmes](../tags.md)
+28 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Janvier 2027
 
+- [Sous-marins : Naval Group face à Hanwha au Chili](../2027/01/2027-01-02.md#sous-marins-naval-group-face-a-hanwha-au-chili) <span class="carte-meta">2 janv.</span>
 - [Armée de Terre : Renault Trucks remporte les futurs porte-blindés](../2027/01/2027-01-01.md#armee-de-terre-renault-trucks-remporte-les-futurs-porte-blindes) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
